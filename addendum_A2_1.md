@@ -1,13 +1,13 @@
 # 预注册附录 A2.1：E2、E3、E4 的冻结规格，A2 中"在 A2.1 记录"项的官方代码核对，超参数选取协议
 
-所属：`prereg-da-v1`，接在 A2 之后。**本文件当前是草稿**：只含公式与规格，**代码尚未写**。代码写完、冒烟测试通过后，第 10、11 节会补入 sha256 与测试结果并再提交一次；第一个新方法或基线运行之前必须推送最终版。草稿与最终版之间，规格若需改动，必须在第 9 节"偏离"中记录原因，不得静默修改。
+所属：`prereg-da-v1`，接在 A2 之后。草稿（只含公式与规格，代码尚未写）已于提交 `266b229` 本地提交。**本版为最终版**：代码已写完并冻结，第 10、11 节补入 sha256 与沙箱测试结果，第 9 节列出草稿之后的全部偏离，第 12 节列出待用户回答的问题。第一个新方法或基线运行（含超参数选取运行）之前必须推送本版，并补入用户 GPU 上的 E0 回归结果。草稿中的冻结数值没有任何改动。
 
 ## 0. 状态与时间线
 | 项目 | 内容 |
 |---|---|
 | E0、E0′ | 36 个运行的结果已存在：`da1-results/summary_da1.csv`，sha256 `5429d257f56a0fb41034b2d6657de32ff5d6ce821cfd154a432b7d26b4ac1740`（A2 第 0 节） |
-| E2、E3、E4 | **没有任何运行结果**。代码尚未编写 |
-| TRAILER、NCDLR、OVANet | **没有任何运行结果**，包括超参数选取运行。代码尚未编写 |
+| E2、E3、E4 | **没有任何运行结果**（含超参数选取运行）。草稿时代码尚未编写；最终版时代码已写完、冻结（第 10 节），仍未运行 |
+| TRAILER、NCDLR、OVANet | **没有任何运行结果**，包括超参数选取运行。草稿时代码尚未编写；最终版时代码已写完、冻结，仍未运行 |
 | 本草稿 | 在上述任何代码和运行之前写成并本地提交 |
 
 E0、E0′ 的结果是本草稿之前已经看到的（A2 第 1 节已声明）。本草稿的所有数值（ε、ρ、f、τ 网格、γ 网格、分位数网格、步数）都不是看了 E0、E0′ 的数值之后调的：它们来自预注册、A1、A2、设计文档，或下面写明的官方代码。
@@ -197,21 +197,89 @@ A2 第 4 节写"官方代码未核对（未找到链接）"，现已找到并核
 | X9 | 预注册第 3 节 | 放宽均衡分配的数学形式未规定 | KL 松弛，数值冻结（第 3 节） | 用户决定 |
 | X10 | A2 第 8 节 | `invalid_runs_A2.csv` | 改名 `invalid_runs_A2_1.csv`（第 8 节） | 统一文件名，覆盖 E2 到 E4 |
 | X11 | A2 第 1、2 节 | 看到 E0、E0′ 结果之后不另移植 GCD 式 | 维持，不恢复 | 用户决定（第 1 节第 1 项） |
+| X12 | 第 7 节 | 门控校准按安装留一 | 超参数选取的伪划分里，伪源每个类只剩 1 个安装，按安装留一会使校准集为空。伪划分的门控校准与第三章 `record-key` 改用 `train_recording`（留一记录）；主划分仍用 `train_installation` | 否则选取脚本必然报错；只影响选取，不影响主划分 |
+| X13 | 第 2 节 | BYOL 投影、预测 MLP 的结构细节 | 规格未写归一化层：实现为 Linear-ReLU-Linear（无 BN）；BYOL 损失取两个方向的平均（0.5 乘以两项之和，再对批取平均）；目标网络为训练模式 BN | 规格只给了层宽和 EMA 系数 |
+| X14 | 第 4、5 节 | 推理阈值的计算输入 | 最终推理时的类中心、校准分数、t_hi 用无增强的 z 重新计算（刷新时用弱视图）；运行时分数与校准分数仍是同一函数 | 第 5 节规定 T_eval 为无增强 |
+| X15 | 第 2 节 | L_ta、L_unk 的定义 | L_ta = 可靠已知窗口的强视图对弱视图类中心 arg-max 伪标签的交叉熵（对 K 个 ETF 向量）；L_unk 对 E4 为软标签交叉熵（第 3 节），对 E3 为对唯一未知槽的交叉熵；两者在批内取成员均值，无成员时为 0 | 规格只给了名称与 E4 的加权，按设计文档 v2 第 58、59 行补全 |
+| X16 | A2 第 5.1 节、A2.1 第 6 节 | NCDLR 正则写作 `γ·KL(w ‖ w0)` | 采用官方实际计算：`nn.KLDivLoss('batchmean')(log w, w0)` 作用在 K×1 张量上，等于 `KL(w0 ‖ w) / K`（方向相反且除以 K）。用官方 `Imbalanced_SinkhornKnopp`、`Balanced_sinkhorn`、`SKMemory` 在 CPU 上逐次对照，传输矩阵最大差为 0，learn_k 逐步相同 | 核对官方代码时发现 A2.1 第 6 节表中的写法与官方实际计算不一致，以官方为准 |
+| X17 | A2 第 4 节、A2.1 第 6 节 | TRAILER 的批内细节未写 | (a) 有标签交叉熵作用于弱视图（官方）；(b) vPU 混合正则需要有标签与无标签数量相同，官方两者相等，本设定为 32 对 96，有标签窗口有放回抽成 96 个；混合目标取下限 1e-8；(c) 官方的"一轮"为遍历无标签集，本实现为 100 步，伪标签、类别分数、特征按池窗口记录，只对已被抽到的窗口做按类取前 R 与原型均值；一个批内重复抽到同一窗口时取最后一次；(d) R 在阶段 ② 的 12 个伪轮上由 0.3 线性升到 0.9（第 k 个伪轮 0.3 + 0.6·k/11），λ 按步由 1 线性降到 0；(e) 辅助 PU 头用预热中的所有步训练；PU 判决用上一伪轮的 `max p_pos` 归一化（官方） | 官方代码是按轮、按全体无标签集写的，本设定按步、按池写；其余与官方一致 |
+| X18 | A2 第 5.1 节 | NCDLR 的视图与缓冲细节 | `L_s` 作用于有标签窗口的强视图；缓冲只含 96 个无标签窗口的弱视图余弦（有标签窗口不进最优传输，与官方一致，官方缓冲只含新类窗口）；强视图的 `L_u` 由弱视图缓冲的 Q 监督；缓冲首次填充取批次重复后截断到 J = 2048（官方要求批大小整除 J，96 不整除）；阶段 ① 的对比头与 TRAILER 同一结构 | A2 改动 4 已规定弱视图进缓冲、强视图算 `L_u`；其余是 96 与 2048 不整除所需的实现选择 |
+| X19 | A2 第 5.2 节 | OVANet 的视图 | 源域（32 个有标签）与目标域（96 个无标签）都用强视图 `p`；G 对两部分分别前向（官方分别前向）；C1、C2 权重初始化 `normal(0, 0.1)`，C2 每步前做权重行归一化（官方）；官方没有弱、强视图之分 | 官方只有一种训练增强，取与 E0 训练一致的 `p` |
+| X20 | 本实现 | 规格写基线文件为 `baselines_da2.py` | 文件名为 `baselines_da1.py`（与先写好的 `m2_da_v2.py`、`select_hparams_etf.py` 的调用接口一致）；基线不加载 VMD 库，运行器对基线忽略 `--vmd-bank` | 仅文件名，不影响方法 |
+| X21 | A2 第 8 节第 1 条 | 清单文件名 `code_manifest_A2.json` | 文件名为 `code_manifest_A2_1.json`（由 `make_manifest.py` 生成）。清单除代码文件外还列出 `README.md` 与 `results_da1/summary_da1.csv`，不列出清单本身；清单本身的 sha256 记在第 10 节和 `check_PASS.txt` 里 | 与 A2.1 的文件名统一；README 与 E0、E0′ 输入也被冻结 |
+| X22 | A2 第 7 节第 3 条 | 基线选取须在任何 E4 的 T_eval 结果之前完成 | 由脚本强制：`run_batch_etf.ps1` 在 `hparams_TRAILER.json`（非冒烟文件）不存在时拒绝运行。执行顺序：检查 → E4 选取 → TRAILER 选取 → E2/E3/E4 批处理 → 基线批处理 → 分析 | 规则不变，只是把它写进脚本，避免顺序出错 |
+| X23 | 预注册第 6 节、A2 第 8 节第 6 条 | 自助法、配对计数、敏感性分析的实现细节未写 | `analyze_da2.py`：(a) 划分级差值 = 两方法各自对有效种子取均值后相减；自助法用 `numpy.random.default_rng(0)` 对 6 个划分有放回抽 10000 次，取差值均值的 2.5、97.5 百分位；(b) "更高" 为严格大于，只在两方法都有效的配对运行上计数，门槛 12 不随有效运行数缩放；(c) 未知聚类准确率为 nan 的运行（T_adapt 被拒绝窗口少于 3 个，第 5 节）在划分均值中跳过，在配对计数中不算"更高"，nan 配对个数单独报告；(d) 敏感性分析中，出现在 `invalid_runs_A2_1.csv` 且没有结果文件的运行，全部指标记 0（只解读 H；记 0 的"已知误判为未知"会显得偏好，不解读）；既不在清单里也没有结果的运行（批处理未跑完）不填补，报告为运行数不足；(e) 同一运行同时出现在 `summary_da1.csv` 与 `summary_da2.csv` 时以前者为准 | 用该实现复现了 A2 第 1 节的全部数值（第 11 节）；(c)(d)(e) 是规则未覆盖的情形，在看到任何 E2 到 E4、基线结果之前定下 |
+| X24 | A2 第 9 节 | 比较行 | 除 A2 第 9 节的两组（E4 − 各基线、各基线 − E0′）及 P1、P2 外，另报告描述性行：E0′ − E0、E4[k-means 规则] − E0′、E4[k-means 规则] − E3、E3 − E0′、E2 − E0′，以及 fold1、fold3 分开的 H 均值；E2 的次要规则（最近未知槽）只进描述表 | 只增加描述，不做判定 |
 
-## 10. 代码 sha256（最终版时填写）
-| 文件 | sha256 |
-|---|---|
-| `m2_paderborn_kr.py`（与 code-da-v1 相同） | `e86d3c0e737616eeb948e59e7941b67c1c8514c6995af7f170fd2bc991383005` |
-| `kr_modules.py`（与 code-da-v1 相同） | `7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f` |
-| `gpu_runtime.py`（与 code-da-v1 相同） | `ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046` |
-| 其余新增文件（`da_common.py`、`etf_da.py`、`baselines_da1.py`、`select_hparams_etf.py`、运行脚本、汇总脚本、`code_manifest_A2_1.json`） | TO BE FILLED |
+## 10. 代码 sha256（最终版，冻结）
+下表是 `code-da-v2` 交付文件夹（`code-da-v2.zip` 解压后）中全部文件的 sha256，与 `sha256sum` 的输出一致。前 34 个文件列在 `code_manifest_A2_1.json` 里，每个 `.ps1` 启动时逐个核对；任何一个不符，脚本拒绝运行。"状态"一栏：**未改动** = 与 code-da-v1 交付逐字节相同；**新增** = 本阶段新写。
 
-## 11. 回归、冒烟与测试结果（最终版时填写）
+| 文件 | 状态 | sha256 |
+|---|---|---|
+| `README.md` | 新增 | `730e15287315d9d6adc8214138d7fcc0acc71bf1fa437427c55a049c15fe4b01` |
+| `analyze_da2.py` | 新增 | `5ed043cdd2f31b1933621f40f2e3cdee4e4e04dcf349c8b7373fbd0598fc30c5` |
+| `baselines_da1.py` | 新增 | `9c049f95ce15b619077fe308a4bdc2d344427cf7c5d81e217f55411046df9896` |
+| `check_regression.py` | 未改动 | `a63358e2a53f76c8522c33a78be8cd04fae562637b6be10db43d79228b773a39` |
+| `check_run.py` | 新增 | `c854de4b01b9aaea583df9b852f2000eaf3703658bf1a59de0137e723f755749` |
+| `compare_splits.py` | 未改动 | `5c2c50b8ab10b1565259e093525a8bb4f1cadba79e49826665fe7ffe545c9a75` |
+| `da2_common.ps1` | 新增 | `a29f83a55614d43295ec118255ff30835bc7425bf405636f8516f6357c925175` |
+| `da_common.py` | 新增 | `0cdbfc19d42d5811d9758f62fbb49dc8c562a1ccb3b099c89a0de40314f32ab8` |
+| `etf_da.py` | 新增 | `a5724705908be9494ea3ce21e857c4f41ae4cec89adbb915d62db53ee7da7646` |
+| `gpu_runtime.py` | 未改动 | `ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046` |
+| `kr_modules.py` | 未改动 | `7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f` |
+| `m2_da_v2.py` | 新增 | `ccccffb4abf008478992e103b9160e494a8e839b5c33f74995450720631a4bb2` |
+| `m2_paderborn_kr.py` | 未改动 | `e86d3c0e737616eeb948e59e7941b67c1c8514c6995af7f170fd2bc991383005` |
+| `make_manifest.py` | 新增 | `3bb3c244f83f2b9c5bf81e5eee9f6e2fec73f8cf681e57cc9b94c9e5e50bbf40` |
+| `results_da1/summary_da1.csv` | 新增（E0、E0′ 结果，与 `da1-results/summary_da1.csv` 相同） | `5429d257f56a0fb41034b2d6657de32ff5d6ce821cfd154a432b7d26b4ac1740` |
+| `run_analysis_da2.ps1` | 新增 | `d1c58e331e0f3924ccfd99e41cda8a11c7cd6d8e6f026fce031c2c5ea74c999d` |
+| `run_batch_baselines.ps1` | 新增 | `b6a4601619f4eadb32d0ace21d1e0d4b4c186cd32e3007d8f8194c5b9f972dca` |
+| `run_batch_da1.ps1` | 未改动 | `9cfd11248a2b45e4f74f61ddcca8bbb7b9e535a567c9cbfd952db4a6b7f05ae0` |
+| `run_batch_etf.ps1` | 新增 | `ce9017a1dfc6eab8035e0f63a0d106f3202b082533f80c3e44e52ab879b34f8a` |
+| `run_check_da2.ps1` | 新增 | `d94ae5fbb8bf7db3b723e788b8465f1963b88178669911f63ce78d2669371f06` |
+| `run_select_etf.ps1` | 新增 | `e11fbb1bb880de2ecdcd0920d76cefa6ee0fa8480c5d534a9b5c7a4cea7fa096` |
+| `run_select_trailer.ps1` | 新增 | `141a30d2aaadc833af33383e54d04ce018cae876e20f38db06e805e12d7f68fa` |
+| `select_hparams_etf.py` | 新增 | `d712eba92c7f01178969f5070fa1d8796a799b61eefc0671db5f0ab295e0f721` |
+| `summarize_da1.py` | 未改动 | `ae4be946d688d767d8d62e6f5482965f58da96c5a122b160e5b02c886f440f1e` |
+| `summarize_da2.py` | 新增 | `546f270f640e760f4a7e172310dd534f9cb065cd13cfdf3289bfc47866d6fa38` |
+| `tests/helpers_synth.py` | 新增 | `eb2ebf5c6b2b507e952ee45f07aa42852c839f0ae2a45a771252fbc1f872a3a2` |
+| `tests/test_analysis.py` | 新增 | `ca2d913a203942c314f6cca353b568f181e26c3c3c4cd8fee50ff15ba881bf20` |
+| `tests/test_baselines.py` | 新增 | `246452339fe60fee53133a7fd15e6cfcfaa2ff79d6f77983e6e825f39c0cac06` |
+| `tests/test_da_common.py` | 新增 | `20b43e4fd02f357dfc779be8fef8e4585b278e22c46104d58d4fc07ba069faa2` |
+| `tests/test_delivery.py` | 新增 | `6d30e7e88830f606ae2087d6e199b85022903002a95511da0ec9c24af10ca8c0` |
+| `tests/test_etf_da.py` | 新增 | `f2d2bf1f3436f240ea4ca31eb8b19894662496ae0d1215b7c8b78f76fb56d3c7` |
+| `tests/test_integration.py` | 新增 | `827630a1a91fe20169fa7bf04954fcfb60a8b31ea2943b9c43008f39d13153f5` |
+| `tests/test_select.py` | 新增 | `d27f2563d36a74bc675e59b164b3e9246f231f57224fd579bac412246adbf3fb` |
+| `verify_bytecode.py` | 未改动 | `8b7aaef8a23e1c41b3a502d1eec935b9fb3f13fb628aaa422b37a5d38e68bb1f` |
+| `code_manifest_A2_1.json`（清单本身，不在清单内） | 新增 | `571b39504d0e9e794865b0469cdae41b445012c222c651c2cbb8997b3626eb49` |
+| `verify_log.txt`（不在清单内，核对记录） | 未改动 | `a1e55d043cdd4b603e42b80803dc84a6306f1ef7a4967599a2b3c2ae72514530` |
+| `ref/gpu_runtime_original.cpython-311.pyc`（不在清单内，核对记录） | 未改动 | `88ad881580631f2f2f1b89d7dde0c7502c131425f2ca4e25919a26b0660516db` |
+
+code-da-v1 中的 `run_regression_check.ps1` 与 `addendum_A1_1.md` 没有复制进来（回归检查由 `run_check_da2.ps1` 做）。代码文件里没有 L_new，也没有注册 L_new。
+
+## 11. 回归、冒烟与测试结果（沙箱，最终版）
+沙箱环境：Linux，Python 3.11，CPU 版 torch 2.15.0、scikit-learn 1.9.1、numpy 2.4.6、scipy 1.17.1，2 个线程；**没有 GPU，没有 PowerShell**。
+
 | 项目 | 结果 |
 |---|---|
-| 复制文件 sha256 核对 | 草稿阶段：三个未改动文件已按字节复制到 `code-da-v2`，sha256 与上表一致 |
-| 单元测试 | TO BE FILLED |
-| 各方法 40 步 CPU 冒烟（e2、e3、e4、trailer、ncdlr、ovanet） | TO BE FILLED |
-| 标签打乱、T_eval 置换的泄漏检验 | TO BE FILLED |
-| 分析脚本复现 A2 第 1 节数值（E0 H 0.651，E0′ H 0.665，差 +0.014，区间约 [−0.041, 0.061]，13/18） | TO BE FILLED |
-| `.ps1` ASCII 检查 | TO BE FILLED |
+| E0 回归（H = 0.694737） | **未检查，只能在用户的 GPU 上检查**。沙箱只证明 `m2_paderborn_kr.py`、`kr_modules.py`、`gpu_runtime.py` 与 code-da-v1 逐字节相同（上表），A1.1 的回归通过所依赖的代码没有变化。`run_check_da2.ps1` 第 3 步用同一命令（C1_fold1，种子 0，`--eval-part all`）重跑并以 0.694737 ± 0.005 判定；结果出来后补入本节再推送 |
+| 单元测试 | `python -m unittest discover -s tests`：91 个测试全部通过（冻结清单写出之后的最后一次运行，0 个跳过，约 102 秒） |
+| 测试内容 | ETF 两两余弦（K = 3、5，d = 128）；KL 松弛分配第 3 节的 7 项检查；门控、留一安装校准、强视图一致性降级；k-means 规则的确定性与少于 3 个窗口的情形；伪目标划分只用源域数组（无 `X_val`、`val_*` 的文件也能运行）；选取规则、选取隔离（主划分文件改名后照常运行）与可续跑缓存；`extra_losses` 钩子默认为空；损失非有限时抛错、运行以非零状态退出；真实 C1_fold1 上 `balanced_labels` 与未改动脚本的 `labeled_idx` 相同（E0′，种子 0、1）；OVANet 的 `ova_loss`、`open_entropy` 与官方 `utils/loss.py` 的逐字拷贝在 1e-6 内一致，并与手算闭式值一致；分析脚本与 P1、P2 判定逻辑（合成数据上的通过与各条件不通过）；完全案例与敏感性分析；`results_exp2.json` 的汇总读取；交付检查（py_compile、`.ps1` 纯 ASCII 与括号配对、无 em dash、无 L_new、无 DataLoader、清单哈希与文件一致） |
+| 各方法 40 步 CPU 冒烟（e2、e3、e4、trailer、ncdlr、ovanet） | 真实 C1_fold1 划分上全部正常结束（退出码 0，`check_run.py` OK，约 8 到 25 秒）；e3、e4 用测试中合成的 VMD 库。H 没有意义 |
+| 标签打乱、T_eval 置换的泄漏检验 | e2、e3、e4 与三个基线：打乱 T_adapt、T_eval 的标签并置换 T_eval 的特征行后，刷新日志（去掉 `_EVAL_ONLY` 键）、T_adapt 上的最终 z、阈值、k-means 中心、`labeled_idx` 逐元素相同 |
+| 官方代码对照（沙箱内手工，不随交付） | NCDLR 松弛最优传输与官方 `Imbalanced_SinkhornKnopp`、`Balanced_sinkhorn`、`SKMemory`：传输矩阵最大差 0；TRAILER Sinkhorn 与官方 `SinkhornKnopp`：最大差 3e-7 |
+| 分析脚本复现 A2 第 1 节 | `analyze_da2.py` 在 `results_da1/summary_da1.csv`（sha256 `5429d257…`，脚本内核对）上输出：E0 H 0.651、E0′ H 0.665；已知准确率 0.830、0.775；未知召回 0.566、0.632；未知聚类准确率 0.424、0.500；E0′ − E0 的 H 差 +0.014，95 % 区间 [−0.041, +0.061]，18 个配对运行中 13 个更高。与 A2 第 1 节一致 |
+| `.ps1` | 7 个新增或修改的 `.ps1` 与未改动的 `run_batch_da1.ps1`：纯 ASCII、括号配对、关键字符串存在。**没有在 PowerShell 中运行过**（沙箱没有 pwsh），包括写 `invalid_runs_A2_1.csv` 的代码 |
+| 未能检查 | 任何 GPU 运行与 CUDA 路径；6 GB 显存是否够用；BelowNormal 优先级；真实 VMD 库（sha256 `0170fc64…`）的读取与哈希耗时；1500 步完整运行；选取的 144 + 24 个运行；全部运行时间 |
+
+**到本版写成时，E2、E3、E4、TRAILER、NCDLR、OVANet 没有任何运行（包括超参数选取运行），也没有任何结果。** E0、E0′ 的 36 个运行结果是唯一已有的结果（第 0 节）。
+
+## 12. 待用户回答的问题（开始阶段 (b)、(c) 之前）
+1. **VMD 库的位置**：脚本默认 `D:\DCWRU_Data\Paderborn_Experiment\centrifugal\pool\pool_motor2_100_ch1245_vmd.npy`（及同名 `.json`）。这是根据数据包 README 推断的，未核对；请确认，或用 `-VmdBank` 指定。
+2. **冻结数值 ε = 0.05、ρ = 0.1、f = 0.1** 不调（第 3 节）。请确认接受。
+3. **门控偏离 X1**（类中心分数、按其他安装校准，ETF 最大余弦只作诊断）：这是对预注册第 3 节的实质偏离，请确认接受。
+4. **分位数选取的偏向**：伪目标没有未知窗口，E4 的选取系统性偏向 (q_hi, q_lo) = (5, 1)；TRAILER 的 τ 也只按已知召回选。请确认接受，或现在（运行之前）另定规则。
+5. **运行时间未测**：E4 选取 144 个 1500 步运行，TRAILER 选取 24 个，两个正式批处理各 54 个。请在第一个运行完成后报告它的秒数，以判断总时间是否可接受；如不可接受，只能在任何结果出现之前另写附录调整，不得事后改。
+6. **NCDLR 正则方向 X16**：按官方实际计算 `KL(w0 ‖ w)/K`，与本附录第 6.2 节表中写的 `γ·KL(w ‖ w0)` 不同。请确认以官方为准。
+7. **每个 E3、E4 运行都会重新计算 VMD 库的 sha256**：库有几 GB 时每个运行多出几十秒；若不可接受，需要在冻结前改代码（会改变本节哈希）。
+8. **E0 回归**：在用户 GPU 上的 H 必须是 0.694737 ± 0.005；不通过则不开始任何运行，先排查。
+9. **敏感性分析中无效运行的全部指标记 0（X23 (d)）、未知聚类准确率为 nan 的处理（X23 (c)）**：请确认。
