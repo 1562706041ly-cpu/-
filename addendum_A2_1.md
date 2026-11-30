@@ -2,6 +2,8 @@
 
 所属：`prereg-da-v1`，接在 A2 之后。草稿（只含公式与规格，代码尚未写）已于提交 `266b229` 本地提交。**本版为最终版**：代码已写完并冻结，第 10、11 节补入 sha256 与沙箱测试结果，第 9 节列出草稿之后的全部偏离，第 12 节列出待用户回答的问题。第一个新方法或基线运行（含超参数选取运行）之前必须推送本版，并补入用户 GPU 上的 E0 回归结果。草稿中的冻结数值没有任何改动。
 
+**修订（审查 v1 之后）**：最终版提交 `b7016cd` 之后，对代码做了审查 v1 要求的修改（第 9 节 X25 到 X30）：测试补强、`X_val` 读取的措辞更正、日志不缓冲、选取缓存带运行签名、结果已写出但检查失败时的处理、E2/E3/E4 真实运行必须带超参数。没有任何冻结数值、公式、调度或训练逻辑的改动；第 10、11 节已按新文件重写。本修订是新的本地提交，不是对 `b7016cd` 的修改。
+
 ## 0. 状态与时间线
 | 项目 | 内容 |
 |---|---|
@@ -122,9 +124,9 @@ KL(c || b) = sum_k c_k log(c_k / b_k)
 
 **评估**：把簇号换成"≥ 2 即未知"，调用 `KR.openset_metrics` 与 `cluster_acc(..., True)`，只用 T_eval（`val_part == 1`）。输出文件沿用 `results_exp2.json` 的字段（`n_val`、`n_unlabeled`、`openset.V`、`M2_GCD+半监督KMeans.V`），使 `summarize_da1.py` 的读取方式可用；新增 `da_v2` 块（method、hparams、次要规则的指标、刷新日志、skip 记录、代码 sha256）。主规则写进 `openset` 与 `M2_GCD+半监督KMeans` 两个块。
 
-**无泄漏**：T_eval 只在最后一步（推理评估）读取，且只用其 `X_val` 的 `val_part == 1` 行；`yu`（无标签窗口的真实标签，含 T_adapt）只写进带 `_EVAL_ONLY` 的诊断键。
+**无泄漏**：T_eval 在最后一步（推理评估）之前不被使用，且最后一步只用其 `X_val` 的 `val_part == 1` 行。措辞更正（X25）：`bundle_from_npz` 为取 T_adapt 行会把整个 `X_val`、`y_val` 数组读进内存（npz 数组不能只读一部分），只保留 `val_part == 0` 的行后丢弃，T_eval 的行只经 `Bundle.load_eval()` 再次读出并使用。即"读入内存"发生在构造时，"使用"只发生在最后一步；`yu`（无标签窗口的真实标签，含 T_adapt）只写进带 `_EVAL_ONLY` 的诊断键。
 
-**标签打乱检验**：把 T_adapt 的标签和 T_eval 的标签随机打乱，再把 T_eval 的特征行随机置换后，训练产物（刷新日志、最终 z 在 T_adapt 上的值、阈值、k-means 中心）逐元素相同；只有 T_eval 的指标会变。
+**标签打乱检验**：把 T_adapt 的标签和 T_eval 的标签随机打乱，再把 T_eval 的特征行随机置换后，训练产物（刷新日志、最终 z 在 T_adapt 上的值、阈值、k-means 中心）逐元素相同；只有 T_eval 的指标会变。置换保持任何集合级统计量不变，所以另加一项检验（X26）：把 T_eval 的特征行整体换成不同的数据（另一类信号、不同尺度与均值）、标签换成随机标签，训练产物同样逐元素相同。
 
 ## 6. 官方代码核对（2026-11-30，网络可用）
 - NCDLR 官方：`github.com/kleinzcy/NCDLR`，提交 `d972ff680515ea4c0fb0ce2f31fddc164d710944`。
@@ -154,7 +156,7 @@ A2 第 4 节写"官方代码未核对（未找到链接）"，现已找到并核
 |---|---|---|
 | 损失形式 | `mse(preds, targets) = mean(−Σ targets·preds)`（名字叫 mse，实际是 −⟨目标, 余弦⟩）；`L = (L_s + L_u)/2` | `L_s` 与 `L_u` 都用该形式；单位范数下与 MSE 差常数倍，A2 写"MSE"，等价记录；`L = L_s + L_u`（A2：α = 1），与官方差 1/2 因子，Adam 下无影响，记录 |
 | 松弛 OT | ε = 0.05（cifar50_50）、3 次迭代、L = 10 次外层（`num_outer_iters`）、`lr_w` = 0.1（SGD，动量 0.99，梯度范数裁剪 1）、γ = 500、缓冲 J = 2048 | 同；`lr_w` = 0.1、动量 0.99、裁剪 1 采用官方（A2 未写） |
-| w 的参数化 | `softmax(i/(K−1) · log σ(k))`，k 初值 5；正则 `γ·KL(w ‖ w0)`，`w0 = softmax(−i/(K−1)·log(e^{−5}+1))` | 采用官方形式（A2 的 `τ^{−i/(K−1)}` 与此等价，τ = 1 + e^{−k}） |
+| w 的参数化 | `softmax(i/(K−1) · log σ(k))`，k 初值 5；正则 `γ·KL(w ‖ w0)`（此处为 A2 的写法；官方实际计算是 `KL(w0 ‖ w)/K`，见 X16，以 X16 为准），`w0 = softmax(−i/(K−1)·log(e^{−5}+1))` | 采用官方形式（A2 的 `τ^{−i/(K−1)}` 与此等价，τ = 1 + e^{−k}） |
 | 排序 | 每次按缓冲区各原型质量降序重排行 | 同，与 A2 改动 3 一致 |
 | 缓冲 | 保存 logits（余弦），首批重复填满 | 同（保存 5 个槽的余弦） |
 | 目标 | 一个视图的 Q 监督另一个视图 | A2 改动 4：弱视图进缓冲算 Q，强视图算 `L_u`；保持 A2，记录 |
@@ -210,24 +212,30 @@ A2 第 4 节写"官方代码未核对（未找到链接）"，现已找到并核
 | X22 | A2 第 7 节第 3 条 | 基线选取须在任何 E4 的 T_eval 结果之前完成 | 由脚本强制：`run_batch_etf.ps1` 在 `hparams_TRAILER.json`（非冒烟文件）不存在时拒绝运行。执行顺序：检查 → E4 选取 → TRAILER 选取 → E2/E3/E4 批处理 → 基线批处理 → 分析 | 规则不变，只是把它写进脚本，避免顺序出错 |
 | X23 | 预注册第 6 节、A2 第 8 节第 6 条 | 自助法、配对计数、敏感性分析的实现细节未写 | `analyze_da2.py`：(a) 划分级差值 = 两方法各自对有效种子取均值后相减；自助法用 `numpy.random.default_rng(0)` 对 6 个划分有放回抽 10000 次，取差值均值的 2.5、97.5 百分位；(b) "更高" 为严格大于，只在两方法都有效的配对运行上计数，门槛 12 不随有效运行数缩放；(c) 未知聚类准确率为 nan 的运行（T_adapt 被拒绝窗口少于 3 个，第 5 节）在划分均值中跳过，在配对计数中不算"更高"，nan 配对个数单独报告；(d) 敏感性分析中，出现在 `invalid_runs_A2_1.csv` 且没有结果文件的运行，全部指标记 0（只解读 H；记 0 的"已知误判为未知"会显得偏好，不解读）；既不在清单里也没有结果的运行（批处理未跑完）不填补，报告为运行数不足；(e) 同一运行同时出现在 `summary_da1.csv` 与 `summary_da2.csv` 时以前者为准 | 用该实现复现了 A2 第 1 节的全部数值（第 11 节）；(c)(d)(e) 是规则未覆盖的情形，在看到任何 E2 到 E4、基线结果之前定下 |
 | X24 | A2 第 9 节 | 比较行 | 除 A2 第 9 节的两组（E4 − 各基线、各基线 − E0′）及 P1、P2 外，另报告描述性行：E0′ − E0、E4[k-means 规则] − E0′、E4[k-means 规则] − E3、E3 − E0′、E2 − E0′，以及 fold1、fold3 分开的 H 均值；E2 的次要规则（最近未知槽）只进描述表 | 只增加描述，不做判定 |
+| X25 | A2.1 第 5 节、`da_common.py` 文件头 | "T_eval 只在最后一步读取"，文件头写"除 `Bundle.load_eval()` 外没有任何代码读取 T_eval" | 措辞更正为"最后一步之前不使用"：`bundle_from_npz` 把整个 `X_val`、`y_val` 读进内存再切片（npz 数组无法部分读取，不改代码），T_eval 行只经 `load_eval()` 使用。`da_common.py`、`etf_da.py` 的注释与第 5 节同步更正 | 审查 v1 问题 5：原措辞字面上不成立；信息没有泄漏，更正的是说法 |
+| X26 | 第 5 节、测试 | 泄漏检验只有行置换 | 新增"T_eval 整体换成不同数据"检验（e2、e3、e4 与三个基线）；新增默认配置检验（`EtfConfig()`：1500 步、预热 300、斜坡 200、刷新步 300 到 1400 共 12 个、K = 5/3、lr 1e-3、wd 1e-4）；第二阶段损失检验（β 斜坡、γ 乘 BYOL、手算的 E4 加权软交叉熵与 E3 单槽交叉熵、E2 不进入第二阶段）；推理规则检验（`s < t_guard` 为拒绝，边界值算接受；簇号 = n_known + 槽号）。为能单独检验，把 `run_etf` 里的 β、L_unk、损失组合、推理规则抽成 `etf_da.py` 的模块级函数（`phase2_beta`、`unknown_loss`、`compose_phase2_loss`、`is_rejected`、`infer_base`、`infer_nearest_slot`、`infer_kmeans`），算术与顺序不变 | 审查 v1 问题 1 到 4 |
+| X27 | 第 7 节、`select_hparams_etf.py` | 选取缓存按网格序号与划分命名 | 每个缓存条目写入运行签名（sha256：方法、网格点、实际步数、冒烟标记、种子、VMD 库哈希、全部顶层 `.py` 的哈希）以及步数与冒烟标记；读到签名不符或没有签名的条目时抛 `stale or foreign cache entry`，不复用。冒烟或旧代码留下的缓存因此不会混入真实选取 | 审查 v1 问题 7。选取规则与网格不变 |
+| X28 | 第 8 节、`da2_common.ps1` | 技术失败记入 `invalid_runs_A2_1.csv` | 失败发生在 `results_exp2.json` 已写出之后时（退出码非零、日志含非有限值、`check_run.py` 失败三种），除记录外，运行文件夹移到 `runs_paderborn\_failed\<标签>_attemptN`。这样 `Test-RunFinished`、`summarize_da2.py`（只读 `DA[12]_*`）、`analyze_da2.py` 不再把它当作完成，重跑不会撞上 `FileExistsError`。审查 v1 认为该状态难以出现，仍按一致的方式处理 | 审查 v1 问题 8；没有 pwsh，该 PowerShell 代码只做了文本检验 |
+| X29 | `da2_common.ps1` | 未设置 Python 输出缓冲 | `Set-DaEnv` 设置 `$env:PYTHONUNBUFFERED = "1"`，重定向的日志逐行写出，README 的 `Get-Content -Wait` 监视可用，被强行终止时不丢缓冲 | 审查 v1 问题 6 |
+| X30 | `m2_da_v2.py` | 只有 TRAILER 的真实运行要求 `--hparams` | e2、e3、e4 的真实运行（非 `--smoke-steps`）同样要求 `--hparams`，或显式的 `--tau`/`--gamma`/`--q-hi`/`--q-lo` 之一，否则退出并说明；内置默认值只用于冒烟。PS 脚本一直传 `hparams_E4.json`，行为不变 | 审查 v1 问题 9 |
 
 ## 10. 代码 sha256（最终版，冻结）
 下表是 `code-da-v2` 交付文件夹（`code-da-v2.zip` 解压后）中全部文件的 sha256，与 `sha256sum` 的输出一致。前 34 个文件列在 `code_manifest_A2_1.json` 里，每个 `.ps1` 启动时逐个核对；任何一个不符，脚本拒绝运行。"状态"一栏：**未改动** = 与 code-da-v1 交付逐字节相同；**新增** = 本阶段新写。
 
 | 文件 | 状态 | sha256 |
 |---|---|---|
-| `README.md` | 新增 | `730e15287315d9d6adc8214138d7fcc0acc71bf1fa437427c55a049c15fe4b01` |
+| `README.md` | 新增 | `bd65dd58fa5313328238dec4f87b4676c75ea17d42d2aa7779e6dd2399008950` |
 | `analyze_da2.py` | 新增 | `5ed043cdd2f31b1933621f40f2e3cdee4e4e04dcf349c8b7373fbd0598fc30c5` |
 | `baselines_da1.py` | 新增 | `9c049f95ce15b619077fe308a4bdc2d344427cf7c5d81e217f55411046df9896` |
 | `check_regression.py` | 未改动 | `a63358e2a53f76c8522c33a78be8cd04fae562637b6be10db43d79228b773a39` |
 | `check_run.py` | 新增 | `c854de4b01b9aaea583df9b852f2000eaf3703658bf1a59de0137e723f755749` |
 | `compare_splits.py` | 未改动 | `5c2c50b8ab10b1565259e093525a8bb4f1cadba79e49826665fe7ffe545c9a75` |
-| `da2_common.ps1` | 新增 | `a29f83a55614d43295ec118255ff30835bc7425bf405636f8516f6357c925175` |
-| `da_common.py` | 新增 | `0cdbfc19d42d5811d9758f62fbb49dc8c562a1ccb3b099c89a0de40314f32ab8` |
-| `etf_da.py` | 新增 | `a5724705908be9494ea3ce21e857c4f41ae4cec89adbb915d62db53ee7da7646` |
+| `da2_common.ps1` | 新增 | `b8ffa84c16a4f8c237eb392899729230762a5b4052425fb97dffa3ac9d856ea2` |
+| `da_common.py` | 新增 | `f04306b97e2929495916669f32f538e3cc9617775e0ae1bee6817bee2b458138` |
+| `etf_da.py` | 新增 | `9eae4ee0b48f9c816165f2744f90e4d14d8bd6133868d2fe9c3d3eae21bc6b64` |
 | `gpu_runtime.py` | 未改动 | `ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046` |
 | `kr_modules.py` | 未改动 | `7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f` |
-| `m2_da_v2.py` | 新增 | `ccccffb4abf008478992e103b9160e494a8e839b5c33f74995450720631a4bb2` |
+| `m2_da_v2.py` | 新增 | `d2e75bc9026cd571108a869800b86ad715330c39db292e933a1d079cbbd6d48a` |
 | `m2_paderborn_kr.py` | 未改动 | `e86d3c0e737616eeb948e59e7941b67c1c8514c6995af7f170fd2bc991383005` |
 | `make_manifest.py` | 新增 | `3bb3c244f83f2b9c5bf81e5eee9f6e2fec73f8cf681e57cc9b94c9e5e50bbf40` |
 | `results_da1/summary_da1.csv` | 新增（E0、E0′ 结果，与 `da1-results/summary_da1.csv` 相同） | `5429d257f56a0fb41034b2d6657de32ff5d6ce821cfd154a432b7d26b4ac1740` |
@@ -238,19 +246,19 @@ A2 第 4 节写"官方代码未核对（未找到链接）"，现已找到并核
 | `run_check_da2.ps1` | 新增 | `d94ae5fbb8bf7db3b723e788b8465f1963b88178669911f63ce78d2669371f06` |
 | `run_select_etf.ps1` | 新增 | `e11fbb1bb880de2ecdcd0920d76cefa6ee0fa8480c5d534a9b5c7a4cea7fa096` |
 | `run_select_trailer.ps1` | 新增 | `141a30d2aaadc833af33383e54d04ce018cae876e20f38db06e805e12d7f68fa` |
-| `select_hparams_etf.py` | 新增 | `d712eba92c7f01178969f5070fa1d8796a799b61eefc0671db5f0ab295e0f721` |
+| `select_hparams_etf.py` | 新增 | `97a4d217712b4f0eda7fd60ae0e3e4b8fcaf8495ae06c1c5222787a23a852926` |
 | `summarize_da1.py` | 未改动 | `ae4be946d688d767d8d62e6f5482965f58da96c5a122b160e5b02c886f440f1e` |
 | `summarize_da2.py` | 新增 | `546f270f640e760f4a7e172310dd534f9cb065cd13cfdf3289bfc47866d6fa38` |
 | `tests/helpers_synth.py` | 新增 | `eb2ebf5c6b2b507e952ee45f07aa42852c839f0ae2a45a771252fbc1f872a3a2` |
 | `tests/test_analysis.py` | 新增 | `ca2d913a203942c314f6cca353b568f181e26c3c3c4cd8fee50ff15ba881bf20` |
-| `tests/test_baselines.py` | 新增 | `246452339fe60fee53133a7fd15e6cfcfaa2ff79d6f77983e6e825f39c0cac06` |
+| `tests/test_baselines.py` | 新增 | `937f3e5cf27ceef5dddcf5aadab6f34b5022515366d789127da6ce3f406d3053` |
 | `tests/test_da_common.py` | 新增 | `20b43e4fd02f357dfc779be8fef8e4585b278e22c46104d58d4fc07ba069faa2` |
-| `tests/test_delivery.py` | 新增 | `6d30e7e88830f606ae2087d6e199b85022903002a95511da0ec9c24af10ca8c0` |
-| `tests/test_etf_da.py` | 新增 | `f2d2bf1f3436f240ea4ca31eb8b19894662496ae0d1215b7c8b78f76fb56d3c7` |
+| `tests/test_delivery.py` | 新增 | `776ae87b532015ccfcca1185046bd74c2560945801abbb9e9a7d2610b739f07f` |
+| `tests/test_etf_da.py` | 新增 | `e68b4dec418ed4514d68e628e02b7bccd19a09e0c08cf04e89c85c2a200db95d` |
 | `tests/test_integration.py` | 新增 | `827630a1a91fe20169fa7bf04954fcfb60a8b31ea2943b9c43008f39d13153f5` |
-| `tests/test_select.py` | 新增 | `d27f2563d36a74bc675e59b164b3e9246f231f57224fd579bac412246adbf3fb` |
+| `tests/test_select.py` | 新增 | `4265ced821e6430ee9bee2481f3531010775eeeac2fe40a7806e4adec1922e6d` |
 | `verify_bytecode.py` | 未改动 | `8b7aaef8a23e1c41b3a502d1eec935b9fb3f13fb628aaa422b37a5d38e68bb1f` |
-| `code_manifest_A2_1.json`（清单本身，不在清单内） | 新增 | `571b39504d0e9e794865b0469cdae41b445012c222c651c2cbb8997b3626eb49` |
+| `code_manifest_A2_1.json`（清单本身，不在清单内） | 新增 | `be6394e47e7725856f29f592bd8e25f7decf0d0423f6e128b6925c607c2597df` |
 | `verify_log.txt`（不在清单内，核对记录） | 未改动 | `a1e55d043cdd4b603e42b80803dc84a6306f1ef7a4967599a2b3c2ae72514530` |
 | `ref/gpu_runtime_original.cpython-311.pyc`（不在清单内，核对记录） | 未改动 | `88ad881580631f2f2f1b89d7dde0c7502c131425f2ca4e25919a26b0660516db` |
 
@@ -262,10 +270,10 @@ code-da-v1 中的 `run_regression_check.ps1` 与 `addendum_A1_1.md` 没有复制
 | 项目 | 结果 |
 |---|---|
 | E0 回归（H = 0.694737） | **未检查，只能在用户的 GPU 上检查**。沙箱只证明 `m2_paderborn_kr.py`、`kr_modules.py`、`gpu_runtime.py` 与 code-da-v1 逐字节相同（上表），A1.1 的回归通过所依赖的代码没有变化。`run_check_da2.ps1` 第 3 步用同一命令（C1_fold1，种子 0，`--eval-part all`）重跑并以 0.694737 ± 0.005 判定；结果出来后补入本节再推送 |
-| 单元测试 | `python -m unittest discover -s tests`：91 个测试全部通过（冻结清单写出之后的最后一次运行，0 个跳过，约 102 秒） |
-| 测试内容 | ETF 两两余弦（K = 3、5，d = 128）；KL 松弛分配第 3 节的 7 项检查；门控、留一安装校准、强视图一致性降级；k-means 规则的确定性与少于 3 个窗口的情形；伪目标划分只用源域数组（无 `X_val`、`val_*` 的文件也能运行）；选取规则、选取隔离（主划分文件改名后照常运行）与可续跑缓存；`extra_losses` 钩子默认为空；损失非有限时抛错、运行以非零状态退出；真实 C1_fold1 上 `balanced_labels` 与未改动脚本的 `labeled_idx` 相同（E0′，种子 0、1）；OVANet 的 `ova_loss`、`open_entropy` 与官方 `utils/loss.py` 的逐字拷贝在 1e-6 内一致，并与手算闭式值一致；分析脚本与 P1、P2 判定逻辑（合成数据上的通过与各条件不通过）；完全案例与敏感性分析；`results_exp2.json` 的汇总读取；交付检查（py_compile、`.ps1` 纯 ASCII 与括号配对、无 em dash、无 L_new、无 DataLoader、清单哈希与文件一致） |
+| 单元测试 | `python -m unittest discover -s tests`：109 个测试全部通过（审查 v1 修订后、冻结清单写出之后的最后一次运行，0 个跳过，约 131 秒；修订前为 91 个） |
+| 测试内容 | ETF 两两余弦（K = 3、5，d = 128）；KL 松弛分配第 3 节的 7 项检查；门控、留一安装校准、强视图一致性降级；k-means 规则的确定性与少于 3 个窗口的情形；伪目标划分只用源域数组（无 `X_val`、`val_*` 的文件也能运行）；选取规则、选取隔离（主划分文件改名后照常运行）与可续跑缓存；`extra_losses` 钩子默认为空；默认 1500 步调度与 12 个刷新步；第二阶段损失的组成（手算值与运行中的记录）；推理规则的方向与簇号；选取缓存签名不符时拒绝复用；E2/E3/E4 真实运行不带 `--hparams` 被拒绝；损失非有限时抛错、运行以非零状态退出；真实 C1_fold1 上 `balanced_labels` 与未改动脚本的 `labeled_idx` 相同（E0′，种子 0、1）；OVANet 的 `ova_loss`、`open_entropy` 与官方 `utils/loss.py` 的逐字拷贝在 1e-6 内一致，并与手算闭式值一致；分析脚本与 P1、P2 判定逻辑（合成数据上的通过与各条件不通过）；完全案例与敏感性分析；`results_exp2.json` 的汇总读取；交付检查（py_compile、`.ps1` 纯 ASCII 与括号配对、无 em dash、无 L_new、无 DataLoader、清单哈希与文件一致） |
 | 各方法 40 步 CPU 冒烟（e2、e3、e4、trailer、ncdlr、ovanet） | 真实 C1_fold1 划分上全部正常结束（退出码 0，`check_run.py` OK，约 8 到 25 秒）；e3、e4 用测试中合成的 VMD 库。H 没有意义 |
-| 标签打乱、T_eval 置换的泄漏检验 | e2、e3、e4 与三个基线：打乱 T_adapt、T_eval 的标签并置换 T_eval 的特征行后，刷新日志（去掉 `_EVAL_ONLY` 键）、T_adapt 上的最终 z、阈值、k-means 中心、`labeled_idx` 逐元素相同 |
+| 标签打乱、T_eval 置换与替换的泄漏检验 | e2、e3、e4 与三个基线：打乱 T_adapt、T_eval 的标签并置换 T_eval 的特征行后（另有一项把 T_eval 特征整体换成不同数据、标签换成随机标签），刷新日志（去掉 `_EVAL_ONLY` 键）、T_adapt 上的最终 z、阈值、k-means 中心、`labeled_idx` 逐元素相同 |
 | 官方代码对照（沙箱内手工，不随交付） | NCDLR 松弛最优传输与官方 `Imbalanced_SinkhornKnopp`、`Balanced_sinkhorn`、`SKMemory`：传输矩阵最大差 0；TRAILER Sinkhorn 与官方 `SinkhornKnopp`：最大差 3e-7 |
 | 分析脚本复现 A2 第 1 节 | `analyze_da2.py` 在 `results_da1/summary_da1.csv`（sha256 `5429d257…`，脚本内核对）上输出：E0 H 0.651、E0′ H 0.665；已知准确率 0.830、0.775；未知召回 0.566、0.632；未知聚类准确率 0.424、0.500；E0′ − E0 的 H 差 +0.014，95 % 区间 [−0.041, +0.061]，18 个配对运行中 13 个更高。与 A2 第 1 节一致 |
 | `.ps1` | 7 个新增或修改的 `.ps1` 与未改动的 `run_batch_da1.ps1`：纯 ASCII、括号配对、关键字符串存在。**没有在 PowerShell 中运行过**（沙箱没有 pwsh），包括写 `invalid_runs_A2_1.csv` 的代码 |
