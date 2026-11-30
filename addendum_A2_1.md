@@ -291,3 +291,37 @@ code-da-v1 中的 `run_regression_check.ps1` 与 `addendum_A1_1.md` 没有复制
 7. **每个 E3、E4 运行都会重新计算 VMD 库的 sha256**：库有几 GB 时每个运行多出几十秒；若不可接受，需要在冻结前改代码（会改变本节哈希）。
 8. **E0 回归**：在用户 GPU 上的 H 必须是 0.694737 ± 0.005；不通过则不开始任何运行，先排查。
 9. **敏感性分析中无效运行的全部指标记 0（X23 (d)）、未知聚类准确率为 nan 的处理（X23 (c)）**：请确认。
+
+
+## 13. 修订 A2.1-r2：Windows 上的单元测试清理错误（只改测试与 `VmdBank.close()`）
+**发生了什么。** 用户在 Windows 10、Windows PowerShell 5.1、Python 3.11 上运行 `run_check_da2.ps1`：哈希核对通过，单元测试 109 个中出现 9 个错误，全部是 `PermissionError [WinError 32]`，发生在测试结束删除临时目录时（`with` 块退出或 `tearDownClass`）。断言本身都已执行。
+
+**原因。** 测试在临时目录里写合成 VMD 库 `bank.npy`，`etf_da.VmdBank` 用 `np.load(..., mmap_mode='r')` 映射它。测试结束时映射仍在，Windows 不允许删除被映射的文件，Linux 允许，所以沙箱里通过。次要原因：部分测试里的 `np.load(*.npz)` 句柄也没有关闭。这是测试清理的问题，与训练结果无关；真实运行读取的 VMD 库在临时目录之外，脚本只删除或移动结果与日志文件夹，从不删除或覆盖被映射的文件（已逐项检查 `da_common.py`、`da2_common.ps1`、`run_check_da2.ps1`）。
+
+**改了什么。**
+1. `etf_da.py`：`VmdBank` 增加 `close()`（释放映射）和上下文管理器；不改变任何读取、哈希、计算。`rows()` 返回拷贝，所以没有视图越过映射。
+2. 测试：`tests/helpers_synth.py` 新增 `TempDir`，在清理前检查 `/proc/self/fd` 与 `/proc/self/maps`，若临时目录下仍有打开或映射的文件就抛 `AssertionError`，在 Linux 上模拟 Windows 的规则（没有 `/proc` 时不检查）。所有用 `TemporaryDirectory` 的测试都改用它。用到 `VmdBank` 的测试在目录清理前关闭它（`ExitStack`、`tearDownClass`）；`np.load` 的 npz 改为 `with` 读取。新增 2 个测试（`TestWindowsFileRule`：未关闭的库被检出，关闭后通过）。没有删除或放宽任何断言。
+3. `README.md`：文件夹与压缩包名改为 `code-da-v2-1`，加修订说明，测试数改为 111。
+4. 没有改：`m2_paderborn_kr.py`、`kr_modules.py`、`gpu_runtime.py`（sha256 仍是 `e86d3c0e…`、`7dfe0e59…`、`ea887065…`），以及 `da_common.py`、`m2_da_v2.py`、`baselines_da1.py`、`select_hparams_etf.py` 和所有 .ps1。
+
+**到本修订为止，E2、E3、E4、TRAILER、NCDLR、OVANet 没有任何运行（包括超参数选取和 E0 回归、冒烟），也没有任何结果。** 用户的检查在单元测试处停止。
+
+**沙箱测试（CPU，torch 2.15.0、scikit-learn 1.9.1、numpy 2.4.6）：** `python -m unittest discover -s tests`：111 个测试全部通过，0 个跳过，约 135 秒。用修订前的方式（不关闭 `VmdBank`）检验，`TempDir` 会抛 `AssertionError` 并列出 `bank.npy`。没有在 Windows 上运行过。
+
+**新的 sha256（`code-da-v2-1`，取代第 10 节中以下各行；表中未列出的文件与第 10 节相同）：**
+
+| 文件 | 旧 sha256（第 10 节） | 新 sha256 |
+|---|---|---|
+| `README.md` | `bd65dd58fa5313328238dec4f87b4676c75ea17d42d2aa7779e6dd2399008950` | `7dbe82fd8560203a6dd8b8f324366e73f3de98026defa5debaa16be8bfd1ff63` |
+| `etf_da.py` | `9eae4ee0b48f9c816165f2744f90e4d14d8bd6133868d2fe9c3d3eae21bc6b64` | `cb4c644baaf3fadacc093e9597c3ba77d5a860923aabb4f02d4c4c7154e25332` |
+| `tests/helpers_synth.py` | `eb2ebf5c6b2b507e952ee45f07aa42852c839f0ae2a45a771252fbc1f872a3a2` | `24efe65f285df69235ebb8e03958a2b776c6ebf8cb63459d537f92714ab496a5` |
+| `tests/test_analysis.py` | `ca2d913a203942c314f6cca353b568f181e26c3c3c4cd8fee50ff15ba881bf20` | `82cd47eeea1470cbe4bf742cca9bb53b52d17011599fd6dbf155ba67da26e260` |
+| `tests/test_baselines.py` | `937f3e5cf27ceef5dddcf5aadab6f34b5022515366d789127da6ce3f406d3053` | `7e5c180f7d41ffba22b63f96df72d1e1435fff10aa1ad4a0db91f23bc3d94eff` |
+| `tests/test_da_common.py` | `20b43e4fd02f357dfc779be8fef8e4585b278e22c46104d58d4fc07ba069faa2` | `b5b1a2409d68569c39f9a6d37c45cd782d1f9b382a9040e7edec0f7efbe674e9` |
+| `tests/test_delivery.py` | `776ae87b532015ccfcca1185046bd74c2560945801abbb9e9a7d2610b739f07f` | `fcca8cd7913a4b37d40e7eef874b7f3a6e2111cf826dd4229a50281a98e7e965` |
+| `tests/test_etf_da.py` | `e68b4dec418ed4514d68e628e02b7bccd19a09e0c08cf04e89c85c2a200db95d` | `ad569426bc86c83dfbe663d2c134156ea9ee93bc3c8fc433f65c23a4c2b89e1e` |
+| `tests/test_integration.py` | `827630a1a91fe20169fa7bf04954fcfb60a8b31ea2943b9c43008f39d13153f5` | `b5ab35675b606c43d88f17191213c70966071c530e044a5c5ccaab46bf809f32` |
+| `tests/test_select.py` | `4265ced821e6430ee9bee2481f3531010775eeeac2fe40a7806e4adec1922e6d` | `de69648b593c8297dc6704627c4f34244bb52eaa6ef8e5034024390b0d1ac29d` |
+| `code_manifest_A2_1.json`（清单本身） | `be6394e47e7725856f29f592bd8e25f7decf0d0423f6e128b6925c607c2597df` | `9a11acea24e6d0603a015144e2ca9a0b2f83e1d434af2424f7662f65ab48984f` |
+
+清单仍列出 34 个文件。第 11 节中的测试数 109 由本节的 111 取代。
