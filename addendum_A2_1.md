@@ -325,3 +325,17 @@ code-da-v1 中的 `run_regression_check.ps1` 与 `addendum_A1_1.md` 没有复制
 | `code_manifest_A2_1.json`（清单本身） | `be6394e47e7725856f29f592bd8e25f7decf0d0423f6e128b6925c607c2597df` | `9a11acea24e6d0603a015144e2ca9a0b2f83e1d434af2424f7662f65ab48984f` |
 
 清单仍列出 34 个文件。第 11 节中的测试数 109 由本节的 111 取代。
+
+
+## 14. 阶段 (a) 结果：用户机器上的检查通过（`run_check_da2.ps1`）
+**时间与机器。** 用户本地时间 2026-11-30T13:08:27（E0 回归）和 2026-11-30T13:09:15（检查结束）；用户的 RTX 2060 机器，Windows PowerShell 5.1。代码为 `code-da-v2-1`（分支 `code-da-v2-1`）。
+
+**结果（`check_PASS.txt`、`regression_result.txt`）。**
+1. 哈希核对：清单 `code_manifest_A2_1.json` 的 sha256 为 `9a11acea24e6d0603a015144e2ca9a0b2f83e1d434af2424f7662f65ab48984f`，与第 13 节一致；`check_PASS.txt` 中的 34 个文件哈希与交付的清单逐项相同（已核对）。
+2. 单元测试：111 个全部通过（Windows）。第 13 节的 `PermissionError [WinError 32]` 问题就此解决。
+3. E0 回归：`DA2_REG_E0_C1_f1_seed0_all`，n_val=800，n_labeled=64，n_unlabeled=1376；known_acc=0.600000，unk_recall=0.825000，H=0.694737；目标 0.694737，容差 0.005，|dH|=0.000000（与 A1.1 完全相同）。数据 sha256 `cd9b1f679531ecd2786e85bc81633132c4fb05dd8e1c8ff97dcd28aa93c5b746`。结果：PASS。
+4. 冒烟：E2、E3、E4、TRAILER、NCDLR、OVANet 各 40 步的 GPU 运行均通过。冒烟的 H 值没有意义，未查看，也不用于任何决定。
+
+**状态。** 到本节为止，没有进行任何超参数选取，也没有任何正式批处理运行；除上述 E0 回归与冒烟外没有其他运行，也没有任何结果。
+
+**下一步。** 本节推送之后，才可以开始阶段 (b1)（E4 超参数选取）和 (c1)（TRAILER 超参数选取）。本节推送之前，不进行任何选取或正式运行。
