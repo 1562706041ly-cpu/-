@@ -1,0 +1,131 @@
+=== complete_case ===
+runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18
+split-level means (mean over 6 splits of the per-split seed means):
+  arm                        H             KNO             UNK  KNO_class_mean known_false_unk unk_cluster_acc             NMI
+  E0                     0.651           0.830           0.566           0.819           0.125           0.424           0.564
+  E0'                    0.665           0.775           0.632           0.764           0.168           0.500           0.590
+  E2                     0.326           0.733           0.267           0.703           0.254           0.231           0.521
+  E3                     0.275           0.653           0.253           0.647           0.161           0.223           0.526
+  E4                     0.298           0.684           0.357           0.658           0.211           0.294           0.444
+  E4[kmeans]             0.298           0.684           0.357           0.658           0.211           0.323           0.492
+  E2[nearest]            0.326           0.733           0.267           0.703           0.254           0.191           0.462
+H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346
+comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A > B):
+  E0'         - E0       H               +0.014 [-0.041, +0.061] higher 13/18
+  E0'         - E0       KNO             -0.055 [-0.125, +0.010] higher 7/18
+  E0'         - E0       UNK             +0.066 [+0.040, +0.092] higher 15/18
+  E0'         - E0       KNO_class_mean  -0.054 [-0.126, +0.013] higher 6/18
+  E0'         - E0       known_false_unk +0.043 [-0.011, +0.098] higher 8/18
+  E0'         - E0       unk_cluster_acc +0.076 [+0.037, +0.116] higher 16/18
+  E0'         - E0       NMI             +0.026 [-0.000, +0.062] higher 10/18
+  E4          - E0'      H               -0.367 [-0.542, -0.184] higher 2/18
+  E4          - E0'      KNO             -0.091 [-0.235, +0.031] higher 9/18
+  E4          - E0'      UNK             -0.275 [-0.551, -0.023] higher 7/18
+  E4          - E0'      KNO_class_mean  -0.106 [-0.224, -0.002] higher 7/18
+  E4          - E0'      known_false_unk +0.043 [-0.175, +0.228] higher 9/18
+  E4          - E0'      unk_cluster_acc -0.206 [-0.368, -0.045] higher 5/18
+  E4          - E0'      NMI             -0.146 [-0.243, -0.065] higher 4/18
+  E4          - E3       H               +0.023 [-0.054, +0.110] higher 8/18
+  E4          - E3       KNO             +0.031 [-0.024, +0.092] higher 6/18
+  E4          - E3       UNK             +0.104 [-0.014, +0.239] higher 9/18
+  E4          - E3       KNO_class_mean  +0.012 [-0.032, +0.069] higher 6/18
+  E4          - E3       known_false_unk +0.051 [-0.030, +0.137] higher 10/18
+  E4          - E3       unk_cluster_acc +0.071 [-0.025, +0.190] higher 8/14 nan_pairs=4
+  E4          - E3       NMI             -0.082 [-0.196, -0.003] higher 7/14 nan_pairs=4
+  E4[kmeans]  - E0'      H               -0.367 [-0.542, -0.184] higher 2/18
+  E4[kmeans]  - E0'      KNO             -0.091 [-0.235, +0.031] higher 9/18
+  E4[kmeans]  - E0'      UNK             -0.275 [-0.551, -0.023] higher 7/18
+  E4[kmeans]  - E0'      KNO_class_mean  -0.106 [-0.224, -0.002] higher 7/18
+  E4[kmeans]  - E0'      known_false_unk +0.043 [-0.175, +0.228] higher 9/18
+  E4[kmeans]  - E0'      unk_cluster_acc -0.177 [-0.348, -0.008] higher 5/13 nan_pairs=5
+  E4[kmeans]  - E0'      NMI             -0.098 [-0.204, -0.010] higher 5/13 nan_pairs=5
+  E4[kmeans]  - E3       H               +0.023 [-0.054, +0.110] higher 8/18
+  E4[kmeans]  - E3       KNO             +0.031 [-0.024, +0.092] higher 6/18
+  E4[kmeans]  - E3       UNK             +0.104 [-0.014, +0.239] higher 9/18
+  E4[kmeans]  - E3       KNO_class_mean  +0.012 [-0.032, +0.069] higher 6/18
+  E4[kmeans]  - E3       known_false_unk +0.051 [-0.030, +0.137] higher 10/18
+  E4[kmeans]  - E3       unk_cluster_acc +0.099 [-0.044, +0.245] higher 8/11 nan_pairs=7
+  E4[kmeans]  - E3       NMI             -0.034 [-0.157, +0.058] higher 7/11 nan_pairs=7
+  E3          - E0'      H               -0.390 [-0.594, -0.157] higher 2/18
+  E3          - E0'      KNO             -0.122 [-0.306, +0.010] higher 8/18
+  E3          - E0'      UNK             -0.379 [-0.603, -0.127] higher 3/18
+  E3          - E0'      KNO_class_mean  -0.118 [-0.275, +0.003] higher 6/18
+  E3          - E0'      known_false_unk -0.007 [-0.158, +0.118] higher 6/18
+  E3          - E0'      unk_cluster_acc -0.277 [-0.425, -0.100] higher 3/14 nan_pairs=4
+  E3          - E0'      NMI             -0.064 [-0.136, -0.015] higher 4/14 nan_pairs=4
+  E2          - E0'      H               -0.339 [-0.517, -0.148] higher 2/18
+  E2          - E0'      KNO             -0.042 [-0.149, +0.052] higher 11/18
+  E2          - E0'      UNK             -0.365 [-0.573, -0.154] higher 3/18
+  E2          - E0'      KNO_class_mean  -0.062 [-0.185, +0.042] higher 9/18
+  E2          - E0'      known_false_unk +0.086 [-0.027, +0.227] higher 8/18
+  E2          - E0'      unk_cluster_acc -0.269 [-0.380, -0.144] higher 1/15 nan_pairs=3
+  E2          - E0'      NMI             -0.069 [-0.130, -0.010] higher 4/15 nan_pairs=3
+P1: NOT PASSED  conditions={'mean_gt_0': False, 'higher_ge_12': False, 'ci_lo_gt_m001': False}
+P2: NOT PASSED  conditions={'acc_mean_gt_0': True, 'acc_higher_ge_12': False, 'dH_ci_lo_gt_m002': False}
+
+=== sensitivity_invalid_as_0 ===
+runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18
+split-level means (mean over 6 splits of the per-split seed means):
+  arm                        H             KNO             UNK  KNO_class_mean known_false_unk unk_cluster_acc             NMI
+  E0                     0.651           0.830           0.566           0.819           0.125           0.424           0.564
+  E0'                    0.665           0.775           0.632           0.764           0.168           0.500           0.590
+  E2                     0.326           0.733           0.267           0.703           0.254           0.231           0.521
+  E3                     0.275           0.653           0.253           0.647           0.161           0.223           0.526
+  E4                     0.298           0.684           0.357           0.658           0.211           0.294           0.444
+  E4[kmeans]             0.298           0.684           0.357           0.658           0.211           0.323           0.492
+  E2[nearest]            0.326           0.733           0.267           0.703           0.254           0.191           0.462
+H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346
+comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A > B):
+  E0'         - E0       H               +0.014 [-0.041, +0.061] higher 13/18
+  E0'         - E0       KNO             -0.055 [-0.125, +0.010] higher 7/18
+  E0'         - E0       UNK             +0.066 [+0.040, +0.092] higher 15/18
+  E0'         - E0       KNO_class_mean  -0.054 [-0.126, +0.013] higher 6/18
+  E0'         - E0       known_false_unk +0.043 [-0.011, +0.098] higher 8/18
+  E0'         - E0       unk_cluster_acc +0.076 [+0.037, +0.116] higher 16/18
+  E0'         - E0       NMI             +0.026 [-0.000, +0.062] higher 10/18
+  E4          - E0'      H               -0.367 [-0.542, -0.184] higher 2/18
+  E4          - E0'      KNO             -0.091 [-0.235, +0.031] higher 9/18
+  E4          - E0'      UNK             -0.275 [-0.551, -0.023] higher 7/18
+  E4          - E0'      KNO_class_mean  -0.106 [-0.224, -0.002] higher 7/18
+  E4          - E0'      known_false_unk +0.043 [-0.175, +0.228] higher 9/18
+  E4          - E0'      unk_cluster_acc -0.206 [-0.368, -0.045] higher 5/18
+  E4          - E0'      NMI             -0.146 [-0.243, -0.065] higher 4/18
+  E4          - E3       H               +0.023 [-0.054, +0.110] higher 8/18
+  E4          - E3       KNO             +0.031 [-0.024, +0.092] higher 6/18
+  E4          - E3       UNK             +0.104 [-0.014, +0.239] higher 9/18
+  E4          - E3       KNO_class_mean  +0.012 [-0.032, +0.069] higher 6/18
+  E4          - E3       known_false_unk +0.051 [-0.030, +0.137] higher 10/18
+  E4          - E3       unk_cluster_acc +0.071 [-0.025, +0.190] higher 8/14 nan_pairs=4
+  E4          - E3       NMI             -0.082 [-0.196, -0.003] higher 7/14 nan_pairs=4
+  E4[kmeans]  - E0'      H               -0.367 [-0.542, -0.184] higher 2/18
+  E4[kmeans]  - E0'      KNO             -0.091 [-0.235, +0.031] higher 9/18
+  E4[kmeans]  - E0'      UNK             -0.275 [-0.551, -0.023] higher 7/18
+  E4[kmeans]  - E0'      KNO_class_mean  -0.106 [-0.224, -0.002] higher 7/18
+  E4[kmeans]  - E0'      known_false_unk +0.043 [-0.175, +0.228] higher 9/18
+  E4[kmeans]  - E0'      unk_cluster_acc -0.177 [-0.348, -0.008] higher 5/13 nan_pairs=5
+  E4[kmeans]  - E0'      NMI             -0.098 [-0.204, -0.010] higher 5/13 nan_pairs=5
+  E4[kmeans]  - E3       H               +0.023 [-0.054, +0.110] higher 8/18
+  E4[kmeans]  - E3       KNO             +0.031 [-0.024, +0.092] higher 6/18
+  E4[kmeans]  - E3       UNK             +0.104 [-0.014, +0.239] higher 9/18
+  E4[kmeans]  - E3       KNO_class_mean  +0.012 [-0.032, +0.069] higher 6/18
+  E4[kmeans]  - E3       known_false_unk +0.051 [-0.030, +0.137] higher 10/18
+  E4[kmeans]  - E3       unk_cluster_acc +0.099 [-0.044, +0.245] higher 8/11 nan_pairs=7
+  E4[kmeans]  - E3       NMI             -0.034 [-0.157, +0.058] higher 7/11 nan_pairs=7
+  E3          - E0'      H               -0.390 [-0.594, -0.157] higher 2/18
+  E3          - E0'      KNO             -0.122 [-0.306, +0.010] higher 8/18
+  E3          - E0'      UNK             -0.379 [-0.603, -0.127] higher 3/18
+  E3          - E0'      KNO_class_mean  -0.118 [-0.275, +0.003] higher 6/18
+  E3          - E0'      known_false_unk -0.007 [-0.158, +0.118] higher 6/18
+  E3          - E0'      unk_cluster_acc -0.277 [-0.425, -0.100] higher 3/14 nan_pairs=4
+  E3          - E0'      NMI             -0.064 [-0.136, -0.015] higher 4/14 nan_pairs=4
+  E2          - E0'      H               -0.339 [-0.517, -0.148] higher 2/18
+  E2          - E0'      KNO             -0.042 [-0.149, +0.052] higher 11/18
+  E2          - E0'      UNK             -0.365 [-0.573, -0.154] higher 3/18
+  E2          - E0'      KNO_class_mean  -0.062 [-0.185, +0.042] higher 9/18
+  E2          - E0'      known_false_unk +0.086 [-0.027, +0.227] higher 8/18
+  E2          - E0'      unk_cluster_acc -0.269 [-0.380, -0.144] higher 1/15 nan_pairs=3
+  E2          - E0'      NMI             -0.069 [-0.130, -0.010] higher 4/15 nan_pairs=3
+P1: NOT PASSED  conditions={'mean_gt_0': False, 'higher_ge_12': False, 'ci_lo_gt_m001': False}
+P2: NOT PASSED  conditions={'acc_mean_gt_0': True, 'acc_higher_ge_12': False, 'dH_ci_lo_gt_m002': False}
+
+invalid runs listed: 0
