@@ -1,5 +1,5 @@
 === complete_case ===
-runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18
+runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18, TRAILER=18, NCDLR=18, OVANet=18
 split-level means (mean over 6 splits of the per-split seed means):
   arm                        H             KNO             UNK  KNO_class_mean known_false_unk unk_cluster_acc             NMI
   E0                     0.651           0.830           0.566           0.819           0.125           0.424           0.564
@@ -9,7 +9,10 @@ split-level means (mean over 6 splits of the per-split seed means):
   E4                     0.298           0.684           0.357           0.658           0.211           0.294           0.444
   E4[kmeans]             0.298           0.684           0.357           0.658           0.211           0.323           0.492
   E2[nearest]            0.326           0.733           0.267           0.703           0.254           0.191           0.462
-H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346
+  TRAILER                0.139           0.082           1.000           0.105           0.918           0.791           0.538
+  NCDLR                  0.559           0.641           0.620           0.640           0.260           0.443           0.547
+  OVANet                 0.042           0.926           0.023           0.921           0.020           0.019           0.422
+H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346; TRAILER fold1 0.108 fold3 0.171; NCDLR fold1 0.457 fold3 0.661; OVANet fold1 0.055 fold3 0.029
 comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A > B):
   E0'         - E0       H               +0.014 [-0.041, +0.061] higher 13/18
   E0'         - E0       KNO             -0.055 [-0.125, +0.010] higher 7/18
@@ -60,11 +63,53 @@ comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A 
   E2          - E0'      known_false_unk +0.086 [-0.027, +0.227] higher 8/18
   E2          - E0'      unk_cluster_acc -0.269 [-0.380, -0.144] higher 1/15 nan_pairs=3
   E2          - E0'      NMI             -0.069 [-0.130, -0.010] higher 4/15 nan_pairs=3
+  E4          - TRAILER  H               +0.159 [+0.029, +0.329] higher 11/18
+  E4          - TRAILER  KNO             +0.602 [+0.400, +0.787] higher 18/18
+  E4          - TRAILER  UNK             -0.643 [-0.844, -0.458] higher 0/18
+  E4          - TRAILER  KNO_class_mean  +0.554 [+0.354, +0.754] higher 18/18
+  E4          - TRAILER  known_false_unk -0.706 [-0.893, -0.510] higher 0/18
+  E4          - TRAILER  unk_cluster_acc -0.497 [-0.661, -0.321] higher 1/18
+  E4          - TRAILER  NMI             -0.094 [-0.255, +0.062] higher 5/18
+  E4          - NCDLR    H               -0.261 [-0.451, -0.081] higher 4/18
+  E4          - NCDLR    KNO             +0.043 [-0.071, +0.174] higher 10/18
+  E4          - NCDLR    UNK             -0.263 [-0.497, -0.048] higher 7/18
+  E4          - NCDLR    KNO_class_mean  +0.018 [-0.093, +0.141] higher 10/18
+  E4          - NCDLR    known_false_unk -0.049 [-0.189, +0.074] higher 8/18
+  E4          - NCDLR    unk_cluster_acc -0.149 [-0.311, +0.025] higher 8/18
+  E4          - NCDLR    NMI             -0.103 [-0.220, +0.016] higher 8/18
+  E4          - OVANet   H               +0.256 [+0.092, +0.445] higher 10/18
+  E4          - OVANet   KNO             -0.241 [-0.483, -0.058] higher 2/18
+  E4          - OVANet   UNK             +0.333 [+0.144, +0.509] higher 11/18
+  E4          - OVANet   KNO_class_mean  -0.262 [-0.507, -0.084] higher 2/18
+  E4          - OVANet   known_false_unk +0.192 [+0.017, +0.409] higher 9/18
+  E4          - OVANet   unk_cluster_acc +0.275 [+0.120, +0.421] higher 9/14 nan_pairs=4
+  E4          - OVANet   NMI             +0.021 [-0.063, +0.100] higher 8/14 nan_pairs=4
+  TRAILER     - E0'      H               -0.526 [-0.617, -0.426] higher 0/18
+  TRAILER     - E0'      KNO             -0.693 [-0.828, -0.567] higher 0/18
+  TRAILER     - E0'      UNK             +0.368 [+0.278, +0.470] higher 18/18
+  TRAILER     - E0'      KNO_class_mean  -0.660 [-0.810, -0.522] higher 0/18
+  TRAILER     - E0'      known_false_unk +0.750 [+0.630, +0.863] higher 18/18
+  TRAILER     - E0'      unk_cluster_acc +0.291 [+0.183, +0.388] higher 17/18
+  TRAILER     - E0'      NMI             -0.052 [-0.164, +0.055] higher 9/18
+  NCDLR       - E0'      H               -0.106 [-0.206, -0.017] higher 6/18
+  NCDLR       - E0'      KNO             -0.133 [-0.201, -0.053] higher 6/18
+  NCDLR       - E0'      UNK             -0.012 [-0.141, +0.103] higher 11/18
+  NCDLR       - E0'      KNO_class_mean  -0.124 [-0.198, -0.040] higher 6/18
+  NCDLR       - E0'      known_false_unk +0.092 [-0.007, +0.186] higher 11/18
+  NCDLR       - E0'      unk_cluster_acc -0.058 [-0.129, +0.015] higher 5/18
+  NCDLR       - E0'      NMI             -0.043 [-0.153, +0.047] higher 8/18
+  OVANet      - E0'      H               -0.623 [-0.694, -0.547] higher 0/18
+  OVANet      - E0'      KNO             +0.151 [+0.054, +0.271] higher 17/18
+  OVANet      - E0'      UNK             -0.608 [-0.701, -0.517] higher 0/18
+  OVANet      - E0'      KNO_class_mean  +0.156 [+0.059, +0.298] higher 16/18
+  OVANet      - E0'      known_false_unk -0.148 [-0.290, -0.009] higher 4/18
+  OVANet      - E0'      unk_cluster_acc -0.481 [-0.518, -0.440] higher 0/14 nan_pairs=4
+  OVANet      - E0'      NMI             -0.168 [-0.217, -0.119] higher 0/14 nan_pairs=4
 P1: NOT PASSED  conditions={'mean_gt_0': False, 'higher_ge_12': False, 'ci_lo_gt_m001': False}
 P2: NOT PASSED  conditions={'acc_mean_gt_0': True, 'acc_higher_ge_12': False, 'dH_ci_lo_gt_m002': False}
 
 === sensitivity_invalid_as_0 ===
-runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18
+runs per arm: E0=18, E0'=18, E2=18, E3=18, E4=18, E4[kmeans]=18, E2[nearest]=18, TRAILER=18, NCDLR=18, OVANet=18
 split-level means (mean over 6 splits of the per-split seed means):
   arm                        H             KNO             UNK  KNO_class_mean known_false_unk unk_cluster_acc             NMI
   E0                     0.651           0.830           0.566           0.819           0.125           0.424           0.564
@@ -74,7 +119,10 @@ split-level means (mean over 6 splits of the per-split seed means):
   E4                     0.298           0.684           0.357           0.658           0.211           0.294           0.444
   E4[kmeans]             0.298           0.684           0.357           0.658           0.211           0.323           0.492
   E2[nearest]            0.326           0.733           0.267           0.703           0.254           0.191           0.462
-H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346
+  TRAILER                0.139           0.082           1.000           0.105           0.918           0.791           0.538
+  NCDLR                  0.559           0.641           0.620           0.640           0.260           0.443           0.547
+  OVANet                 0.042           0.926           0.023           0.921           0.020           0.019           0.422
+H by fold (descriptive): E0 fold1 0.636 fold3 0.666; E0' fold1 0.621 fold3 0.710; E2 fold1 0.306 fold3 0.346; E3 fold1 0.203 fold3 0.347; E4 fold1 0.205 fold3 0.391; E4[kmeans] fold1 0.205 fold3 0.391; E2[nearest] fold1 0.306 fold3 0.346; TRAILER fold1 0.108 fold3 0.171; NCDLR fold1 0.457 fold3 0.661; OVANet fold1 0.055 fold3 0.029
 comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A > B):
   E0'         - E0       H               +0.014 [-0.041, +0.061] higher 13/18
   E0'         - E0       KNO             -0.055 [-0.125, +0.010] higher 7/18
@@ -125,6 +173,48 @@ comparisons A - B (mean diff, bootstrap 95 % CI over splits, paired runs with A 
   E2          - E0'      known_false_unk +0.086 [-0.027, +0.227] higher 8/18
   E2          - E0'      unk_cluster_acc -0.269 [-0.380, -0.144] higher 1/15 nan_pairs=3
   E2          - E0'      NMI             -0.069 [-0.130, -0.010] higher 4/15 nan_pairs=3
+  E4          - TRAILER  H               +0.159 [+0.029, +0.329] higher 11/18
+  E4          - TRAILER  KNO             +0.602 [+0.400, +0.787] higher 18/18
+  E4          - TRAILER  UNK             -0.643 [-0.844, -0.458] higher 0/18
+  E4          - TRAILER  KNO_class_mean  +0.554 [+0.354, +0.754] higher 18/18
+  E4          - TRAILER  known_false_unk -0.706 [-0.893, -0.510] higher 0/18
+  E4          - TRAILER  unk_cluster_acc -0.497 [-0.661, -0.321] higher 1/18
+  E4          - TRAILER  NMI             -0.094 [-0.255, +0.062] higher 5/18
+  E4          - NCDLR    H               -0.261 [-0.451, -0.081] higher 4/18
+  E4          - NCDLR    KNO             +0.043 [-0.071, +0.174] higher 10/18
+  E4          - NCDLR    UNK             -0.263 [-0.497, -0.048] higher 7/18
+  E4          - NCDLR    KNO_class_mean  +0.018 [-0.093, +0.141] higher 10/18
+  E4          - NCDLR    known_false_unk -0.049 [-0.189, +0.074] higher 8/18
+  E4          - NCDLR    unk_cluster_acc -0.149 [-0.311, +0.025] higher 8/18
+  E4          - NCDLR    NMI             -0.103 [-0.220, +0.016] higher 8/18
+  E4          - OVANet   H               +0.256 [+0.092, +0.445] higher 10/18
+  E4          - OVANet   KNO             -0.241 [-0.483, -0.058] higher 2/18
+  E4          - OVANet   UNK             +0.333 [+0.144, +0.509] higher 11/18
+  E4          - OVANet   KNO_class_mean  -0.262 [-0.507, -0.084] higher 2/18
+  E4          - OVANet   known_false_unk +0.192 [+0.017, +0.409] higher 9/18
+  E4          - OVANet   unk_cluster_acc +0.275 [+0.120, +0.421] higher 9/14 nan_pairs=4
+  E4          - OVANet   NMI             +0.021 [-0.063, +0.100] higher 8/14 nan_pairs=4
+  TRAILER     - E0'      H               -0.526 [-0.617, -0.426] higher 0/18
+  TRAILER     - E0'      KNO             -0.693 [-0.828, -0.567] higher 0/18
+  TRAILER     - E0'      UNK             +0.368 [+0.278, +0.470] higher 18/18
+  TRAILER     - E0'      KNO_class_mean  -0.660 [-0.810, -0.522] higher 0/18
+  TRAILER     - E0'      known_false_unk +0.750 [+0.630, +0.863] higher 18/18
+  TRAILER     - E0'      unk_cluster_acc +0.291 [+0.183, +0.388] higher 17/18
+  TRAILER     - E0'      NMI             -0.052 [-0.164, +0.055] higher 9/18
+  NCDLR       - E0'      H               -0.106 [-0.206, -0.017] higher 6/18
+  NCDLR       - E0'      KNO             -0.133 [-0.201, -0.053] higher 6/18
+  NCDLR       - E0'      UNK             -0.012 [-0.141, +0.103] higher 11/18
+  NCDLR       - E0'      KNO_class_mean  -0.124 [-0.198, -0.040] higher 6/18
+  NCDLR       - E0'      known_false_unk +0.092 [-0.007, +0.186] higher 11/18
+  NCDLR       - E0'      unk_cluster_acc -0.058 [-0.129, +0.015] higher 5/18
+  NCDLR       - E0'      NMI             -0.043 [-0.153, +0.047] higher 8/18
+  OVANet      - E0'      H               -0.623 [-0.694, -0.547] higher 0/18
+  OVANet      - E0'      KNO             +0.151 [+0.054, +0.271] higher 17/18
+  OVANet      - E0'      UNK             -0.608 [-0.701, -0.517] higher 0/18
+  OVANet      - E0'      KNO_class_mean  +0.156 [+0.059, +0.298] higher 16/18
+  OVANet      - E0'      known_false_unk -0.148 [-0.290, -0.009] higher 4/18
+  OVANet      - E0'      unk_cluster_acc -0.481 [-0.518, -0.440] higher 0/14 nan_pairs=4
+  OVANet      - E0'      NMI             -0.168 [-0.217, -0.119] higher 0/14 nan_pairs=4
 P1: NOT PASSED  conditions={'mean_gt_0': False, 'higher_ge_12': False, 'ci_lo_gt_m001': False}
 P2: NOT PASSED  conditions={'acc_mean_gt_0': True, 'acc_higher_ge_12': False, 'dH_ci_lo_gt_m002': False}
 
