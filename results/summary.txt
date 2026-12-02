@@ -1,0 +1,334 @@
+== split mean (over 6 splits) per seed, and mean over 18 runs; spread = range of the per-seed split means ==
+variant                  KNO     UNK       H   ucAcc     NMI rec_imp  rec_u3  rec_u4  misrec   H/seed            misrec total/255
+E0p_native             0.778   0.612   0.667   0.476   0.583   0.269   0.894   0.730    20.0   0.670,0.671,0.658 (range 0.013)
+E0p_otsu               0.901   0.543   0.659   0.471   0.640   0.153   0.871   0.684    18.3   0.683,0.640,0.654 (range 0.042)
+HC_otsu                0.622   0.682   0.591   0.621   0.785   0.516   0.997   0.620    25.7   0.584,0.593,0.594 (range 0.010)
+FUS_otsu               0.835   0.646   0.681   0.620   0.714   0.342   0.960   0.713    22.7   0.713,0.671,0.660 (range 0.053)
+R_FUS                  0.727   0.829   0.732   0.790   0.821   0.842   0.967   0.753    20.3   0.744,0.655,0.798 (range 0.143)
+R_FUS_knn              0.634   0.806   0.673   0.774   0.830   0.734   0.960   0.798    28.7   0.717,0.622,0.681 (range 0.095)
+R_FUS_small            0.476   0.731   0.552   0.707   0.842   0.485   0.967   0.805    41.3   0.553,0.556,0.548 (range 0.008)
+R_FUS_pooledNull       0.835   0.664   0.694   0.638   0.726   0.384   0.960   0.722    22.3   0.713,0.686,0.683 (range 0.030)
+R_FUS_oracleWhich      0.778   0.865   0.781   0.833   0.819   0.954   0.960   0.757    12.3   0.806,0.781,0.757 (range 0.049)
+R_FUS_alwaysSplit0     0.746   0.797   0.731   0.762   0.807   0.760   0.967   0.744    18.7   0.743,0.671,0.778 (range 0.108)
+R_E0p                  0.881   0.554   0.658   0.486   0.651   0.177   0.871   0.693    19.0   0.683,0.642,0.648 (range 0.041)
+R_HC                   0.552   0.845   0.600   0.780   0.863   0.850   0.997   0.757    24.7   0.572,0.662,0.566 (range 0.096)
+
+== per split H: seed mean [min, max] ==
+variant                           C1_f1              C1_f3              C2_f1              C2_f3              C3_f1              C3_f3
+E0p_native            0.671 [0.64,0.71]  0.784 [0.73,0.85]  0.638 [0.62,0.65]  0.545 [0.48,0.62]  0.595 [0.54,0.63]  0.767 [0.73,0.79]
+E0p_otsu              0.715 [0.60,0.80]  0.720 [0.71,0.73]  0.695 [0.61,0.75]  0.445 [0.44,0.46]  0.654 [0.58,0.70]  0.727 [0.66,0.76]
+HC_otsu               0.629 [0.61,0.66]  0.567 [0.55,0.59]  0.670 [0.65,0.70]  0.664 [0.66,0.67]  0.513 [0.50,0.52]  0.501 [0.45,0.56]
+FUS_otsu              0.601 [0.52,0.75]  0.761 [0.75,0.77]  0.803 [0.78,0.82]  0.497 [0.49,0.50]  0.701 [0.68,0.72]  0.725 [0.67,0.77]
+R_FUS                 0.537 [0.52,0.56]  0.952 [0.92,0.98]  0.809 [0.52,0.98]  0.696 [0.69,0.70]  0.603 [0.48,0.81]  0.796 [0.71,0.88]
+R_FUS_knn             0.614 [0.52,0.79]  0.594 [0.56,0.62]  0.950 [0.93,0.98]  0.584 [0.36,0.70]  0.834 [0.81,0.85]  0.464 [0.45,0.48]
+R_FUS_small           0.537 [0.52,0.56]  0.952 [0.92,0.98]  0.519 [0.51,0.53]  0.354 [0.35,0.36]  0.487 [0.46,0.52]  0.464 [0.45,0.48]
+R_FUS_pooledNull      0.601 [0.52,0.75]  0.836 [0.77,0.90]  0.803 [0.78,0.82]  0.497 [0.49,0.50]  0.701 [0.68,0.72]  0.725 [0.67,0.77]
+R_FUS_oracleWhich     0.614 [0.52,0.79]  0.952 [0.92,0.98]  0.950 [0.93,0.98]  0.696 [0.69,0.70]  0.834 [0.81,0.85]  0.640 [0.55,0.71]
+R_FUS_alwaysSplit0    0.535 [0.52,0.55]  0.891 [0.87,0.92]  0.809 [0.52,0.98]  0.696 [0.69,0.70]  0.591 [0.48,0.81]  0.862 [0.80,0.91]
+R_E0p                 0.721 [0.61,0.81]  0.753 [0.71,0.81]  0.695 [0.61,0.75]  0.445 [0.44,0.46]  0.654 [0.58,0.70]  0.678 [0.51,0.76]
+R_HC                  0.604 [0.58,0.62]  1.000 [1.00,1.00]  0.542 [0.54,0.54]  0.664 [0.66,0.67]  0.586 [0.57,0.60]  0.204 [0.00,0.56]
+
+== per split, seed mean: KNO / UNK / impeller recall / ucAcc / misrec ==
+E0p_native
+         KNO    UNK  rec_imp  ucAcc    NMI  misrec
+split                                             
+C1_f1  0.612  0.744    0.608  0.411  0.395   3.000
+C1_f3  0.942  0.674    0.474  0.542  0.626   2.333
+C2_f1  0.615  0.663    0.091  0.611  0.654   5.000
+C2_f3  0.897  0.393    0.250  0.345  0.690   4.000
+C3_f1  0.758  0.494    0.043  0.453  0.496   3.667
+C3_f3  0.848  0.702    0.147  0.498  0.637   2.000
+E0p_otsu
+         KNO    UNK  rec_imp  ucAcc    NMI  misrec
+split                                             
+C1_f1  0.774  0.676    0.296  0.566  0.576   3.667
+C1_f3  0.973  0.572    0.147  0.523  0.678   2.000
+C2_f1  0.948  0.553    0.108  0.418  0.636   3.333
+C2_f3  0.993  0.287    0.128  0.251  0.728   4.000
+C3_f1  0.849  0.541    0.075  0.455  0.583   3.333
+C3_f3  0.865  0.627    0.167  0.613  0.641   2.000
+HC_otsu
+         KNO    UNK  rec_imp  ucAcc    NMI  misrec
+split                                             
+C1_f1  0.501  0.845    0.677  0.617  0.749   6.000
+C1_f3  1.000  0.396    0.000  0.361  0.747   2.667
+C2_f1  0.576  0.800    0.489  0.694  0.770   6.333
+C2_f3  0.880  0.533    0.987  0.533  0.853   2.667
+C3_f1  0.417  0.669    0.059  0.669  0.829   8.000
+C3_f3  0.358  0.853    0.885  0.853  0.761   0.000
+FUS_otsu
+         KNO    UNK  rec_imp  ucAcc    NMI  misrec
+split                                             
+C1_f1  0.456  0.953    0.892  0.900  0.704   5.667
+C1_f3  0.984  0.620    0.288  0.620  0.719   2.000
+C2_f1  0.922  0.714    0.204  0.654  0.774   4.333
+C2_f3  0.993  0.331    0.295  0.292  0.755   4.000
+C3_f1  0.815  0.617    0.091  0.613  0.660   4.667
+C3_f3  0.838  0.640    0.282  0.640  0.673   2.000
+R_FUS
+         KNO    UNK  rec_imp  ucAcc    NMI  misrec
+split                                             
+C1_f1  0.373  0.962    0.919  0.879  0.744   6.333
+C1_f3  0.984  0.924    0.904  0.910  0.896   0.000
+C2_f1  0.747  0.903    0.720  0.890  0.917   4.000
+C2_f3  0.993  0.536    1.000  0.436  0.861   2.000
+C3_f1  0.535  0.759    0.505  0.746  0.748   5.667
+C3_f3  0.730  0.889    1.000  0.878  0.759   2.333
+
+== paired differences over 18 runs (mean; bootstrap 95 % CI over the 6 splits of per-split seed means; runs higher / lower) ==
+R_FUS                - E0p_native  H       mean +0.066  CI [-0.032, +0.143]  higher 11/18 lower 7/18  per-split -0.13,+0.17,+0.17,+0.15,+0.01,+0.03
+R_FUS                - E0p_native  rec_imp mean +0.573  CI [+0.427, +0.727]  higher 18/18 lower 0/18  per-split +0.31,+0.43,+0.63,+0.75,+0.46,+0.85
+R_FUS                - E0p_native  KNO     mean -0.051  CI [-0.169, +0.064]  higher 9/18 lower 9/18  per-split -0.24,+0.04,+0.13,+0.10,-0.22,-0.12
+R_FUS                - E0p_otsu    H       mean +0.073  CI [-0.047, +0.192]  higher 11/18 lower 7/18  per-split -0.18,+0.23,+0.11,+0.25,-0.05,+0.07
+R_FUS                - E0p_otsu    rec_imp mean +0.688  CI [+0.560, +0.803]  higher 18/18 lower 0/18  per-split +0.62,+0.76,+0.61,+0.87,+0.43,+0.83
+R_FUS                - E0p_otsu    KNO     mean -0.173  CI [-0.295, -0.052]  higher 2/18 lower 11/18  per-split -0.40,+0.01,-0.20,+0.00,-0.31,-0.13
+R_FUS                - FUS_otsu    H       mean +0.051  CI [-0.041, +0.144]  higher 11/18 lower 5/18  per-split -0.06,+0.19,+0.01,+0.20,-0.10,+0.07
+R_FUS                - FUS_otsu    rec_imp mean +0.499  CI [+0.288, +0.662]  higher 14/18 lower 0/18  per-split +0.03,+0.62,+0.52,+0.71,+0.41,+0.72
+R_FUS                - FUS_otsu    KNO     mean -0.108  CI [-0.188, -0.032]  higher 0/18 lower 5/18  per-split -0.08,+0.00,-0.18,+0.00,-0.28,-0.11
+FUS_otsu             - E0p_native  H       mean +0.015  CI [-0.050, +0.090]  higher 10/18 lower 8/18  per-split -0.07,-0.02,+0.17,-0.05,+0.11,-0.04
+FUS_otsu             - E0p_otsu    H       mean +0.022  CI [-0.039, +0.069]  higher 14/18 lower 4/18  per-split -0.11,+0.04,+0.11,+0.05,+0.05,-0.00
+HC_otsu              - E0p_native  H       mean -0.076  CI [-0.183, +0.030]  higher 6/18 lower 12/18  per-split -0.04,-0.22,+0.03,+0.12,-0.08,-0.27
+HC_otsu              - E0p_otsu    H       mean -0.069  CI [-0.166, +0.056]  higher 5/18 lower 13/18  per-split -0.09,-0.15,-0.03,+0.22,-0.14,-0.23
+HC_otsu              - FUS_otsu    H       mean -0.091  CI [-0.193, +0.034]  higher 5/18 lower 13/18  per-split +0.03,-0.19,-0.13,+0.17,-0.19,-0.22
+R_FUS_knn            - E0p_native  H       mean +0.007  CI [-0.167, +0.185]  higher 9/18 lower 9/18  per-split -0.06,-0.19,+0.31,+0.04,+0.24,-0.30
+R_FUS_knn            - E0p_otsu    H       mean +0.014  CI [-0.142, +0.160]  higher 9/18 lower 9/18  per-split -0.10,-0.13,+0.25,+0.14,+0.18,-0.26
+R_FUS_knn            - FUS_otsu    H       mean -0.008  CI [-0.138, +0.110]  higher 9/18 lower 7/18  per-split +0.01,-0.17,+0.15,+0.09,+0.13,-0.26
+R_FUS_small          - E0p_native  H       mean -0.114  CI [-0.216, +0.013]  higher 3/18 lower 15/18  per-split -0.13,+0.17,-0.12,-0.19,-0.11,-0.30
+R_FUS_small          - E0p_otsu    H       mean -0.107  CI [-0.205, +0.042]  higher 3/18 lower 15/18  per-split -0.18,+0.23,-0.18,-0.09,-0.17,-0.26
+R_FUS_small          - FUS_otsu    H       mean -0.129  CI [-0.241, +0.014]  higher 3/18 lower 13/18  per-split -0.06,+0.19,-0.28,-0.14,-0.21,-0.26
+R_FUS_pooledNull     - E0p_native  H       mean +0.027  CI [-0.037, +0.100]  higher 11/18 lower 7/18  per-split -0.07,+0.05,+0.17,-0.05,+0.11,-0.04
+R_FUS_pooledNull     - E0p_otsu    H       mean +0.035  CI [-0.031, +0.091]  higher 14/18 lower 4/18  per-split -0.11,+0.12,+0.11,+0.05,+0.05,-0.00
+R_FUS_pooledNull     - FUS_otsu    H       mean +0.012  CI [+0.000, +0.037]  higher 2/18 lower 0/18  per-split +0.00,+0.07,+0.00,+0.00,+0.00,+0.00
+R_FUS_oracleWhich    - E0p_native  H       mean +0.115  CI [-0.019, +0.235]  higher 13/18 lower 5/18  per-split -0.06,+0.17,+0.31,+0.15,+0.24,-0.13
+R_FUS_oracleWhich    - E0p_otsu    H       mean +0.122  CI [+0.004, +0.238]  higher 13/18 lower 5/18  per-split -0.10,+0.23,+0.25,+0.25,+0.18,-0.09
+R_FUS_oracleWhich    - FUS_otsu    H       mean +0.100  CI [+0.010, +0.176]  higher 13/18 lower 3/18  per-split +0.01,+0.19,+0.15,+0.20,+0.13,-0.09
+R_FUS_alwaysSplit0   - E0p_native  H       mean +0.064  CI [-0.025, +0.139]  higher 12/18 lower 6/18  per-split -0.14,+0.11,+0.17,+0.15,-0.00,+0.10
+R_FUS_alwaysSplit0   - E0p_otsu    H       mean +0.072  CI [-0.049, +0.180]  higher 12/18 lower 6/18  per-split -0.18,+0.17,+0.11,+0.25,-0.06,+0.13
+R_FUS_alwaysSplit0   - FUS_otsu    H       mean +0.049  CI [-0.042, +0.135]  higher 12/18 lower 4/18  per-split -0.07,+0.13,+0.01,+0.20,-0.11,+0.14
+R_E0p                - E0p_native  H       mean -0.009  CI [-0.062, +0.042]  higher 7/18 lower 11/18  per-split +0.05,-0.03,+0.06,-0.10,+0.06,-0.09
+R_E0p                - E0p_otsu    H       mean -0.002  CI [-0.024, +0.017]  higher 3/18 lower 1/18  per-split +0.01,+0.03,+0.00,+0.00,+0.00,-0.05
+R_E0p                - FUS_otsu    H       mean -0.024  CI [-0.071, +0.039]  higher 5/18 lower 13/18  per-split +0.12,-0.01,-0.11,-0.05,-0.05,-0.05
+R_HC                 - E0p_native  H       mean -0.066  CI [-0.284, +0.106]  higher 7/18 lower 11/18  per-split -0.07,+0.22,-0.10,+0.12,-0.01,-0.56
+R_HC                 - E0p_otsu    H       mean -0.059  CI [-0.266, +0.140]  higher 8/18 lower 10/18  per-split -0.11,+0.28,-0.15,+0.22,-0.07,-0.52
+R_HC                 - FUS_otsu    H       mean -0.081  CI [-0.295, +0.119]  higher 8/18 lower 10/18  per-split +0.00,+0.24,-0.26,+0.17,-0.11,-0.52
+E0p_otsu             - E0p_native  H       mean -0.007  CI [-0.058, +0.040]  higher 7/18 lower 11/18  per-split +0.04,-0.06,+0.06,-0.10,+0.06,-0.04
+E0p_otsu             - FUS_otsu    H       mean -0.022  CI [-0.069, +0.039]  higher 4/18 lower 14/18  per-split +0.11,-0.04,-0.11,-0.05,-0.05,+0.00
+
+== seed noise reference: |H(seed i) - H(seed j)| for E0p_native and E0p_otsu, mean over splits and pairs ==
+E0p_native   mean |dH| between seeds 0.055; per-split seed range mean 0.083; split-mean range 0.013
+E0p_otsu     mean |dH| between seeds 0.067; per-split seed range mean 0.100; split-mean range 0.042
+FUS_otsu     mean |dH| between seeds 0.049; per-split seed range mean 0.074; split-mean range 0.053
+R_FUS        mean |dH| between seeds 0.118; per-split seed range mean 0.178; split-mean range 0.143
+
+== SPLIT / WHICH decisions (T_adapt labels used ONLY for this diagnostic) ==
+-- main
+R_FUS              class0: n=18 should=16 split=16 correct=18 TP=16 FP(false split)=0 FN=0 WHICH ok=12/16  false split with 0 unknown windows inside=0/0
+R_FUS              class1: n=18 should=4 split=7 correct=9 TP=1 FP(false split)=6 FN=3 WHICH ok=1/1  false split with 0 unknown windows inside=0/0
+R_FUS_pooledNull   class0: n=18 should=16 split=0 correct=2 TP=0 FP(false split)=0 FN=16 WHICH ok=0/0  false split with 0 unknown windows inside=0/0
+R_FUS_pooledNull   class1: n=18 should=4 split=2 correct=12 TP=0 FP(false split)=2 FN=4 WHICH ok=0/0  false split with 0 unknown windows inside=0/0
+R_E0p              class0: n=18 should=18 split=0 correct=0 TP=0 FP(false split)=0 FN=18 WHICH ok=0/0  false split with 0 unknown windows inside=0/0
+R_E0p              class1: n=18 should=4 split=4 correct=10 TP=0 FP(false split)=4 FN=4 WHICH ok=0/0  false split with 0 unknown windows inside=0/1
+R_HC               class0: n=18 should=7 split=7 correct=14 TP=5 FP(false split)=2 FN=2 WHICH ok=2/5  false split with 0 unknown windows inside=0/0
+R_HC               class1: n=18 should=10 split=13 correct=9 TP=7 FP(false split)=6 FN=3 WHICH ok=7/7  false split with 0 unknown windows inside=2/2
+R_FUS_knn          class0: n=18 should=16 split=16 correct=18 TP=16 FP(false split)=0 FN=0 WHICH ok=9/16  false split with 0 unknown windows inside=0/0
+R_FUS_knn          class1: n=18 should=4 split=7 correct=9 TP=1 FP(false split)=6 FN=3 WHICH ok=1/1  false split with 0 unknown windows inside=0/0
+-- negctrl=True (impeller removed from T_adapt and T_eval)
+R_FUS              class0: n=18 should=0 split=5 correct=13 TP=0 FP(false split)=5 FN=0 WHICH ok=0/0  false split with 0 unknown windows inside=0/6
+R_FUS              class1: n=18 should=3 split=6 correct=9 TP=0 FP(false split)=6 FN=3 WHICH ok=0/0  false split with 0 unknown windows inside=5/7
+R_FUS_pooledNull   class0: n=18 should=0 split=0 correct=18 TP=0 FP(false split)=0 FN=0 WHICH ok=0/0  false split with 0 unknown windows inside=0/6
+R_FUS_pooledNull   class1: n=18 should=3 split=0 correct=15 TP=0 FP(false split)=0 FN=3 WHICH ok=0/0  false split with 0 unknown windows inside=0/7
+R_E0p              class0: n=18 should=2 split=8 correct=12 TP=2 FP(false split)=6 FN=0 WHICH ok=2/2  false split with 0 unknown windows inside=0/2
+R_E0p              class1: n=18 should=4 split=3 correct=13 TP=1 FP(false split)=2 FN=3 WHICH ok=1/1  false split with 0 unknown windows inside=1/7
+R_HC               class0: n=18 should=2 split=3 correct=17 TP=2 FP(false split)=1 FN=0 WHICH ok=2/2  false split with 0 unknown windows inside=0/7
+R_HC               class1: n=18 should=3 split=5 correct=10 TP=0 FP(false split)=5 FN=3 WHICH ok=0/0  false split with 0 unknown windows inside=1/5
+
+per split x seed (R_FUS, main): class, n_acc, n_unk_in, n_imp_in, should, split, which_ok, sil, purity, thr_sil, thr_pur, rec_c0/rec_c1, win_c0/win_c1, cos_center
+C1_f1 s0 c0 n= 54 unk= 34 imp= 24 should=True  split=True  which=False sil=0.309 pur=1.00 thr=(0.185,0.25) rec=3/2 win=34/20 cos=[0.3446, 0.3341] knn=[0.2429, 0.3579]
+C1_f1 s0 c1 n=111 unk=  7 imp=  7 should=False split=True  which=nan   sil=0.402 pur=1.00 thr=(0.185,0.25) rec=3/2 win=18/93 cos=[0.3404, 0.6287] knn=[0.3131, 0.5169]
+C1_f1 s1 c0 n= 13 unk=  9 imp=  3 should=False split=False which=nan   sil=nan pur=nan thr=(0.194,0.33) rec=0/0 win=13/0 cos=nan knn=nan
+C1_f1 s1 c1 n= 86 unk=  2 imp=  2 should=False split=False which=nan   sil=0.137 pur=0.00 thr=(0.194,0.33) rec=2/0 win=49/37 cos=[0.5576, 0.7771] knn=[0.4648, 0.61]
+C1_f1 s2 c0 n=  7 unk=  3 imp=  1 should=False split=False which=nan   sil=nan pur=nan thr=(0.180,0.33) rec=0/0 win=7/0 cos=nan knn=nan
+C1_f1 s2 c1 n= 84 unk=  1 imp=  1 should=False split=False which=nan   sil=0.139 pur=0.00 thr=(0.180,0.33) rec=0/2 win=37/47 cos=[0.5858, 0.7886] knn=[0.4875, 0.6419]
+C1_f3 s0 c0 n=152 unk= 89 imp= 75 should=True  split=True  which=True  sil=0.426 pur=0.90 thr=(0.189,0.33) rec=2/8 win=76/76 cos=[0.3502, 0.4724] knn=[0.3758, 0.3312]
+C1_f3 s0 c1 n= 84 unk=  7 imp=  3 should=False split=False which=nan   sil=0.631 pur=1.00 thr=(0.189,0.33) rec=2/1 win=77/7 cos=[0.7611, 0.3345] knn=[0.659, 0.2792]
+C1_f3 s1 c0 n=146 unk= 84 imp= 72 should=True  split=True  which=True  sil=0.432 pur=0.90 thr=(0.185,0.17) rec=2/8 win=73/73 cos=[0.3591, 0.4667] knn=[0.3709, 0.3233]
+C1_f3 s1 c1 n= 88 unk= 11 imp= 11 should=False split=True  which=nan   sil=0.623 pur=1.00 thr=(0.185,0.17) rec=2/2 win=77/11 cos=[0.7436, 0.3263] knn=[0.6381, 0.3449]
+C1_f3 s2 c0 n=145 unk= 75 imp= 58 should=True  split=True  which=True  sil=0.402 pur=0.90 thr=(0.184,0.25) rec=2/8 win=59/86 cos=[0.3082, 0.485] knn=[0.3383, 0.3198]
+C1_f3 s2 c1 n=109 unk= 32 imp= 21 should=False split=True  which=nan   sil=0.555 pur=1.00 thr=(0.184,0.25) rec=2/3 win=77/32 cos=[0.7291, 0.3873] knn=[0.6475, 0.3054]
+C2_f1 s0 c0 n=136 unk= 79 imp= 78 should=True  split=True  which=True  sil=0.321 pur=1.00 thr=(0.196,0.25) rec=5/3 win=58/78 cos=[0.3672, 0.3567] knn=[0.369, 0.2877]
+C2_f1 s0 c1 n=113 unk=  9 imp=  0 should=False split=False which=nan   sil=0.160 pur=0.00 thr=(0.196,0.25) rec=0/3 win=42/71 cos=[0.5044, 0.4445] knn=[0.4492, 0.3852]
+C2_f1 s1 c0 n=154 unk= 88 imp= 86 should=True  split=True  which=False sil=0.319 pur=1.00 thr=(0.203,0.17) rec=6/3 win=68/86 cos=[0.3413, 0.3583] knn=[0.3444, 0.2921]
+C2_f1 s1 c1 n=110 unk=  6 imp=  0 should=False split=False which=nan   sil=0.183 pur=0.00 thr=(0.203,0.17) rec=0/3 win=39/71 cos=[0.439, 0.3894] knn=[0.3805, 0.3588]
+C2_f1 s2 c0 n=163 unk= 92 imp= 89 should=True  split=True  which=True  sil=0.321 pur=1.00 thr=(0.200,0.25) rec=6/3 win=74/89 cos=[0.3936, 0.3669] knn=[0.3633, 0.2867]
+C2_f1 s2 c1 n= 99 unk=  1 imp=  0 should=False split=False which=nan   sil=0.174 pur=0.00 thr=(0.200,0.25) rec=2/0 win=57/42 cos=[0.3786, 0.4706] knn=[0.3583, 0.4061]
+C2_f3 s0 c0 n=162 unk= 90 imp= 90 should=True  split=True  which=True  sil=0.469 pur=1.00 thr=(0.169,0.17) rec=2/6 win=90/72 cos=[0.3468, 0.5183] knn=[0.3651, 0.3816]
+C2_f3 s0 c1 n=183 unk= 77 imp=  0 should=True  split=False which=nan   sil=0.338 pur=1.00 thr=(0.169,0.17) rec=1/2 win=104/79 cos=[0.7578, 0.684] knn=[0.6223, 0.5994]
+C2_f3 s1 c0 n=155 unk= 86 imp= 86 should=True  split=True  which=True  sil=0.482 pur=1.00 thr=(0.187,0.17) rec=2/6 win=86/69 cos=[0.3745, 0.4661] knn=[0.3771, 0.3651]
+C2_f3 s1 c1 n=183 unk= 77 imp=  0 should=True  split=False which=nan   sil=0.318 pur=1.00 thr=(0.187,0.17) rec=1/2 win=104/79 cos=[0.755, 0.6631] knn=[0.6199, 0.5751]
+C2_f3 s2 c0 n=159 unk= 88 imp= 88 should=True  split=True  which=True  sil=0.473 pur=1.00 thr=(0.171,0.25) rec=2/6 win=88/71 cos=[0.3439, 0.5441] knn=[0.3712, 0.387]
+C2_f3 s2 c1 n=183 unk= 77 imp=  0 should=True  split=False which=nan   sil=0.350 pur=1.00 thr=(0.171,0.25) rec=1/2 win=105/78 cos=[0.782, 0.6347] knn=[0.64, 0.5766]
+C3_f1 s0 c0 n=124 unk= 68 imp= 68 should=True  split=True  which=False sil=0.338 pur=1.00 thr=(0.238,0.83) rec=5/3 win=56/68 cos=[0.3302, 0.3447] knn=[0.3412, 0.2739]
+C3_f1 s0 c1 n=159 unk= 31 imp= 23 should=False split=False which=nan   sil=0.222 pur=0.33 thr=(0.238,0.83) rec=4/5 win=102/57 cos=[0.5466, 0.5499] knn=[0.3192, 0.2752]
+C3_f1 s1 c0 n= 80 unk= 45 imp= 45 should=True  split=True  which=False sil=0.330 pur=1.00 thr=(0.199,0.50) rec=4/3 win=35/45 cos=[0.2808, 0.3003] knn=[0.3307, 0.261]
+C3_f1 s1 c1 n=178 unk= 51 imp= 49 should=True  split=True  which=True  sil=0.235 pur=1.00 thr=(0.199,0.50) rec=2/6 win=103/75 cos=[0.5435, 0.4148] knn=[0.3077, 0.2188]
+C3_f1 s2 c0 n=122 unk= 68 imp= 67 should=True  split=True  which=True  sil=0.317 pur=1.00 thr=(0.235,0.75) rec=6/3 win=55/67 cos=[0.304, 0.2998] knn=[0.3553, 0.2627]
+C3_f1 s2 c1 n=161 unk= 40 imp= 20 should=False split=False which=nan   sil=0.220 pur=0.88 thr=(0.235,0.75) rec=5/3 win=125/36 cos=[0.5786, 0.2947] knn=[0.2882, 0.1405]
+C3_f3 s0 c0 n=158 unk=105 imp= 86 should=True  split=True  which=True  sil=0.388 pur=1.00 thr=(0.182,0.33) rec=2/7 win=86/72 cos=[0.3609, 0.4193] knn=[0.383, 0.3153]
+C3_f3 s0 c1 n=131 unk=  2 imp=  2 should=False split=True  which=nan   sil=0.303 pur=1.00 thr=(0.182,0.33) rec=2/2 win=17/114 cos=[0.4277, 0.6502] knn=[0.2861, 0.3763]
+C3_f3 s1 c0 n=151 unk= 94 imp= 82 should=True  split=True  which=True  sil=0.405 pur=1.00 thr=(0.205,0.33) rec=2/7 win=83/68 cos=[0.3722, 0.4629] knn=[0.3972, 0.3447]
+C3_f3 s1 c1 n=125 unk=  1 imp=  1 should=False split=True  which=nan   sil=0.236 pur=0.75 thr=(0.205,0.33) rec=2/2 win=31/94 cos=[0.6922, 0.5981] knn=[0.3381, 0.3527]
+C3_f3 s2 c0 n=124 unk= 97 imp= 77 should=True  split=True  which=True  sil=0.394 pur=1.00 thr=(0.200,0.33) rec=6/2 win=46/78 cos=[0.3594, 0.295] knn=[0.2862, 0.3261]
+C3_f3 s2 c1 n=161 unk=  4 imp=  4 should=False split=True  which=nan   sil=0.327 pur=1.00 thr=(0.200,0.33) rec=3/5 win=115/46 cos=[0.5227, 0.4123] knn=[0.2805, 0.2595]
+
+per split x seed (R_FUS, negctrl):
+C1_f1 s0 c0 n= 40 unk= 18 split=True  sil=0.367 pur=1.00 thr=(0.182,0.25) rec=3/2 win=22/18
+C1_f1 s0 c1 n=104 unk=  0 split=True  sil=0.399 pur=1.00 thr=(0.182,0.25) rec=2/2 win=93/11
+C1_f1 s1 c0 n= 41 unk= 25 split=True  sil=0.374 pur=1.00 thr=(0.192,0.33) rec=2/2 win=25/16
+C1_f1 s1 c1 n=101 unk=  0 split=True  sil=0.370 pur=1.00 thr=(0.192,0.33) rec=2/2 win=90/11
+C1_f1 s2 c0 n= 19 unk=  4 split=False sil=nan pur=nan thr=(0.177,0.42) rec=0/0 win=19/0
+C1_f1 s2 c1 n= 88 unk=  0 split=False sil=0.151 pur=0.00 thr=(0.177,0.42) rec=2/0 win=48/40
+C1_f3 s0 c0 n= 74 unk= 13 split=True  sil=0.418 pur=1.00 thr=(0.190,0.33) rec=6/2 win=61/13
+C1_f3 s0 c1 n= 79 unk=  2 split=False sil=0.667 pur=1.00 thr=(0.190,0.33) rec=2/0 win=77/2
+C1_f3 s1 c0 n= 74 unk= 12 split=True  sil=0.403 pur=1.00 thr=(0.185,0.25) rec=6/2 win=62/12
+C1_f3 s1 c1 n= 77 unk=  0 split=False sil=0.119 pur=0.00 thr=(0.185,0.25) rec=1/1 win=36/41
+C1_f3 s2 c0 n= 84 unk= 17 split=True  sil=0.386 pur=1.00 thr=(0.185,0.25) rec=6/2 win=67/17
+C1_f3 s2 c1 n= 87 unk= 10 split=False sil=0.664 pur=1.00 thr=(0.185,0.25) rec=2/1 win=77/10
+C2_f1 s0 c0 n= 61 unk=  2 split=False sil=0.167 pur=0.00 thr=(0.194,0.25) rec=2/3 win=31/30
+C2_f1 s0 c1 n=109 unk=  6 split=False sil=0.160 pur=0.00 thr=(0.194,0.25) rec=3/0 win=68/41
+C2_f1 s1 c0 n= 73 unk=  6 split=False sil=0.320 pur=0.71 thr=(0.201,0.17) rec=1/6 win=9/64
+C2_f1 s1 c1 n=106 unk=  4 split=False sil=0.180 pur=0.00 thr=(0.201,0.17) rec=0/3 win=39/67
+C2_f1 s2 c0 n= 83 unk=  6 split=False sil=0.135 pur=0.29 thr=(0.197,0.25) rec=3/4 win=33/50
+C2_f1 s2 c1 n= 98 unk=  1 split=False sil=0.170 pur=0.00 thr=(0.197,0.25) rec=2/0 win=56/42
+C2_f3 s0 c0 n= 72 unk=  0 split=False sil=0.144 pur=0.00 thr=(0.170,0.17) rec=3/3 win=37/35
+C2_f3 s0 c1 n=183 unk= 77 split=False sil=0.340 pur=1.00 thr=(0.170,0.17) rec=1/2 win=104/79
+C2_f3 s1 c0 n= 69 unk=  0 split=False sil=0.144 pur=0.00 thr=(0.191,0.17) rec=3/3 win=37/32
+C2_f3 s1 c1 n=183 unk= 77 split=False sil=0.320 pur=1.00 thr=(0.191,0.17) rec=1/2 win=104/79
+C2_f3 s2 c0 n= 71 unk=  0 split=False sil=0.135 pur=0.00 thr=(0.171,0.25) rec=3/3 win=37/34
+C2_f3 s2 c1 n=183 unk= 77 split=False sil=0.353 pur=1.00 thr=(0.171,0.25) rec=1/2 win=105/78
+C3_f1 s0 c0 n= 54 unk=  0 split=False sil=0.162 pur=0.00 thr=(0.240,0.83) rec=3/2 win=25/29
+C3_f1 s0 c1 n=131 unk=  5 split=False sil=0.239 pur=0.60 thr=(0.240,0.83) rec=2/3 win=36/95
+C3_f1 s1 c0 n= 30 unk=  0 split=False sil=0.136 pur=0.00 thr=(0.200,0.50) rec=2/1 win=15/15
+C3_f1 s1 c1 n=124 unk=  1 split=True  sil=0.249 pur=1.00 thr=(0.200,0.50) rec=2/3 win=98/26
+C3_f1 s2 c0 n= 50 unk=  0 split=False sil=0.144 pur=0.00 thr=(0.236,0.75) rec=2/2 win=27/23
+C3_f1 s2 c1 n=125 unk=  5 split=False sil=0.205 pur=0.50 thr=(0.236,0.75) rec=3/1 win=90/35
+C3_f3 s0 c0 n= 74 unk= 21 split=False sil=0.511 pur=1.00 thr=(0.186,0.33) rec=6/1 win=53/21
+C3_f3 s0 c1 n=129 unk=  0 split=True  sil=0.310 pur=1.00 thr=(0.186,0.33) rec=2/2 win=17/112
+C3_f3 s1 c0 n= 73 unk= 14 split=False sil=0.473 pur=1.00 thr=(0.211,0.33) rec=6/1 win=59/14
+C3_f3 s1 c1 n=123 unk=  0 split=True  sil=0.242 pur=0.75 thr=(0.211,0.33) rec=2/2 win=29/94
+C3_f3 s2 c0 n= 50 unk= 23 split=False sil=0.528 pur=1.00 thr=(0.204,0.33) rec=1/5 win=23/27
+C3_f3 s2 c1 n=157 unk=  0 split=True  sil=0.342 pur=1.00 thr=(0.204,0.33) rec=2/5 win=111/46
+
+== composition of the MOVED sub-cluster for every split made (diagnostic). harmful = moved cluster majority known ==
+neg=False R_FUS      class0: splits 16  harmful 4  useful 12  moved unknown 953 (impeller 948) moved known 179
+neg=False R_FUS      class1: splits 7  harmful 4  useful 3  moved unknown 100 (impeller 88) moved known 193
+neg=False R_FUS_knn  class0: splits 16  harmful 7  useful 9  moved unknown 736 (impeller 635) moved known 399
+neg=False R_FUS_knn  class1: splits 7  harmful 4  useful 3  moved unknown 99 (impeller 87) moved known 131
+neg=False R_E0p      class1: splits 4  harmful 3  useful 1  moved unknown 35 (impeller 22) moved known 129
+neg=False R_HC       class0: splits 7  harmful 4  useful 3  moved unknown 130 (impeller 0) moved known 84
+neg=False R_HC       class1: splits 13  harmful 3  useful 10  moved unknown 662 (impeller 593) moved known 289
+neg=True  R_FUS      class0: splits 5  harmful 1  useful 4  moved unknown 60 (impeller 0) moved known 16
+neg=True  R_FUS      class1: splits 6  harmful 6  useful 0  moved unknown 1 (impeller 0) moved known 204
+neg=True  R_E0p      class0: splits 8  harmful 2  useful 6  moved unknown 142 (impeller 0) moved known 127
+neg=True  R_E0p      class1: splits 3  harmful 2  useful 1  moved unknown 51 (impeller 0) moved known 149
+neg=True  R_HC       class0: splits 3  harmful 0  useful 3  moved unknown 104 (impeller 0) moved known 0
+neg=True  R_HC       class1: splits 5  harmful 3  useful 2  moved unknown 38 (impeller 0) moved known 241
+negctrl R_FUS splits: C1_f1 s0 c0 moved unk/known 18/0; C1_f1 s0 c1 moved unk/known 0/11; C1_f1 s1 c0 moved unk/known 0/16; C1_f1 s1 c1 moved unk/known 0/11; C1_f3 s0 c0 moved unk/known 13/0; C1_f3 s1 c0 moved unk/known 12/0; C1_f3 s2 c0 moved unk/known 17/0; C3_f1 s1 c1 moved unk/known 1/25; C3_f3 s0 c1 moved unk/known 0/17; C3_f3 s1 c1 moved unk/known 0/94; C3_f3 s2 c1 moved unk/known 0/46
+main R_FUS class-1 splits: C1_f1 s0 moved unk/known 7/11; C1_f3 s1 moved unk/known 11/0; C1_f3 s2 moved unk/known 32/0; C3_f1 s1 moved unk/known 49/26; C3_f3 s0 moved unk/known 0/17; C3_f3 s1 moved unk/known 1/93; C3_f3 s2 moved unk/known 0/46
+main R_FUS class-0 splits: C1_f1 s0 moved imp/unk/known 0/0/20; C1_f3 s0 moved imp/unk/known 75/76/0; C1_f3 s1 moved imp/unk/known 72/73/0; C1_f3 s2 moved imp/unk/known 58/59/0; C2_f1 s0 moved imp/unk/known 78/78/0; C2_f1 s1 moved imp/unk/known 0/2/66; C2_f1 s2 moved imp/unk/known 89/89/0; C2_f3 s0 moved imp/unk/known 90/90/0; C2_f3 s1 moved imp/unk/known 86/86/0; C2_f3 s2 moved imp/unk/known 88/88/0; C3_f1 s0 moved imp/unk/known 0/0/56; C3_f1 s1 moved imp/unk/known 0/0/35; C3_f1 s2 moved imp/unk/known 67/67/0; C3_f3 s0 moved imp/unk/known 86/86/0; C3_f3 s1 moved imp/unk/known 82/82/1; C3_f3 s2 moved imp/unk/known 77/77/1
+
+== WHICH-rule sensitivity among R_FUS splits that should split (same clusters, alternative rules) ==
+center ok 13/17
+R_FUS_knn ok 10/17
+R_FUS_small ok 4/17
+R_FUS_oracleWhich ok 17/17
+
+== negative control: H and misrouted records (impeller removed) ==
+FUS_otsu           H 0.791 KNO 0.852 UNK 0.806 misrec/seed 9.0
+R_FUS              H 0.788 KNO 0.825 UNK 0.835 misrec/seed 12.0  split c0 5/18 c1 6/18
+R_FUS_pooledNull   H 0.791 KNO 0.852 UNK 0.806 misrec/seed 9.0  split c0 0/18 c1 0/18
+R_E0p              H 0.783 KNO 0.837 UNK 0.814 misrec/seed 6.7  split c0 8/18 c1 3/18
+R_HC               H 0.629 KNO 0.619 UNK 0.842 misrec/seed 21.3  split c0 3/18 c1 5/18
+negctrl R_FUS - FUS_otsu H mean -0.003 higher 5 lower 2 of 18
+
+== null calibration (source only) ==
+E0p  inst   units/split-seed ~3.7  sil q50 0.282 q95 0.331  purity q50 0.00 q95 0.25  size_ok 0.59  fires 0.008
+FUS  inst   units/split-seed ~3.7  sil q50 0.154 q95 0.200  purity q50 0.08 q95 0.33  size_ok 0.58  fires 0.012
+FUS  pooled units/split-seed ~2.0  sil q50 0.381 q95 0.493  purity q50 1.00 q95 1.00  size_ok 0.83  fires 0.046
+HC   inst   units/split-seed ~3.7  sil q50 0.092 q95 0.144  purity q50 0.25 q95 0.92  size_ok 0.65  fires 0.017
+R_FUS thresholds per split/seed:
+            thr_sil  thr_pur
+split seed                  
+C1_f1 0       0.185    0.250
+      1       0.194    0.333
+      2       0.180    0.333
+C1_f3 0       0.189    0.333
+      1       0.185    0.167
+      2       0.184    0.250
+C2_f1 0       0.196    0.250
+      1       0.203    0.167
+      2       0.200    0.250
+C2_f3 0       0.169    0.167
+      1       0.187    0.167
+      2       0.171    0.250
+C3_f1 0       0.238    0.833
+      1       0.199    0.500
+      2       0.235    0.750
+C3_f3 0       0.182    0.333
+      1       0.205    0.333
+      2       0.200    0.333
+
+== misrouted T_adapt recordings, R_FUS seed 0 / 1 / 2 ==
+E0p_otsu  C1_f1 s0 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C1_f1 s1 5 healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C1_f1 s2 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C1_f3 s0 2 impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C1_f3 s1 2 impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C1_f3 s2 2 impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C2_f1 s0 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C2_f1 s1 4 bearing pump 1|m0->K;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C2_f1 s2 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C2_f3 s0 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C2_f3 s1 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C2_f3 s2 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C3_f1 s0 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C3_f1 s1 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C3_f1 s2 4 bearing pump 1|m2->K;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+E0p_otsu  C3_f3 s0 2 impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C3_f3 s1 2 impeller 3|m0->K;impeller 3|m2->K
+E0p_otsu  C3_f3 s2 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C1_f1 s0 5 healthy 1|m0->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;impeller 1|m4->K
+FUS_otsu  C1_f1 s1 6 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U
+FUS_otsu  C1_f1 s2 6 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U
+FUS_otsu  C1_f3 s0 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C1_f3 s1 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C1_f3 s2 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C2_f1 s0 5 healthy 1|m0->U;healthy 1|m2->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C2_f1 s1 4 healthy 1|m0->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C2_f1 s2 4 healthy 1|m0->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C2_f3 s0 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C2_f3 s1 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C2_f3 s2 4 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K;impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C3_f1 s0 3 impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C3_f1 s1 6 healthy 1|m0->U;healthy 1|m2->U;healthy 1|m4->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C3_f1 s2 5 healthy 1|m0->U;healthy 1|m2->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+FUS_otsu  C3_f3 s0 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C3_f3 s1 2 impeller 3|m0->K;impeller 3|m2->K
+FUS_otsu  C3_f3 s2 2 impeller 3|m0->K;impeller 3|m2->K
+R_FUS     C1_f1 s0 7 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U;impeller 1|m4->K
+R_FUS     C1_f1 s1 6 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U
+R_FUS     C1_f1 s2 6 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U
+R_FUS     C1_f3 s0 0 nan
+R_FUS     C1_f3 s1 0 nan
+R_FUS     C1_f3 s2 0 nan
+R_FUS     C2_f1 s0 2 healthy 1|m0->U;healthy 1|m2->U
+R_FUS     C2_f1 s1 9 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+R_FUS     C2_f1 s2 1 healthy 1|m0->U
+R_FUS     C2_f3 s0 2 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K
+R_FUS     C2_f3 s1 2 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K
+R_FUS     C2_f3 s2 2 bearing bpfo 3|m0->K;bearing bpfo 3|m2->K
+R_FUS     C3_f1 s0 8 healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U;impeller 1|m0->K;impeller 1|m2->K;impeller 1|m4->K
+R_FUS     C3_f1 s1 7 healthy 1|m0->U;healthy 1|m10->U;healthy 1|m2->U;healthy 1|m4->U;healthy 1|m6->U;healthy 1|m8->U;impeller 1|m4->K
+R_FUS     C3_f1 s2 2 healthy 1|m0->U;healthy 1|m2->U
+R_FUS     C3_f3 s0 1 healthy 3|m0->U
+R_FUS     C3_f3 s1 2 soft foot 1|m0->U;soft foot 1|m2->U
+R_FUS     C3_f3 s2 4 healthy 3|m0->U;healthy 3|m4->U;healthy 3|m6->U;healthy 3|m8->U
