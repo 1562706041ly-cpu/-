@@ -1,0 +1,8 @@
+E0p            per-class Otsu: H=0.671 [0.66, 0.72, 0.75, 0.44, 0.70, 0.75] imp_recall=0.154 misrouted=17
+               2-means inside accepted-healthy (split, n_imp, n_healthy, frac imp in far cluster, frac healthy in far cluster): [('C1_f1', 77, 69, 0.42, 0.07), ('C1_f3', 99, 61, 0.12, 0.89), ('C2_f1', 77, 83, 0.47, 0.27), ('C2_f3', 102, 71, 0.21, 0.82), ('C3_f1', 75, 68, 0.41, 0.1), ('C3_f3', 94, 47, 0.2, 0.89)]
+HC_all         per-class Otsu: H=0.602 [0.68, 0.59, 0.78, 0.42, 0.55, 0.59] imp_recall=0.264 misrouted=28
+               2-means inside accepted-healthy (split, n_imp, n_healthy, frac imp in far cluster, frac healthy in far cluster): [('C1_f1', 51, 37, 1.0, 0.0), ('C1_f3', 21, 40, 1.0, 0.0), ('C2_f1', 86, 57, 1.0, 0.0), ('C2_f3', 103, 72, 1.0, 0.0), ('C3_f1', 37, 13, 1.0, 0.0), ('C3_f3', 46, 20, 0.0, 1.0)]
+E0p+HC_all     per-class Otsu: H=0.687 [0.66, 0.75, 0.78, 0.42, 0.74, 0.76] imp_recall=0.203 misrouted=18
+               2-means inside accepted-healthy (split, n_imp, n_healthy, frac imp in far cluster, frac healthy in far cluster): [('C1_f1', 75, 67, 1.0, 0.01), ('C1_f3', 90, 59, 0.0, 1.0), ('C2_f1', 76, 75, 1.0, 0.0), ('C2_f3', 101, 72, 1.0, 0.0), ('C3_f1', 75, 65, 1.0, 0.0), ('C3_f3', 89, 52, 0.0, 1.0)]
+E0p+HC_time    per-class Otsu: H=0.748 [0.65, 0.85, 0.83, 0.63, 0.74, 0.79] imp_recall=0.435 misrouted=18
+               2-means inside accepted-healthy (split, n_imp, n_healthy, frac imp in far cluster, frac healthy in far cluster): [('C1_f1', 72, 47, 0.36, 0.96), ('C1_f3', 52, 65, 1.0, 0.0), ('C2_f1', 91, 75, 0.21, 0.96), ('C2_f3', 60, 70, 1.0, 0.0), ('C3_f1', 71, 62, 0.2, 0.95), ('C3_f3', 62, 50, 1.0, 0.0)]

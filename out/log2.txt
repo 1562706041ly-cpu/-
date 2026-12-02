@@ -1,0 +1,99 @@
+== harmonic-sum shaft frequency (runs of 3 contiguous windows; k = 3..12, ch2 and ch4); and 50 Hz-line check
+bearing bpfi 1   runs=  2  fr(ch2)=24.96  fr(ch4)=24.83
+bearing bpfi 2   no 3-window runs
+bearing bpfi 3   runs=  1  fr(ch2)=24.90  fr(ch4)=24.79
+bearing bpfo 1   runs=  1  fr(ch2)=24.79  fr(ch4)=24.75
+bearing bpfo 2   no 3-window runs
+bearing bpfo 3   runs=  1  fr(ch2)=24.82  fr(ch4)=24.94
+bearing pump 1   runs=  2  fr(ch2)=24.88  fr(ch4)=24.88
+bearing pump 2   runs=  1  fr(ch2)=24.86  fr(ch4)=25.04
+bearing pump 3   runs=  1  fr(ch2)=24.90  fr(ch4)=24.82
+healthy 1        no 3-window runs
+healthy 2        no 3-window runs
+healthy 3        no 3-window runs
+impeller 1       runs=  2  fr(ch2)=24.96  fr(ch4)=24.91
+impeller 2       runs=  6  fr(ch2)=24.92  fr(ch4)=24.88
+impeller 3       runs=  1  fr(ch2)=25.04  fr(ch4)=24.98
+soft foot 1      runs=  1  fr(ch2)=24.96  fr(ch4)=24.83
+soft foot 2      no 3-window runs
+median 24.89 range 24.75 25.04
+
+== student log-spectrum mean value at selected bins, per installation (ch5 bin 836 = 8164 Hz; ch1 bin 915 = 8936 Hz; ch2 bin 91 = 889 Hz)
+-- ch5 8164 Hz  (neighbour mean = mean of bins b-6..b-3 and b+3..b+6)
+   bearing bpfi 1     4.21  peak-over-neighbours +1.86
+   bearing bpfi 2     3.61  peak-over-neighbours +1.26
+   bearing bpfi 3     4.11  peak-over-neighbours +1.75
+   bearing bpfo 1     3.91  peak-over-neighbours +1.76
+   bearing bpfo 2     3.55  peak-over-neighbours +1.51
+   bearing bpfo 3     2.58  peak-over-neighbours +0.59
+   bearing pump 1     3.54  peak-over-neighbours +1.53
+   bearing pump 2     3.09  peak-over-neighbours +1.35
+   bearing pump 3     2.63  peak-over-neighbours +0.85
+   healthy 1          4.38  peak-over-neighbours +1.55
+   healthy 2          4.12  peak-over-neighbours +2.13
+   healthy 3          4.59  peak-over-neighbours +2.42
+   impeller 1         3.11  peak-over-neighbours +0.73
+   impeller 2         3.03  peak-over-neighbours +0.71
+   impeller 3         3.55  peak-over-neighbours +1.37
+   soft foot 1        3.94  peak-over-neighbours +1.68
+   soft foot 2        4.07  peak-over-neighbours +1.87
+-- ch5 8105 Hz  (neighbour mean = mean of bins b-6..b-3 and b+3..b+6)
+   bearing bpfi 1     2.45  peak-over-neighbours -0.90
+   bearing bpfi 2     2.59  peak-over-neighbours -0.55
+   bearing bpfi 3     2.58  peak-over-neighbours -0.61
+   bearing bpfo 1     2.29  peak-over-neighbours -0.45
+   bearing bpfo 2     2.17  peak-over-neighbours -0.64
+   bearing bpfo 3     2.02  peak-over-neighbours -0.28
+   bearing pump 1     2.33  peak-over-neighbours -0.35
+   bearing pump 2     1.82  peak-over-neighbours -0.41
+   bearing pump 3     1.65  peak-over-neighbours -0.61
+   healthy 1          2.99  peak-over-neighbours -0.36
+   healthy 2          2.29  peak-over-neighbours -0.50
+   healthy 3          2.37  peak-over-neighbours -0.79
+   impeller 1         2.43  peak-over-neighbours -0.58
+   impeller 2         2.27  peak-over-neighbours -0.30
+   impeller 3         2.46  peak-over-neighbours -0.18
+   soft foot 1        2.30  peak-over-neighbours -0.56
+   soft foot 2        2.43  peak-over-neighbours -0.71
+-- ch1 8936 Hz  (neighbour mean = mean of bins b-6..b-3 and b+3..b+6)
+   bearing bpfi 1     3.29  peak-over-neighbours +1.61
+   bearing bpfi 2     3.41  peak-over-neighbours +1.34
+   bearing bpfi 3     3.26  peak-over-neighbours +1.20
+   bearing bpfo 1     3.76  peak-over-neighbours +2.61
+   bearing bpfo 2     2.98  peak-over-neighbours +2.00
+   bearing bpfo 3     3.18  peak-over-neighbours +2.29
+   bearing pump 1     4.24  peak-over-neighbours +2.94
+   bearing pump 2     4.32  peak-over-neighbours +3.05
+   bearing pump 3     4.35  peak-over-neighbours +2.84
+   healthy 1          3.63  peak-over-neighbours +2.67
+   healthy 2          4.38  peak-over-neighbours +3.00
+   healthy 3          4.73  peak-over-neighbours +3.39
+   impeller 1         3.37  peak-over-neighbours +2.20
+   impeller 2         3.15  peak-over-neighbours +1.89
+   impeller 3         3.00  peak-over-neighbours +1.72
+   soft foot 1        3.88  peak-over-neighbours +2.90
+   soft foot 2        3.77  peak-over-neighbours +2.96
+-- ch2 889 Hz  (neighbour mean = mean of bins b-6..b-3 and b+3..b+6)
+   bearing bpfi 1     3.83  peak-over-neighbours +2.38
+   bearing bpfi 2     3.35  peak-over-neighbours +1.87
+   bearing bpfi 3     3.24  peak-over-neighbours +1.87
+   bearing bpfo 1     3.74  peak-over-neighbours +2.43
+   bearing bpfo 2     3.64  peak-over-neighbours +2.34
+   bearing bpfo 3     3.59  peak-over-neighbours +2.25
+   bearing pump 1     3.47  peak-over-neighbours +2.25
+   bearing pump 2     3.36  peak-over-neighbours +1.92
+   bearing pump 3     3.47  peak-over-neighbours +2.12
+   healthy 1          3.43  peak-over-neighbours +2.21
+   healthy 2          2.87  peak-over-neighbours +1.56
+   healthy 3          2.59  peak-over-neighbours +1.59
+   impeller 1         3.80  peak-over-neighbours +2.60
+   impeller 2         3.73  peak-over-neighbours +2.47
+   impeller 3         3.75  peak-over-neighbours +2.74
+   soft foot 1        3.45  peak-over-neighbours +2.04
+   soft foot 2        3.21  peak-over-neighbours +1.89
+
+== prominence (dB) of lines at k x 24.6 Hz over local median (+-3..6 bins), healthy windows, mean spectrum
+ch1 1:-13.2 2:-2.5 3:+6.0 4:+3.6 5:+3.1 6:+1.1 7:+0.2 8:-7.2 9:-1.3 10:+2.9 11:+6.6 12:+19.7 13:+6.7 14:-6.6 15:+0.3 16:-1.9 17:+2.6 18:+6.8 19:+2.1 20:-1.5
+ch2 1:-10.6 2:+1.1 3:+7.8 4:+5.1 5:-0.5 6:+4.6 7:-1.6 8:-4.6 9:-0.2 10:+3.1 11:+2.4 12:+2.4 13:+2.2 14:+3.8 15:-2.0 16:+0.2 17:+4.4 18:+6.7 19:-1.4 20:-1.2
+ch4 1:-4.4 2:+4.7 3:-6.9 4:+1.3 5:+10.8 6:+6.7 7:-1.2 8:-3.4 9:-1.3 10:+0.9 11:+5.3 12:+15.7 13:+4.4 14:-1.7 15:+0.0 16:-0.4 17:+2.0 18:+3.2 19:+0.5 20:+0.6
+ch5 1:-6.5 2:+4.5 3:-0.5 4:+1.7 5:+2.2 6:+3.2 7:-0.8 8:+0.9 9:+1.8 10:+3.9 11:+2.3 12:+6.5 13:+2.1 14:-0.7 15:-4.5 16:-2.0 17:+8.0 18:+9.1 19:-2.7 20:-2.5
