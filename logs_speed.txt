@@ -1,0 +1,155 @@
+synthetic: estimate 24.5442 Hz (true 24.545, paper 24.542); info {'fp1': np.float64(24.55000000000001), 'n_phase2': 13, 'n_phase3': 5, 'overall': np.float64(63.33036437347138), 'alpha': 665.6495242497455, 'k': 4}
+100|bearing bpfi 1|r0 1479.53 rpm  iqr 0.0062 Hz  fb 1482.73  fs 49.969 prom 200.7
+100|bearing bpfi 1|r1 1478.99 rpm  iqr 0.0058 Hz  fb 1427.80  fs 49.974 prom 123.7
+100|bearing bpfi 1|r2 1478.73 rpm  iqr 0.0054 Hz  fb 1482.73  fs 49.985 prom 77.8
+100|bearing bpfi 2|r0 1478.85 rpm  iqr 0.0086 Hz  fb 1495.55  fs 49.980 prom 44.6
+100|bearing bpfi 2|r1 1478.64 rpm  iqr 0.0092 Hz  fb 1492.34  fs 49.983 prom 50.3
+100|bearing bpfi 2|r2 1477.81 rpm  iqr 0.0075 Hz  fb 1495.55  fs 49.969 prom 115.9
+100|bearing bpfo 1|r0 1479.91 rpm  iqr 0.0043 Hz  fb 1482.73  fs 49.973 prom 111.5
+100|bearing bpfo 1|r1 1479.41 rpm  iqr 0.0051 Hz  fb 1477.24  fs 49.975 prom 302.4
+100|bearing bpfo 1|r2 1478.90 rpm  iqr 0.0060 Hz  fb 1482.73  fs 49.977 prom 204.0
+100|bearing bpfo 2|r0 1480.17 rpm  iqr 0.0043 Hz  fb 1495.55  fs 49.977 prom 101.8
+100|bearing bpfo 2|r1 1479.68 rpm  iqr 0.0060 Hz  fb 1495.55  fs 49.970 prom 95.3
+100|bearing bpfo 2|r2 1479.14 rpm  iqr 0.0070 Hz  fb 1495.55  fs 49.964 prom 99.4
+100|bearing bpfo 2|r3 1479.01 rpm  iqr 0.0070 Hz  fb 1495.55  fs 49.978 prom 135.2
+100|bearing bpfo 3|r0 1479.49 rpm  iqr 0.0118 Hz  fb 1482.73  fs 49.973 prom 66.4
+100|bearing bpfo 3|r1 1479.27 rpm  iqr 0.0054 Hz  fb 1495.55  fs 49.976 prom 223.0
+100|bearing bpfo 3|r2 1478.91 rpm  iqr 0.0048 Hz  fb 1495.55  fs 49.974 prom 86.5
+100|bearing bpfo 3|r3 1478.47 rpm  iqr 0.0037 Hz  fb 1476.32  fs 49.968 prom 78.1
+100|bearing pump 1|r0 1479.71 rpm  iqr 0.0070 Hz  fb 1482.73  fs 49.970 prom 173.2
+100|bearing pump 1|r1 1479.54 rpm  iqr 0.0047 Hz  fb 1482.73  fs 49.969 prom 267.6
+100|bearing pump 1|r2 1479.02 rpm  iqr 0.0062 Hz  fb 1482.73  fs 49.975 prom 499.4
+100|bearing pump 2|r0 1479.30 rpm  iqr 0.0019 Hz  fb 1477.24  fs 49.976 prom 200.8
+100|bearing pump 2|r1 1478.86 rpm  iqr 0.0041 Hz  fb 1482.73  fs 49.978 prom 254.5
+100|bearing pump 2|r2 1478.37 rpm  iqr 0.0314 Hz  fb 1482.73  fs 49.975 prom 258.4
+100|bearing pump 3|r0 1480.10 rpm  iqr 0.0031 Hz  fb 1482.73  fs 49.965 prom 167.3
+100|bearing pump 3|r1 1479.92 rpm  iqr 0.0044 Hz  fb 1482.73  fs 49.972 prom 229.5
+100|bearing pump 3|r2 1479.31 rpm  iqr 0.0054 Hz  fb 1482.73  fs 49.969 prom 180.5
+100|healthy 1|r0 1479.02 rpm  iqr 0.0060 Hz  fb 1482.73  fs 49.971 prom 68.7
+100|healthy 1|r1 1478.45 rpm  iqr 0.0049 Hz  fb 1482.73  fs 49.977 prom 38.8
+100|healthy 1|r10 1478.17 rpm  iqr 0.0095 Hz  fb 1482.73  fs 49.977 prom 137.1
+100|healthy 1|r11 1477.83 rpm  iqr 0.0069 Hz  fb 1482.73  fs 49.972 prom 49.6
+100|healthy 1|r12 1477.33 rpm  iqr 0.0089 Hz  fb 1503.79  fs 49.971 prom 47.8
+100|healthy 1|r13 1477.15 rpm  iqr 0.0026 Hz  fb 1482.73  fs 49.970 prom 61.8
+100|healthy 1|r2 1478.17 rpm  iqr 0.0025 Hz  fb 1501.04  fs 49.974 prom 16.7
+100|healthy 1|r3 1477.61 rpm  iqr 0.0053 Hz  fb 1482.73  fs 49.966 prom 44.9
+100|healthy 1|r4 1477.27 rpm  iqr 0.0057 Hz  fb 1490.06  fs 49.979 prom 49.4
+100|healthy 1|r5 1477.26 rpm  iqr 0.0059 Hz  fb 1477.24  fs 49.976 prom 17.2
+100|healthy 1|r6 1479.39 rpm  iqr 0.0043 Hz  fb 1489.14  fs 49.969 prom 50.4
+100|healthy 1|r7 1478.81 rpm  iqr 0.0032 Hz  fb 1482.73  fs 49.968 prom 43.2
+100|healthy 1|r8 1478.63 rpm  iqr 0.0040 Hz  fb 1482.73  fs 49.974 prom 37.4
+100|healthy 1|r9 1478.30 rpm  iqr 0.0039 Hz  fb 1482.73  fs 49.979 prom 27.2
+100|healthy 2|r0 1477.27 rpm  iqr 0.0077 Hz  fb 1494.63  fs 49.977 prom 69.3
+100|healthy 2|r1 1476.99 rpm  iqr 0.0078 Hz  fb 1494.63  fs 49.973 prom 56.3
+100|healthy 2|r10 1475.55 rpm  iqr 0.0325 Hz  fb 1489.14  fs 49.977 prom 138.6
+100|healthy 2|r11 1475.47 rpm  iqr 0.0145 Hz  fb 1489.14  fs 49.977 prom 73.0
+100|healthy 2|r2 1476.68 rpm  iqr 0.0513 Hz  fb 1490.06  fs 49.980 prom 79.5
+100|healthy 2|r3 1476.41 rpm  iqr 0.0080 Hz  fb 1494.63  fs 49.969 prom 38.4
+100|healthy 2|r4 1476.03 rpm  iqr 0.0053 Hz  fb 1489.14  fs 49.987 prom 74.9
+100|healthy 2|r5 1475.98 rpm  iqr 0.0041 Hz  fb 1489.14  fs 49.971 prom 43.2
+100|healthy 2|r6 1475.88 rpm  iqr 0.0126 Hz  fb 1489.14  fs 49.973 prom 33.4
+100|healthy 2|r7 1475.73 rpm  iqr 0.0065 Hz  fb 1491.89  fs 49.984 prom 24.9
+100|healthy 2|r8 1475.53 rpm  iqr 0.0065 Hz  fb 1491.89  fs 49.977 prom 56.5
+100|healthy 2|r9 1475.49 rpm  iqr 0.0043 Hz  fb 1490.06  fs 49.976 prom 112.6
+100|healthy 3|r0 1478.82 rpm  iqr 0.0044 Hz  fb 1489.14  fs 49.964 prom 83.9
+100|healthy 3|r1 1478.14 rpm  iqr 0.0072 Hz  fb 1489.14  fs 49.972 prom 49.4
+100|healthy 3|r10 1477.37 rpm  iqr 0.0050 Hz  fb 1474.49  fs 49.982 prom 44.7
+100|healthy 3|r11 1477.41 rpm  iqr 0.0046 Hz  fb 1474.49  fs 49.974 prom 42.6
+100|healthy 3|r2 1477.97 rpm  iqr 0.0069 Hz  fb 1489.14  fs 49.967 prom 94.6
+100|healthy 3|r3 1477.74 rpm  iqr 0.0062 Hz  fb 1489.14  fs 49.965 prom 96.2
+100|healthy 3|r4 1477.43 rpm  iqr 0.0052 Hz  fb 1489.14  fs 49.984 prom 165.5
+100|healthy 3|r5 1476.89 rpm  iqr 0.0059 Hz  fb 1489.14  fs 49.979 prom 150.8
+100|healthy 3|r6 1476.88 rpm  iqr 0.0050 Hz  fb 1477.24  fs 49.977 prom 74.0
+100|healthy 3|r7 1476.76 rpm  iqr 0.0051 Hz  fb 1489.14  fs 49.973 prom 93.4
+100|healthy 3|r8 1476.55 rpm  iqr 0.0044 Hz  fb 1489.14  fs 49.975 prom 72.5
+100|healthy 3|r9 1477.57 rpm  iqr 0.0036 Hz  fb 1477.24  fs 49.976 prom 36.8
+100|impeller 1|r0 1480.49 rpm  iqr 0.0109 Hz  fb 1482.73  fs 49.968 prom 30.7
+100|impeller 1|r1 1480.15 rpm  iqr 0.0238 Hz  fb 1482.73  fs 49.977 prom 25.4
+100|impeller 1|r2 1479.64 rpm  iqr 0.0053 Hz  fb 1482.73  fs 49.973 prom 25.5
+100|impeller 1|r3 1480.77 rpm  iqr 0.0274 Hz  fb 1495.55  fs 49.980 prom 49.4
+100|impeller 1|r4 1480.43 rpm  iqr 0.0296 Hz  fb 1495.55  fs 49.981 prom 36.0
+100|impeller 2|r0 1481.06 rpm  iqr 0.0023 Hz  fb 1482.73  fs 49.970 prom 297.2
+100|impeller 3|r0 1482.03 rpm  iqr 0.0037 Hz  fb 1482.73  fs 49.985 prom 162.7
+100|impeller 3|r1 1481.46 rpm  iqr 0.1760 Hz  fb 1483.65  fs 49.969 prom 67.5
+100|impeller 3|r2 1481.34 rpm  iqr 0.0065 Hz  fb 1482.73  fs 49.969 prom 126.2
+100|soft foot 1|r0 1479.69 rpm  iqr 0.0070 Hz  fb 1482.73  fs 49.978 prom 76.9
+100|soft foot 1|r1 1479.32 rpm  iqr 0.0065 Hz  fb 1461.67  fs 49.982 prom 143.4
+100|soft foot 1|r2 1479.32 rpm  iqr 0.0297 Hz  fb 1482.73  fs 49.985 prom 199.7
+100|soft foot 2|r0 1479.11 rpm  iqr 0.0039 Hz  fb 1482.73  fs 49.990 prom 99.5
+100|soft foot 2|r1 1478.76 rpm  iqr 0.0047 Hz  fb 1477.24  fs 49.978 prom 76.9
+100|soft foot 2|r2 1478.22 rpm  iqr 0.0065 Hz  fb 1482.73  fs 49.983 prom 197.1
+50|bearing bpfi 1|r0 739.45 rpm  iqr 0.0009 Hz  fb 744.57  fs 24.999 prom 251.9
+50|bearing bpfi 1|r1 739.52 rpm  iqr 0.0004 Hz  fb 741.82  fs 25.000 prom 274.6
+50|bearing bpfi 1|r2 739.54 rpm  iqr 0.0008 Hz  fb 741.82  fs 25.000 prom 327.3
+50|bearing bpfi 1|r3 739.56 rpm  iqr 0.0005 Hz  fb 741.82  fs 25.000 prom 315.8
+50|bearing bpfi 2|r0 739.49 rpm  iqr 0.0009 Hz  fb 741.82  fs 24.999 prom 292.3
+50|bearing bpfi 2|r1 739.50 rpm  iqr 0.0022 Hz  fb 744.57  fs 24.999 prom 281.0
+50|bearing bpfi 2|r2 739.55 rpm  iqr 0.0007 Hz  fb 744.57  fs 25.000 prom 475.7
+50|bearing bpfo 1|r0 739.62 rpm  iqr 0.0011 Hz  fb 741.82  fs 24.999 prom 569.1
+50|bearing bpfo 1|r1 739.72 rpm  iqr 0.0003 Hz  fb 728.09  fs 24.998 prom 306.2
+50|bearing bpfo 1|r2 739.77 rpm  iqr 0.0008 Hz  fb 738.16  fs 24.999 prom 473.5
+50|bearing bpfo 2|r0 739.51 rpm  iqr 0.0054 Hz  fb 744.57  fs 24.999 prom 345.2
+50|bearing bpfo 2|r1 739.54 rpm  iqr 0.0047 Hz  fb 741.82  fs 24.999 prom 211.7
+50|bearing bpfo 2|r2 739.67 rpm  iqr 0.0144 Hz  fb 741.82  fs 24.999 prom 438.0
+50|bearing bpfo 3|r0 739.37 rpm  iqr 0.0290 Hz  fb 741.82  fs 25.000 prom 294.8
+50|bearing bpfo 3|r1 739.48 rpm  iqr 0.0288 Hz  fb 744.57  fs 24.999 prom 393.1
+50|bearing bpfo 3|r2 739.49 rpm  iqr 0.0012 Hz  fb 740.91  fs 24.999 prom 412.3
+50|bearing bpfo 3|r3 739.49 rpm  iqr 0.0013 Hz  fb 743.20  fs 25.000 prom 481.9
+50|bearing pump 1|r0 739.82 rpm  iqr 0.0161 Hz  fb 744.57  fs 24.999 prom 297.3
+50|bearing pump 1|r1 739.82 rpm  iqr 0.0184 Hz  fb 744.57  fs 24.999 prom 231.1
+50|bearing pump 1|r2 740.32 rpm  iqr 0.0244 Hz  fb 739.08  fs 24.999 prom 349.1
+50|bearing pump 2|r0 739.07 rpm  iqr 0.2205 Hz  fb 732.67  fs 25.000 prom 1020.8
+50|bearing pump 2|r1 739.04 rpm  iqr 0.2050 Hz  fb 732.67  fs 24.999 prom 1170.6
+50|bearing pump 2|r2 739.20 rpm  iqr 0.0045 Hz  fb 732.67  fs 24.999 prom 872.9
+50|bearing pump 3|r0 739.48 rpm  iqr 0.0009 Hz  fb 741.82  fs 24.999 prom 1056.6
+50|bearing pump 3|r1 739.52 rpm  iqr 0.0013 Hz  fb 739.99  fs 25.000 prom 1065.1
+50|bearing pump 3|r2 739.62 rpm  iqr 0.0026 Hz  fb 738.16  fs 25.000 prom 864.6
+50|healthy 1|r0 739.56 rpm  iqr 0.0005 Hz  fb 741.82  fs 25.000 prom 648.9
+50|healthy 1|r1 739.64 rpm  iqr 0.0006 Hz  fb 741.82  fs 25.000 prom 523.0
+50|healthy 1|r10 739.85 rpm  iqr 0.0008 Hz  fb 738.16  fs 24.999 prom 653.8
+50|healthy 1|r2 739.76 rpm  iqr 0.0006 Hz  fb 732.67  fs 24.999 prom 558.9
+50|healthy 1|r3 739.78 rpm  iqr 0.0005 Hz  fb 740.91  fs 25.000 prom 604.5
+50|healthy 1|r4 739.80 rpm  iqr 0.0005 Hz  fb 744.57  fs 24.999 prom 918.1
+50|healthy 1|r5 739.82 rpm  iqr 0.0005 Hz  fb 741.82  fs 24.999 prom 533.7
+50|healthy 1|r6 739.81 rpm  iqr 0.0005 Hz  fb 738.16  fs 25.000 prom 535.0
+50|healthy 1|r7 739.84 rpm  iqr 0.0006 Hz  fb 732.67  fs 24.999 prom 505.1
+50|healthy 1|r8 739.85 rpm  iqr 0.0005 Hz  fb 744.57  fs 24.999 prom 464.0
+50|healthy 1|r9 739.85 rpm  iqr 0.0007 Hz  fb 732.67  fs 25.000 prom 779.6
+50|healthy 2|r0 740.40 rpm  iqr 0.0011 Hz  fb 738.16  fs 24.999 prom 772.1
+50|healthy 2|r1 740.46 rpm  iqr 0.0003 Hz  fb 723.51  fs 24.999 prom 422.8
+50|healthy 2|r10 740.27 rpm  iqr 0.0010 Hz  fb 738.16  fs 25.000 prom 579.2
+50|healthy 2|r2 740.43 rpm  iqr 0.0006 Hz  fb 732.67  fs 25.000 prom 403.4
+50|healthy 2|r3 740.43 rpm  iqr 0.0009 Hz  fb 744.57  fs 25.000 prom 607.0
+50|healthy 2|r4 740.38 rpm  iqr 0.0009 Hz  fb 732.67  fs 24.999 prom 475.3
+50|healthy 2|r5 740.37 rpm  iqr 0.0013 Hz  fb 732.67  fs 25.000 prom 458.4
+50|healthy 2|r6 740.37 rpm  iqr 0.0005 Hz  fb 731.75  fs 25.000 prom 502.4
+50|healthy 2|r7 740.34 rpm  iqr 0.0009 Hz  fb 732.67  fs 24.999 prom 431.3
+50|healthy 2|r8 740.31 rpm  iqr 0.0007 Hz  fb 732.67  fs 24.999 prom 650.3
+50|healthy 2|r9 740.28 rpm  iqr 0.0004 Hz  fb 738.16  fs 24.999 prom 724.7
+50|healthy 3|r0 740.41 rpm  iqr 0.0008 Hz  fb 750.98  fs 24.998 prom 405.1
+50|healthy 3|r1 740.36 rpm  iqr 0.0007 Hz  fb 740.91  fs 24.999 prom 432.8
+50|healthy 3|r10 740.17 rpm  iqr 0.0005 Hz  fb 744.57  fs 25.000 prom 541.1
+50|healthy 3|r2 740.41 rpm  iqr 0.0012 Hz  fb 741.82  fs 24.999 prom 626.6
+50|healthy 3|r3 740.29 rpm  iqr 0.0010 Hz  fb 739.99  fs 25.000 prom 508.6
+50|healthy 3|r4 740.27 rpm  iqr 0.0005 Hz  fb 739.08  fs 24.999 prom 410.5
+50|healthy 3|r5 740.25 rpm  iqr 0.0010 Hz  fb 738.62  fs 24.999 prom 242.2
+50|healthy 3|r6 740.23 rpm  iqr 0.0003 Hz  fb 741.82  fs 24.999 prom 567.2
+50|healthy 3|r7 740.21 rpm  iqr 0.0006 Hz  fb 739.08  fs 24.999 prom 522.6
+50|healthy 3|r8 740.19 rpm  iqr 0.0008 Hz  fb 739.08  fs 24.999 prom 545.5
+50|healthy 3|r9 740.19 rpm  iqr 0.0008 Hz  fb 741.82  fs 24.999 prom 344.4
+50|impeller 1|r0 739.65 rpm  iqr 0.0010 Hz  fb 744.57  fs 24.998 prom 78.4
+50|impeller 1|r1 739.72 rpm  iqr 0.0005 Hz  fb 738.62  fs 25.000 prom 171.9
+50|impeller 2|r0 740.49 rpm  iqr 0.0004 Hz  fb 741.82  fs 24.999 prom 544.1
+50|impeller 2|r1 740.51 rpm  iqr 0.0010 Hz  fb 741.82  fs 24.999 prom 480.2
+50|impeller 2|r2 740.54 rpm  iqr 0.0009 Hz  fb 741.82  fs 25.000 prom 626.6
+50|impeller 3|r0 740.70 rpm  iqr 0.0165 Hz  fb 741.82  fs 24.999 prom 468.0
+50|impeller 3|r1 740.74 rpm  iqr 0.0012 Hz  fb 739.08  fs 24.999 prom 588.4
+50|impeller 3|r2 740.77 rpm  iqr 0.0133 Hz  fb 741.82  fs 24.999 prom 695.1
+50|impeller 3|r3 740.81 rpm  iqr 0.0004 Hz  fb 732.67  fs 24.999 prom 1115.9
+50|soft foot 1|r0 739.33 rpm  iqr 0.0002 Hz  fb 744.57  fs 25.001 prom 259.2
+50|soft foot 1|r1 739.32 rpm  iqr 0.0009 Hz  fb 744.57  fs 24.999 prom 365.0
+50|soft foot 1|r2 739.38 rpm  iqr 0.0005 Hz  fb 744.57  fs 25.001 prom 640.6
+50|soft foot 2|r0 739.28 rpm  iqr 0.0008 Hz  fb 744.57  fs 25.000 prom 163.2
+50|soft foot 2|r1 739.40 rpm  iqr 0.0155 Hz  fb 744.57  fs 24.998 prom 95.0
+50|soft foot 2|r2 739.42 rpm  iqr 0.0007 Hz  fb 744.57  fs 24.999 prom 181.7
+done 19.621652603149414

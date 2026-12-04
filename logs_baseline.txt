@@ -1,0 +1,7 @@
+C2_foldb done 23.0
+C1_foldb done 25.5
+C3_foldb done 25.5
+C3_folda done 27.9
+C1_folda done 32.2
+C2_folda done 33.0
+saved
