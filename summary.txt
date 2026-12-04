@@ -1,0 +1,182 @@
+== 18-run means (and range of per-seed split means of H) ==
+FUS  B0          KNO=0.731 UNK=0.845 H=0.775 ucAcc=0.841 NMI=0.980  H/seed 0.748,0.748,0.829
+FUS  B1          KNO=0.734 UNK=0.842 H=0.775 ucAcc=0.838 NMI=0.977  H/seed 0.749,0.747,0.830
+FUS  B2          KNO=0.733 UNK=0.840 H=0.774 ucAcc=0.837 NMI=0.979  H/seed 0.748,0.746,0.830
+FUS  B3          KNO=0.734 UNK=0.839 H=0.774 ucAcc=0.835 NMI=0.977  H/seed 0.749,0.744,0.828
+E0p  B0          KNO=0.642 UNK=0.745 H=0.678 ucAcc=0.712 NMI=0.725  H/seed 0.636,0.628,0.771
+E0p  B1          KNO=0.656 UNK=0.731 H=0.681 ucAcc=0.702 NMI=0.722  H/seed 0.641,0.638,0.763
+E0p  B2          KNO=0.635 UNK=0.731 H=0.667 ucAcc=0.702 NMI=0.725  H/seed 0.633,0.605,0.763
+E0p  B3          KNO=0.654 UNK=0.732 H=0.679 ucAcc=0.701 NMI=0.726  H/seed 0.639,0.635,0.764
+ref  E0p_native  KNO=0.778 UNK=0.612 H=0.667 ucAcc=0.476 NMI=0.583  H/seed 0.670,0.671,0.658
+ref  FUS_otsu    KNO=0.835 UNK=0.646 H=0.681 ucAcc=0.620 NMI=0.714  H/seed 0.713,0.671,0.660
+ref  R_FUS       KNO=0.727 UNK=0.829 H=0.732 ucAcc=0.790 NMI=0.821  H/seed 0.744,0.655,0.798
+
+== per split seed-mean (FUS) ==
+B0
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.429  0.640  0.513  0.636  0.971
+C1_f3  0.998  1.000  0.999  0.991  0.983
+C2_f1  0.607  0.778  0.672  0.778  0.997
+C2_f3  0.984  1.000  0.992  0.994  0.970
+C3_f1  0.379  0.657  0.481  0.657  0.990
+C3_f3  0.990  0.996  0.993  0.989  0.968
+B1
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.429  0.631  0.510  0.625  0.955
+C1_f3  1.000  0.993  0.996  0.981  0.975
+C2_f1  0.607  0.782  0.673  0.780  0.988
+C2_f3  0.988  1.000  0.994  0.994  0.975
+C3_f1  0.384  0.657  0.485  0.657  0.993
+C3_f3  0.995  0.989  0.992  0.989  0.978
+B2
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.429  0.619  0.507  0.617  0.960
+C1_f3  1.000  0.988  0.994  0.975  0.966
+C2_f1  0.607  0.778  0.672  0.777  0.993
+C2_f3  0.988  1.000  0.994  0.998  0.981
+C3_f1  0.382  0.657  0.483  0.657  0.990
+C3_f3  0.993  0.998  0.995  0.998  0.985
+B3
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.429  0.623  0.508  0.621  0.957
+C1_f3  1.000  0.986  0.993  0.975  0.965
+C2_f1  0.607  0.778  0.672  0.777  0.993
+C2_f3  0.991  1.000  0.995  0.996  0.981
+C3_f1  0.382  0.657  0.483  0.657  0.990
+C3_f3  0.998  0.987  0.992  0.984  0.976
+E0p_native
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.612  0.744  0.671  0.411  0.395
+C1_f3  0.942  0.674  0.784  0.542  0.626
+C2_f1  0.615  0.663  0.638  0.611  0.654
+C2_f3  0.897  0.393  0.545  0.345  0.690
+C3_f1  0.758  0.494  0.595  0.453  0.496
+C3_f3  0.848  0.702  0.767  0.498  0.637
+R_FUS
+         KNO    UNK      H  ucAcc    NMI
+split                                   
+C1_f1  0.373  0.962  0.537  0.879  0.744
+C1_f3  0.984  0.924  0.952  0.910  0.896
+C2_f1  0.747  0.903  0.809  0.890  0.917
+C2_f3  0.993  0.536  0.696  0.436  0.861
+C3_f1  0.535  0.759  0.603  0.746  0.748
+C3_f3  0.730  0.889  0.796  0.878  0.759
+
+== diagnostics (FUS / E0p), 18-run means; per split seed means ==
+[FUS] purity 0.987  match_ok 10/18  distinct unknown (T_adapt clusters) mean 2.56 (=3 in 10/18)  w_mean 0.505  input scatter ratio 0.539 eff.rank 51.7
+       purity  match_ok  distinct_ad  distinct_ev
+split                                            
+C1_f1   0.971     0.000        2.000        2.000
+C1_f3   0.993     1.000        3.000        3.000
+C2_f1   0.992     0.333        2.333        2.333
+C2_f3   0.994     1.000        3.000        3.000
+C3_f1   0.978     0.000        2.000        2.000
+C3_f3   0.995     1.000        3.000        3.000
+ matched-cluster majority labels (vertex0,vertex1) per run: C1_f1/0:2,1; C1_f1/1:2,1; C1_f1/2:2,1; C1_f3/0:0,1; C1_f3/1:0,1; C1_f3/2:0,1; C2_f1/0:2,1; C2_f1/1:2,1; C2_f1/2:0,1; C2_f3/0:0,1; C2_f3/1:0,1; C2_f3/2:0,1; C3_f1/0:2,1; C3_f1/1:2,1; C3_f1/2:2,1; C3_f3/0:0,1; C3_f3/1:0,1; C3_f3/2:0,1
+  B0: distinct_ev mean 2.56 (=3 in 10/18)
+  B1: distinct_ev mean 2.56 (=3 in 10/18) agree_B0_ev 0.993 (min 0.986) fit_targets_ad 1.000 scatter_out 0.074 (in 0.539) effrank_out 7.93/16
+  B2: distinct_ev mean 2.56 (=3 in 10/18) agree_B0_ev 0.991 (min 0.974) fit_targets_ad 0.998 scatter_out 0.069 (in 0.539) effrank_out 7.93/16 purity_final 0.989 match_ok_final 10/18
+  B3: distinct_ev mean 2.56 (=3 in 10/18) agree_B0_ev 0.993 (min 0.984) fit_targets_ad 1.000 scatter_out 0.153 (in 0.539) effrank_out 8.85/16
+[E0p] purity 0.826  match_ok 7/18  distinct unknown (T_adapt clusters) mean 2.28 (=3 in 6/18)  w_mean 0.498  input scatter ratio 0.380 eff.rank 26.4
+       purity  match_ok  distinct_ad  distinct_ev
+split                                            
+C1_f1   0.774     0.333        2.333        2.333
+C1_f3   0.916     0.333        2.333        2.333
+C2_f1   0.687     0.667        2.333        2.000
+C2_f3   0.894     0.333        2.333        2.333
+C3_f1   0.783     0.667        2.333        2.333
+C3_f3   0.905     0.000        2.000        2.000
+ matched-cluster majority labels (vertex0,vertex1) per run: C1_f1/0:2,1; C1_f1/1:2,1; C1_f1/2:0,1; C1_f3/0:2,1; C1_f3/1:2,1; C1_f3/2:0,1; C2_f1/0:0,4; C2_f1/1:0,1; C2_f1/2:0,1; C2_f3/0:0,4; C2_f3/1:2,1; C2_f3/2:0,1; C3_f1/0:0,1; C3_f1/1:0,1; C3_f1/2:2,1; C3_f3/0:2,1; C3_f3/1:2,1; C3_f3/2:2,1
+  B0: distinct_ev mean 2.22 (=3 in 5/18)
+  B1: distinct_ev mean 2.22 (=3 in 5/18) agree_B0_ev 0.957 (min 0.922) fit_targets_ad 0.999 scatter_out 0.177 (in 0.380) effrank_out 9.14/16
+  B2: distinct_ev mean 2.28 (=3 in 5/18) agree_B0_ev 0.948 (min 0.913) fit_targets_ad 0.985 scatter_out 0.165 (in 0.381) effrank_out 9.25/16 purity_final 0.830 match_ok_final 7/18
+  B3: distinct_ev mean 2.22 (=3 in 5/18) agree_B0_ev 0.961 (min 0.931) fit_targets_ad 0.998 scatter_out 0.179 (in 0.380) effrank_out 8.89/16
+
+== cluster composition per run (FUS, majority label:size of the 5 T_adapt clusters) ==
+  C1_f1 s0: 3:96|4:107|0:84|1:102|2:102  purity 0.965 matched 2,1
+  C1_f1 s1: 2:102|1:102|0:83|3:94|4:110  purity 0.974 matched 2,1
+  C1_f1 s2: 2:103|3:94|4:109|1:102|0:83  purity 0.976 matched 2,1
+  C1_f3 s0: 4:112|0:72|3:116|2:108|1:77  purity 0.992 matched 0,1
+  C1_f3 s1: 2:106|4:113|0:73|3:116|1:77  purity 0.994 matched 0,1
+  C1_f3 s2: 2:109|3:116|0:72|1:77|4:111  purity 0.994 matched 0,1
+  C2_f1 s0: 1:107|2:98|3:93|0:86|4:102  purity 0.996 matched 2,1
+  C2_f1 s1: 3:95|1:107|2:95|4:102|0:87  purity 0.986 matched 2,1
+  C2_f1 s2: 1:107|2:98|0:85|3:94|4:102  purity 0.994 matched 0,1
+  C2_f3 s0: 2:107|3:117|1:104|0:72|4:79  purity 0.994 matched 0,1
+  C2_f3 s1: 2:107|1:104|0:72|3:117|4:79  purity 0.994 matched 0,1
+  C2_f3 s2: 2:107|3:117|4:78|0:72|1:105  purity 0.996 matched 0,1
+  C3_f1 s0: 0:86|3:95|4:107|1:106|2:101  purity 0.980 matched 2,1
+  C3_f1 s1: 2:106|0:82|1:106|3:94|4:107  purity 0.980 matched 2,1
+  C3_f1 s2: 3:95|4:107|2:104|1:106|0:83  purity 0.974 matched 2,1
+  C3_f3 s0: 2:107|3:116|1:113|4:106|0:72  purity 0.998 matched 0,1
+  C3_f3 s1: 1:111|2:108|3:116|4:106|0:73  purity 0.990 matched 0,1
+  C3_f3 s2: 3:116|2:106|1:114|4:106|0:72  purity 0.996 matched 0,1
+
+== paired differences (mean over 18 runs; bootstrap 95 % CI over 6 splits of per-split seed means; runs higher/lower) ==
+FUS B1-B0                    H     mean +0.000 CI [-0.002, +0.002] higher 7/18 lower 5/18  per-split -0.00,-0.00,+0.00,+0.00,+0.00,-0.00
+FUS B1-B0                    ucAcc mean -0.003 CI [-0.007, +0.001] higher 3/18 lower 8/18  per-split -0.01,-0.01,+0.00,+0.00,+0.00,+0.00
+FUS B1-B0                    NMI   mean -0.002 CI [-0.010, +0.005] higher 7/18 lower 8/18  per-split -0.02,-0.01,-0.01,+0.00,+0.00,+0.01
+FUS B1-B0                    KNO   mean +0.003 CI [+0.001, +0.005] higher 7/18 lower 0/18  per-split +0.00,+0.00,+0.00,+0.00,+0.01,+0.00
+FUS B1-B0                    UNK   mean -0.003 CI [-0.007, +0.001] higher 1/18 lower 5/18  per-split -0.01,-0.01,+0.00,+0.00,+0.00,-0.01
+FUS B2-B0                    H     mean -0.001 CI [-0.004, +0.002] higher 6/18 lower 5/18  per-split -0.01,-0.00,+0.00,+0.00,+0.00,+0.00
+FUS B2-B0                    ucAcc mean -0.004 CI [-0.012, +0.004] higher 5/18 lower 7/18  per-split -0.02,-0.02,-0.00,+0.00,+0.00,+0.01
+FUS B2-B0                    NMI   mean -0.000 CI [-0.010, +0.009] higher 9/18 lower 6/18  per-split -0.01,-0.02,-0.00,+0.01,-0.00,+0.02
+FUS B2-B0                    KNO   mean +0.002 CI [+0.001, +0.003] higher 5/18 lower 0/18  per-split +0.00,+0.00,+0.00,+0.00,+0.00,+0.00
+FUS B2-B0                    UNK   mean -0.005 CI [-0.012, +0.001] higher 1/18 lower 5/18  per-split -0.02,-0.01,+0.00,+0.00,+0.00,+0.00
+FUS B3-B0                    H     mean -0.001 CI [-0.004, +0.002] higher 6/18 lower 6/18  per-split -0.01,-0.01,+0.00,+0.00,+0.00,-0.00
+FUS B3-B0                    ucAcc mean -0.006 CI [-0.012, -0.000] higher 1/18 lower 8/18  per-split -0.02,-0.02,-0.00,+0.00,+0.00,-0.00
+FUS B3-B0                    NMI   mean -0.003 CI [-0.012, +0.005] higher 6/18 lower 8/18  per-split -0.01,-0.02,-0.00,+0.01,-0.00,+0.01
+FUS B3-B0                    KNO   mean +0.003 CI [+0.001, +0.006] higher 7/18 lower 0/18  per-split +0.00,+0.00,+0.00,+0.01,+0.00,+0.01
+FUS B3-B0                    UNK   mean -0.007 CI [-0.013, -0.001] higher 0/18 lower 7/18  per-split -0.02,-0.01,+0.00,+0.00,+0.00,-0.01
+FUS B0-E0p_native            H     mean +0.109 CI [-0.054, +0.277] higher 10/18 lower 8/18  per-split -0.16,+0.22,+0.03,+0.45,-0.11,+0.23
+FUS B0-E0p_native            ucAcc mean +0.365 CI [+0.234, +0.509] higher 18/18 lower 0/18  per-split +0.23,+0.45,+0.17,+0.65,+0.20,+0.49
+FUS B0-R_FUS                 H     mean +0.043 CI [-0.080, +0.171] higher 11/18 lower 7/18  per-split -0.02,+0.05,-0.14,+0.30,-0.12,+0.20
+FUS B0-R_FUS                 ucAcc mean +0.051 CI [-0.126, +0.271] higher 10/18 lower 7/18  per-split -0.24,+0.08,-0.11,+0.56,-0.09,+0.11
+FUS B1-E0p_native            H     mean +0.109 CI [-0.049, +0.279] higher 10/18 lower 8/18  per-split -0.16,+0.21,+0.04,+0.45,-0.11,+0.23
+FUS B1-E0p_native            ucAcc mean +0.361 CI [+0.234, +0.507] higher 18/18 lower 0/18  per-split +0.21,+0.44,+0.17,+0.65,+0.20,+0.49
+FUS B1-R_FUS                 H     mean +0.043 CI [-0.079, +0.175] higher 11/18 lower 7/18  per-split -0.03,+0.04,-0.14,+0.30,-0.12,+0.20
+FUS B1-R_FUS                 ucAcc mean +0.048 CI [-0.124, +0.268] higher 10/18 lower 6/18  per-split -0.25,+0.07,-0.11,+0.56,-0.09,+0.11
+FUS B2-E0p_native            H     mean +0.108 CI [-0.057, +0.276] higher 10/18 lower 8/18  per-split -0.16,+0.21,+0.03,+0.45,-0.11,+0.23
+FUS B2-E0p_native            ucAcc mean +0.361 CI [+0.230, +0.510] higher 18/18 lower 0/18  per-split +0.21,+0.43,+0.17,+0.65,+0.20,+0.50
+FUS B2-R_FUS                 H     mean +0.042 CI [-0.081, +0.173] higher 11/18 lower 7/18  per-split -0.03,+0.04,-0.14,+0.30,-0.12,+0.20
+FUS B2-R_FUS                 ucAcc mean +0.047 CI [-0.143, +0.268] higher 10/18 lower 7/18  per-split -0.26,+0.06,-0.11,+0.56,-0.09,+0.12
+FUS B3-E0p_native            H     mean +0.107 CI [-0.057, +0.279] higher 10/18 lower 8/18  per-split -0.16,+0.21,+0.03,+0.45,-0.11,+0.23
+FUS B3-E0p_native            ucAcc mean +0.359 CI [+0.231, +0.507] higher 18/18 lower 0/18  per-split +0.21,+0.43,+0.17,+0.65,+0.20,+0.49
+FUS B3-R_FUS                 H     mean +0.042 CI [-0.081, +0.172] higher 11/18 lower 7/18  per-split -0.03,+0.04,-0.14,+0.30,-0.12,+0.20
+FUS B3-R_FUS                 ucAcc mean +0.045 CI [-0.133, +0.269] higher 10/18 lower 7/18  per-split -0.26,+0.06,-0.11,+0.56,-0.09,+0.11
+E0p B1-B0                    H     mean +0.003 CI [-0.007, +0.009] higher 10/18 lower 8/18  per-split +0.00,-0.02,+0.01,+0.00,+0.01,+0.01
+E0p B1-B0                    ucAcc mean -0.010 CI [-0.024, +0.003] higher 5/18 lower 9/18  per-split -0.03,-0.04,+0.01,-0.01,+0.01,+0.00
+E0p B1-B0                    NMI   mean -0.002 CI [-0.011, +0.004] higher 9/18 lower 9/18  per-split +0.00,-0.02,+0.01,+0.00,-0.00,-0.00
+E0p B1-B0                    KNO   mean +0.015 CI [+0.011, +0.020] higher 12/18 lower 3/18  per-split +0.03,+0.01,+0.01,+0.01,+0.01,+0.01
+E0p B1-B0                    UNK   mean -0.014 CI [-0.033, +0.004] higher 4/18 lower 9/18  per-split -0.04,-0.05,+0.00,-0.01,+0.01,+0.00
+E0p B2-B0                    H     mean -0.011 CI [-0.021, -0.000] higher 8/18 lower 10/18  per-split -0.01,-0.02,-0.00,-0.02,+0.01,-0.02
+E0p B2-B0                    ucAcc mean -0.009 CI [-0.028, +0.008] higher 9/18 lower 7/18  per-split -0.04,-0.04,+0.01,-0.01,+0.01,+0.01
+E0p B2-B0                    NMI   mean +0.000 CI [-0.005, +0.005] higher 10/18 lower 8/18  per-split -0.00,-0.01,+0.01,+0.01,-0.00,+0.00
+E0p B2-B0                    KNO   mean -0.007 CI [-0.022, +0.008] higher 10/18 lower 7/18  per-split +0.01,+0.01,-0.03,-0.01,+0.01,-0.03
+E0p B2-B0                    UNK   mean -0.014 CI [-0.036, +0.008] higher 9/18 lower 7/18  per-split -0.05,-0.05,+0.01,-0.01,+0.01,+0.01
+E0p B3-B0                    H     mean +0.001 CI [-0.009, +0.010] higher 9/18 lower 8/18  per-split -0.01,-0.02,+0.00,+0.00,+0.02,+0.01
+E0p B3-B0                    ucAcc mean -0.010 CI [-0.025, +0.001] higher 7/18 lower 9/18  per-split -0.02,-0.04,-0.00,-0.01,+0.01,+0.00
+E0p B3-B0                    NMI   mean +0.002 CI [-0.010, +0.011] higher 9/18 lower 9/18  per-split +0.01,-0.03,+0.01,+0.00,+0.01,-0.00
+E0p B3-B0                    KNO   mean +0.013 CI [+0.009, +0.017] higher 13/18 lower 3/18  per-split +0.01,+0.01,+0.01,+0.01,+0.02,+0.01
+E0p B3-B0                    UNK   mean -0.013 CI [-0.031, +0.003] higher 5/18 lower 10/18  per-split -0.03,-0.05,-0.00,-0.01,+0.01,+0.00
+E0p B0-E0p_native            H     mean +0.012 CI [-0.083, +0.101] higher 10/18 lower 8/18  per-split -0.01,-0.05,+0.06,+0.09,+0.18,-0.19
+E0p B0-E0p_native            ucAcc mean +0.235 CI [+0.144, +0.311] higher 18/18 lower 0/18  per-split +0.30,+0.19,+0.04,+0.36,+0.31,+0.22
+E0p B0-R_FUS                 H     mean -0.054 CI [-0.169, +0.073] higher 6/18 lower 12/18  per-split +0.12,-0.22,-0.11,-0.06,+0.17,-0.22
+E0p B0-R_FUS                 ucAcc mean -0.078 CI [-0.194, +0.075] higher 5/18 lower 13/18  per-split -0.17,-0.18,-0.24,+0.27,+0.02,-0.16
+E0p B1-E0p_native            H     mean +0.014 CI [-0.081, +0.107] higher 10/18 lower 8/18  per-split -0.01,-0.07,+0.07,+0.09,+0.19,-0.18
+E0p B1-E0p_native            ucAcc mean +0.225 CI [+0.139, +0.300] higher 17/18 lower 0/18  per-split +0.27,+0.15,+0.05,+0.35,+0.32,+0.22
+E0p B1-R_FUS                 H     mean -0.051 CI [-0.173, +0.079] higher 7/18 lower 11/18  per-split +0.12,-0.24,-0.10,-0.06,+0.18,-0.21
+E0p B1-R_FUS                 ucAcc mean -0.088 CI [-0.209, +0.063] higher 5/18 lower 13/18  per-split -0.20,-0.22,-0.23,+0.26,+0.02,-0.16
+E0p B2-E0p_native            H     mean +0.000 CI [-0.101, +0.104] higher 9/18 lower 9/18  per-split -0.02,-0.08,+0.06,+0.07,+0.19,-0.21
+E0p B2-E0p_native            ucAcc mean +0.226 CI [+0.143, +0.299] higher 18/18 lower 0/18  per-split +0.26,+0.14,+0.06,+0.35,+0.32,+0.23
+E0p B2-R_FUS                 H     mean -0.065 CI [-0.195, +0.065] higher 6/18 lower 12/18  per-split +0.11,-0.25,-0.11,-0.08,+0.18,-0.24
+E0p B2-R_FUS                 ucAcc mean -0.087 CI [-0.209, +0.069] higher 4/18 lower 14/18  per-split -0.21,-0.22,-0.22,+0.26,+0.03,-0.15
+E0p B3-E0p_native            H     mean +0.013 CI [-0.081, +0.106] higher 10/18 lower 8/18  per-split -0.02,-0.07,+0.06,+0.09,+0.20,-0.18
+E0p B3-E0p_native            ucAcc mean +0.225 CI [+0.139, +0.304] higher 17/18 lower 0/18  per-split +0.28,+0.14,+0.04,+0.35,+0.32,+0.22
+E0p B3-R_FUS                 H     mean -0.053 CI [-0.172, +0.078] higher 6/18 lower 12/18  per-split +0.11,-0.24,-0.11,-0.06,+0.19,-0.21
+E0p B3-R_FUS                 ucAcc mean -0.088 CI [-0.211, +0.067] higher 5/18 lower 13/18  per-split -0.19,-0.23,-0.24,+0.26,+0.02,-0.16
