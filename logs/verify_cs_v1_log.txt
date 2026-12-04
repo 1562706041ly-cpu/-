@@ -1,0 +1,53 @@
+OK   A1 raw cache files: sha256, shape (240000, 4), float32, in the right tree | 754 columns, 0 bad
+OK   A2 no unlisted cache files | 754 files on disk, 754 listed
+OK   A3 cache domains are exactly 100 and 50 | ['100', '50']
+OK   A4 manifest covers 16 installations x 2 domains | 32 entries
+OK   B1 exclusion rule recomputed from the cache gives the manifest flags | 0 folders differ; smallest | |dev| - 0.20 | = 0.0008
+OK   B2 excluded columns | 29 in total: 100|bearing bpfi 2 [9]; 100|bearing pump 1 [3]; 100|healthy 3 [6, 9]; 100|soft foot 1 [8]; 50|bearing bpfi 1 [13]; 50|bearing bpfi 2 [11]; 50|bearing bpfo 1 [5, 7, 9]; 50|bearing pump 3 [5]; 50|healthy 3 [15, 18, 19, 29]; 50|impeller 1 [0, 1, 2, 4, 5, 6, 7]; 50|impeller 3 [0, 1]; 50|soft foot 1 [0, 1, 7, 9, 11]
+OK   C0 pool sha256 equals pool_cs_v1.json | 9aeccf5443890a3d6f44bd404785be25e968a8af773a6ad73e5bd3cbe0a8a4c1
+OK   C1 pool X shape / dtype | (5120, 4, 2048)
+OK   C2 160 windows per (domain, installation), placement rule reproduced | 0 folders differ
+OK   C3 no window from an excluded column | 0
+OK   C4 windows non-overlapping and inside the column | 0 columns bad
+OK   C5 metadata (record = column // 5, class, severity, record key) | 0 bad
+OK   C6 every pool window equals the raw cache slice exactly | 5120 windows, 0 differ
+OK   D1 C1_folda X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C1_folda domains, installations, counts, metadata, label map | src 2240 tgt 2240
+OK   D3 C1_folda no record shared between T_adapt and T_eval | 39 adapt / 28 eval records, shared 0
+OK   D4 C1_folda every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C1_folda labels: known only, 10 % (96/960), per class [48, 48], per installation, seeded | {'healthy 1': 16, 'healthy 2': 16, 'healthy 3': 16, 'bearing bpfo 1': 16, 'bearing bpfo 2': 16, 'bearing bpfo 3': 16}
+OK   D1 C1_foldb X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C1_foldb domains, installations, counts, metadata, label map | src 2240 tgt 2240
+OK   D3 C1_foldb no record shared between T_adapt and T_eval | 28 adapt / 39 eval records, shared 0
+OK   D4 C1_foldb every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C1_foldb labels: known only, 10 % (96/960), per class [48, 48], per installation, seeded | {'healthy 1': 16, 'healthy 2': 16, 'healthy 3': 16, 'bearing bpfo 1': 16, 'bearing bpfo 2': 16, 'bearing bpfo 3': 16}
+OK   D5 C1 fold b = swapped fold a, same source and labels
+OK   D1 C2_folda X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C2_folda domains, installations, counts, metadata, label map | src 2240 tgt 2240
+OK   D3 C2_folda no record shared between T_adapt and T_eval | 39 adapt / 29 eval records, shared 0
+OK   D4 C2_folda every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C2_folda labels: known only, 10 % (80/800), per class [40, 40], per installation, seeded | {'healthy 1': 14, 'healthy 2': 13, 'healthy 3': 13, 'bearing bpfi 1': 20, 'bearing bpfi 2': 20}
+OK   D1 C2_foldb X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C2_foldb domains, installations, counts, metadata, label map | src 2240 tgt 2240
+OK   D3 C2_foldb no record shared between T_adapt and T_eval | 29 adapt / 39 eval records, shared 0
+OK   D4 C2_foldb every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C2_foldb labels: known only, 10 % (80/800), per class [40, 40], per installation, seeded | {'healthy 1': 14, 'healthy 2': 13, 'healthy 3': 13, 'bearing bpfi 1': 20, 'bearing bpfi 2': 20}
+OK   D5 C2 fold b = swapped fold a, same source and labels
+OK   D1 C3_folda X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C3_folda domains, installations, counts, metadata, label map | src 2080 tgt 2080
+OK   D3 C3_folda no record shared between T_adapt and T_eval | 37 adapt / 27 eval records, shared 0
+OK   D4 C3_folda every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C3_folda labels: known only, 10 % (80/800), per class [40, 40], per installation, seeded | {'healthy 1': 14, 'healthy 2': 13, 'healthy 3': 13, 'soft foot 1': 20, 'soft foot 2': 20}
+OK   D1 C3_foldb X_src / X_tgt equal pool rows (= raw cache)
+OK   D2 C3_foldb domains, installations, counts, metadata, label map | src 2080 tgt 2080
+OK   D3 C3_foldb no record shared between T_adapt and T_eval | 27 adapt / 37 eval records, shared 0
+OK   D4 C3_foldb every target installation >= 2 records, on both sides; every class on both sides | min records 2
+OK   E1 C3_foldb labels: known only, 10 % (80/800), per class [40, 40], per installation, seeded | {'healthy 1': 14, 'healthy 2': 13, 'healthy 3': 13, 'soft foot 1': 20, 'soft foot 2': 20}
+OK   D5 C3 fold b = swapped fold a, same source and labels
+OK   E2 labelled healthy windows nested across combinations (C2 = C3 subset of C1)
+OK   F1 no 75 % path or domain in npz / json / tsv / md / txt files; archive paths only 100 / 50 | 12 text files, 7 npz scanned; hits: []
+OK   G1 delivery parts < 45 MB, sha256 of parts and merged files, float16 copy equals cast original | 7 files, 7 originals > 95 MB
+OK   H1 determinism: two regenerations from the cache identical to the package | 26 files compared, differ: []
+OK   I1 SHA256SUMS_cs_v1.txt | 40 files, 0 differ
+51 checks, 0 failed
+RESULT: ALL OK

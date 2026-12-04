@@ -1,0 +1,32 @@
+100 healthy 1       detected-not-nominal [40, 56, 66] nominal-not-detected [9, 24, 29, 34, 49, 54, 59, 64] agree_v2=False
+100 healthy 2       detected-not-nominal [] nominal-not-detected [4, 9, 14, 29] agree_v2=False
+100 healthy 3       detected-not-nominal [] nominal-not-detected [14, 19, 24, 34, 54] agree_v2=False
+100 bearing bpfo 1  detected-not-nominal [] nominal-not-detected [] agree_v2=True
+100 bearing bpfo 2  detected-not-nominal [0, 2] nominal-not-detected [9] agree_v2=False
+100 bearing bpfo 3  detected-not-nominal [] nominal-not-detected [] agree_v2=False
+100 bearing bpfi 1  detected-not-nominal [] nominal-not-detected [] agree_v2=True
+100 bearing bpfi 2  detected-not-nominal [] nominal-not-detected [9] agree_v2=False
+100 bearing pump 1  detected-not-nominal [] nominal-not-detected [4] agree_v2=False
+100 bearing pump 2  detected-not-nominal [] nominal-not-detected [] agree_v2=False
+100 bearing pump 3  detected-not-nominal [] nominal-not-detected [4] agree_v2=False
+100 impeller 1      detected-not-nominal [] nominal-not-detected [9] agree_v2=False
+100 impeller 2      detected-not-nominal [] nominal-not-detected [] agree_v2=True
+100 impeller 3      detected-not-nominal [2, 7, 8] nominal-not-detected [] agree_v2=False
+100 soft foot 1     detected-not-nominal [] nominal-not-detected [] agree_v2=False
+100 soft foot 2     detected-not-nominal [] nominal-not-detected [4, 9] agree_v2=False
+ 50 healthy 1       detected-not-nominal [0] nominal-not-detected [4, 14, 39, 44, 49] 
+ 50 healthy 2       detected-not-nominal [] nominal-not-detected [19, 24, 39] 
+ 50 healthy 3       detected-not-nominal [] nominal-not-detected [24, 34] 
+ 50 bearing bpfo 1  detected-not-nominal [8] nominal-not-detected [] 
+ 50 bearing bpfo 2  detected-not-nominal [2] nominal-not-detected [9] 
+ 50 bearing bpfo 3  detected-not-nominal [6, 11] nominal-not-detected [4, 9, 14] 
+ 50 bearing bpfi 1  detected-not-nominal [] nominal-not-detected [4] 
+ 50 bearing bpfi 2  detected-not-nominal [] nominal-not-detected [9] 
+ 50 bearing pump 1  detected-not-nominal [] nominal-not-detected [] 
+ 50 bearing pump 2  detected-not-nominal [] nominal-not-detected [] 
+ 50 bearing pump 3  detected-not-nominal [] nominal-not-detected [9] 
+ 50 impeller 1      detected-not-nominal [] nominal-not-detected [4] 
+ 50 impeller 2      detected-not-nominal [] nominal-not-detected [4, 9] 
+ 50 impeller 3      detected-not-nominal [1, 5, 12, 15] nominal-not-detected [9] 
+ 50 soft foot 1     detected-not-nominal [0, 1, 6] nominal-not-detected [4, 9] 
+ 50 soft foot 2     detected-not-nominal [] nominal-not-detected [] 
