@@ -1,0 +1,32 @@
+{
+ "K5": {
+  "n_clusters": 90,
+  "n_unkmaj": 57,
+  "max_e_over_tau": 0.8357863348791467,
+  "frac_unkmaj_e_le_tau_s": 0.6842105263157895,
+  "frac_knownmaj_e_le_tau_s": 1.0,
+  "auroc_e_unk": 0.8229665071770335,
+  "e_unk_median": 1.1922264651522378,
+  "e_known_median": 0.6225643124125415
+ },
+ "K10": {
+  "n_clusters": 180,
+  "n_unkmaj": 111,
+  "max_e_over_tau": 0.9274581268801622,
+  "frac_unkmaj_e_le_tau_s": 0.4594594594594595,
+  "frac_knownmaj_e_le_tau_s": 1.0,
+  "auroc_e_unk": 0.9554772163467815,
+  "e_unk_median": 1.3605381541215542,
+  "e_known_median": 0.9107548497362691
+ },
+ "K15": {
+  "n_clusters": 270,
+  "n_unkmaj": 156,
+  "max_e_over_tau": 0.9956470726654442,
+  "frac_unkmaj_e_le_tau_s": 0.34615384615384615,
+  "frac_knownmaj_e_le_tau_s": 0.9035087719298246,
+  "auroc_e_unk": 0.8879892037786774,
+  "e_unk_median": 1.4730463113908434,
+  "e_known_median": 0.9958788097566484
+ }
+}

@@ -1,0 +1,132 @@
+repro K5|OO vs v32 K5|M1chord: max|diff| 1.11e-16, runs differing 0/18
+repro K10|OO vs v32 Krule|M1chord: max|diff| 1.11e-16, runs differing 0/18
+repro K5|D_OO vs v32 K5|D_M0M1: max|diff| 1.11e-16, runs differing 0/18
+repro K10|D_OO vs v32 Krule|D_M0M1: max|diff| 1.11e-16, runs differing 0/18
+v32 K_t == 10 for all 18 runs: True
+
+== tau_s / tau per split (V-statistic; U-statistic diagnostic) ==
+C1_folda: tau_s 1.3785 tau 2.0677 | U-stat tau_s 1.3207 | LOIO E: c0/healthy 1(n16/32)=1.1298, c0/healthy 2(n16/32)=1.3785, c0/healthy 3(n16/32)=1.0759, c1/bearing bpfo 1(n16/32)=1.0701, c1/bearing bpfo 2(n16/32)=0.8932, c1/bearing bpfo 3(n16/32)=0.7650
+C1_foldb: tau_s 1.3785 tau 2.0677 | U-stat tau_s 1.3207 | LOIO E: c0/healthy 1(n16/32)=1.1298, c0/healthy 2(n16/32)=1.3785, c0/healthy 3(n16/32)=1.0759, c1/bearing bpfo 1(n16/32)=1.0701, c1/bearing bpfo 2(n16/32)=0.8932, c1/bearing bpfo 3(n16/32)=0.7650
+C2_folda: tau_s 1.2992 tau 1.9488 | U-stat tau_s 1.2289 | LOIO E: c0/healthy 1(n14/26)=1.1203, c0/healthy 2(n13/27)=1.2992, c0/healthy 3(n13/27)=1.0084, c1/bearing bpfi 1(n20/20)=0.9361, c1/bearing bpfi 2(n20/20)=0.9361
+C2_foldb: tau_s 1.2992 tau 1.9488 | U-stat tau_s 1.2289 | LOIO E: c0/healthy 1(n14/26)=1.1203, c0/healthy 2(n13/27)=1.2992, c0/healthy 3(n13/27)=1.0084, c1/bearing bpfi 1(n20/20)=0.9361, c1/bearing bpfi 2(n20/20)=0.9361
+C3_folda: tau_s 1.2956 tau 1.9434 | U-stat tau_s 1.2204 | LOIO E: c0/healthy 1(n14/26)=1.1306, c0/healthy 2(n13/27)=1.2956, c0/healthy 3(n13/27)=1.0034, c1/soft foot 1(n20/20)=1.0613, c1/soft foot 2(n20/20)=1.0613
+C3_foldb: tau_s 1.2956 tau 1.9434 | U-stat tau_s 1.2204 | LOIO E: c0/healthy 1(n14/26)=1.1306, c0/healthy 2(n13/27)=1.2956, c0/healthy 3(n13/27)=1.0034, c1/soft foot 1(n20/20)=1.0613, c1/soft foot 2(n20/20)=1.0613
+
+== e_j distribution vs tau (seed 0), cluster majority label and size ==
+K5 C1_folda tau 2.0677: [4:n334 maj1 c*1 e0.483*] [1:n277 maj2 c*0 e0.557*] [2:n234 maj0 c*0 e0.658*] [3:n197 maj4 c*0 e0.735*] [0:n329 maj3 c*0 e1.255*]
+K5 C1_foldb tau 2.0677: [2:n146 maj1 c*1 e0.566*] [4:n203 maj2 c*0 e0.595*] [0:n193 maj0 c*0 e0.633*] [1:n176 maj2 c*0 e1.034*] [3:n151 maj3 c*0 e1.330*]
+K5 C2_folda tau 1.9488: [3:n277 maj2 c*0 e0.543*] [4:n311 maj1 c*1 e0.588*] [1:n180 maj0 c*0 e0.730*] [0:n201 maj4 c*0 e0.999*] [2:n382 maj3 c*0 e1.091*]
+K5 C2_foldb tau 1.9488: [0:n343 maj0 c*0 e0.419*] [2:n169 maj1 c*1 e0.623*] [3:n119 maj4 c*0 e1.192*] [4:n151 maj3 c*0 e1.351*] [1:n107 maj2 c*0 e1.597*]
+K5 C3_folda tau 1.9434: [4:n277 maj2 c*0 e0.569*] [1:n234 maj0 c*0 e0.642*] [3:n197 maj1 c*0 e0.703*] [2:n329 maj3 c*0 e1.243*] [0:n178 maj4 c*0 e1.338*]
+K5 C3_foldb tau 1.9434: [2:n262 maj0 c*0 e0.531*] [0:n203 maj2 c*0 e0.591*] [1:n151 maj3 c*0 e1.345*] [3:n142 maj4 c*0 e1.361*] [4:n107 maj2 c*0 e1.624*]
+K10 C1_folda tau 2.0677: [1:n201 maj1 c*1 e0.696*] [2:n180 maj0 c*0 e0.706*] [4:n198 maj4 c*0 e0.803*] [6:n133 maj1 c*1 e0.946*] [3:n85 maj0 c*0 e0.960*] [8:n85 maj2 c*0 e0.972*] [5:n107 maj2 c*0 e1.166*] [7:n53 maj2 c*0 e1.453*] [0:n222 maj3 c*0 e1.485*] [9:n107 maj3 c*0 e1.673*]
+K10 C1_foldb tau 2.0677: [2:n146 maj1 c*1 e0.566*] [9:n118 maj0 c*0 e0.731*] [5:n75 maj0 c*0 e0.976*] [1:n75 maj0 c*0 e1.034*] [3:n75 maj2 c*0 e1.132*] [7:n53 maj2 c*0 e1.260*] [4:n69 maj4 c*0 e1.271*] [6:n98 maj3 c*0 e1.600*] [8:n107 maj2 c*0 e1.629*] [0:n53 maj3 c*0 e1.787*]
+K10 C2_folda tau 1.9488: [4:n178 maj1 c*1 e0.697*] [5:n180 maj0 c*0 e0.730*] [9:n85 maj0 c*0 e0.911*] [6:n85 maj2 c*0 e0.967*] [3:n201 maj4 c*0 e0.999*] [2:n107 maj2 c*0 e1.186*] [0:n133 maj4 c*1 e1.197*] [8:n53 maj2 c*0 e1.421*] [1:n222 maj3 c*0 e1.500*] [7:n107 maj3 c*0 e1.671*]
+K10 C2_foldb tau 1.9488: [3:n169 maj1 c*1 e0.623*] [8:n65 maj0 c*0 e0.869*] [7:n75 maj0 c*0 e0.936*] [6:n75 maj0 c*0 e1.024*] [2:n75 maj2 c*0 e1.123*] [1:n119 maj4 c*0 e1.192*] [9:n53 maj2 c*0 e1.273*] [5:n107 maj2 c*0 e1.597*] [4:n98 maj3 c*0 e1.637*] [0:n53 maj3 c*0 e1.807*]
+K10 C3_folda tau 1.9434: [4:n180 maj0 c*0 e0.679*] [5:n85 maj0 c*0 e0.917*] [1:n85 maj2 c*0 e0.991*] [2:n107 maj1 c*0 e0.995*] [8:n91 maj1 c*0 e1.152*] [7:n107 maj2 c*0 e1.172*] [6:n178 maj4 c*0 e1.338*] [9:n53 maj2 c*0 e1.444*] [3:n222 maj3 c*0 e1.496*] [0:n107 maj3 c*1 e1.598*]
+K10 C3_foldb tau 1.9434: [9:n118 maj0 c*0 e0.718*] [6:n75 maj0 c*0 e0.933*] [1:n75 maj0 c*0 e1.026*] [4:n75 maj2 c*0 e1.141*] [5:n69 maj1 c*0 e1.225*] [8:n53 maj2 c*0 e1.271*] [2:n142 maj4 c*0 e1.361*] [3:n107 maj2 c*0 e1.624*] [7:n98 maj3 c*0 e1.647*] [0:n53 maj3 c*1 e1.773*]
+K15 C1_folda tau 2.0677: [6:n133 maj1 c*1 e0.946*] [13:n94 maj1 c*1 e0.955*] [11:n85 maj0 c*0 e0.960*] [8:n85 maj2 c*0 e0.972*] [7:n85 maj0 c*0 e0.975*] [10:n95 maj0 c*0 e0.982*] [4:n107 maj4 c*0 e1.028*] [2:n54 maj1 c*1 e1.131*] [0:n107 maj2 c*0 e1.166*] [3:n91 maj4 c*0 e1.178*] [12:n53 maj1 c*1 e1.244*] [9:n53 maj2 c*0 e1.453*] [14:n115 maj3 c*0 e1.649*] [5:n107 maj3 c*0 e1.673*] [1:n107 maj3 c*0 e1.779*]
+K15 C1_foldb tau 2.0677: [5:n75 maj0 c*0 e0.976*] [10:n66 maj1 c*1 e0.977*] [8:n75 maj0 c*0 e1.034*] [1:n53 maj1 c*1 e1.056*] [11:n53 maj0 c*0 e1.078*] [12:n27 maj1 c*1 e1.097*] [4:n75 maj2 c*0 e1.132*] [2:n53 maj4 c*0 e1.179*] [6:n53 maj2 c*0 e1.260*] [7:n69 maj4 c*0 e1.271*] [14:n12 maj0 c*0 e1.584*] [3:n107 maj2 c*0 e1.629*] [9:n53 maj3 c*0 e1.787*] [0:n45 maj3 c*0 e1.876*] [13:n53 maj3 c*0 e1.903*]
+K15 C2_folda tau 1.9488: [14:n103 maj1 c*1 e0.852*] [5:n75 maj1 c*1 e0.883*] [9:n85 maj0 c*0 e0.911*] [8:n85 maj2 c*0 e0.967*] [10:n85 maj0 c*0 e0.967*] [4:n95 maj0 c*0 e0.986*] [2:n107 maj2 c*0 e1.186*] [0:n133 maj4 c*1 e1.197*] [12:n53 maj4 c*0 e1.218*] [11:n53 maj2 c*0 e1.421*] [7:n94 maj4 c*0 e1.442*] [13:n54 maj4 c*0 e1.507*] [6:n115 maj3 c*0 e1.651*] [1:n107 maj3 c*0 e1.671*] [3:n107 maj3 c*0 e1.826*]
+K15 C2_foldb tau 1.9488: [2:n83 maj1 c*1 e0.843*] [10:n65 maj0 c*0 e0.869*] [7:n60 maj0 c*0 e0.996*] [5:n75 maj0 c*0 e1.024*] [3:n75 maj2 c*0 e1.123*] [11:n59 maj1 c*1 e1.146*] [8:n53 maj2 c*0 e1.273*] [12:n27 maj4 c*1 e1.378*] [0:n66 maj4 c*0 e1.427*] [9:n53 maj4 c*0 e1.459*] [1:n107 maj2 c*0 e1.597*] [14:n15 maj0 c*0 e1.597*] [6:n53 maj3 c*0 e1.807*] [13:n45 maj3 c*0 e1.888*] [4:n53 maj3 c*0 e1.928*]
+K15 C3_folda tau 1.9434: [8:n85 maj0 c*0 e0.917*] [9:n85 maj0 c*0 e0.943*] [5:n95 maj0 c*0 e0.948*] [7:n91 maj1 c*0 e1.152*] [3:n107 maj2 c*0 e1.172*] [4:n53 maj2 c*0 e1.199*] [1:n53 maj1 c*0 e1.228*] [14:n54 maj1 c*0 e1.245*] [10:n32 maj2 c*0 e1.359*] [11:n53 maj2 c*0 e1.444*] [2:n103 maj4 c*0 e1.487*] [13:n75 maj4 c*0 e1.538*] [6:n107 maj3 c*1 e1.598*] [0:n115 maj3 c*0 e1.664*] [12:n107 maj3 c*0 e1.811*]
+K15 C3_foldb tau 1.9434: [12:n53 maj0 c*0 e0.980*] [1:n60 maj0 c*0 e0.995*] [9:n75 maj0 c*0 e1.026*] [6:n75 maj2 c*0 e1.141*] [3:n53 maj1 c*0 e1.173*] [8:n69 maj1 c*0 e1.225*] [7:n53 maj2 c*0 e1.271*] [13:n12 maj0 c*1 e1.465*] [10:n83 maj4 c*0 e1.560*] [14:n15 maj0 c*0 e1.584*] [0:n107 maj2 c*0 e1.624*] [2:n59 maj4 c*0 e1.705*] [4:n53 maj3 c*1 e1.773*] [5:n45 maj3 c*0 e1.897*] [11:n53 maj3 c*1 e1.935*]
+
+== K=5: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat | acc_u_m2o(diag) | n_claimed c0/c1 | claimed maj-correct c0/c1 | coverage c0/c1 | unk-clusters with known majority | H per split
+OO | 0.683 | 0.656 | 0.743 | 0.668 | 0.763 | 3.0 | 0.676 | 1.00/1.00 | 0.17/0.67 | 0.443/0.909 | 0.67 | [0.673, 0.724, 0.668, 0.833, 0.526, 0.671]
+MO | 0.000 | 0.832 | 0.000 | 0.000 | 0.397 | 0.0 | 0.000 | 4.00/1.00 | 0.67/0.67 | 0.778/0.909 | 0.00 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+MOnotau | 0.705 | 0.686 | 0.743 | 0.668 | 0.749 | 3.0 | 0.676 | 1.33/0.67 | 0.50/0.67 | 0.665/0.667 | 0.67 | [0.673, 0.724, 0.668, 0.833, 0.685, 0.647]
+D_MO | 0.767 | 0.724 | 0.875 | 0.784 | 0.763 | 3.2 | 0.808 | 1.00/0.83 | 1.00/0.83 | 0.723/0.758 | 0.00 | [0.822, 0.859, 0.855, 0.833, 0.675, 0.56]
+D_OO | 0.786 | 0.762 | 0.833 | 0.753 | 0.763 | 3.0 | 0.765 | 1.00/1.00 | 0.83/0.83 | 0.673/0.925 | 0.00 | [0.822, 0.859, 0.855, 0.833, 0.675, 0.671]
+purity 0.820 per split [0.86, 0.773, 0.865, 0.836, 0.813, 0.772]
+MO fallback (class had no cluster <= tau): 6 times in 18 runs; from-known reassignments 6; by class {0: 0, 1: 6}; per split {'C1_folda': 0, 'C1_foldb': 0, 'C2_folda': 0, 'C2_foldb': 0, 'C3_folda': 3, 'C3_foldb': 3}
+clusters with e_j <= tau per split (seed-mean): [5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+
+== K=10: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat | acc_u_m2o(diag) | n_claimed c0/c1 | claimed maj-correct c0/c1 | coverage c0/c1 | unk-clusters with known majority | H per split
+OO | 0.674 | 0.553 | 0.963 | 0.631 | 0.796 | 8.0 | 0.963 | 1.00/1.00 | 1.00/0.67 | 0.423/0.673 | 1.83 | [0.761, 0.782, 0.861, 0.751, 0.303, 0.586]
+MO | 0.000 | 0.863 | 0.000 | 0.000 | 0.327 | 0.0 | 0.000 | 8.67/1.33 | 2.61/0.83 | 1.000/0.667 | 0.00 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+MOnotau | 0.693 | 0.572 | 0.963 | 0.631 | 0.800 | 8.0 | 0.963 | 1.33/0.67 | 1.22/0.67 | 0.511/0.600 | 1.83 | [0.761, 0.782, 0.861, 0.751, 0.441, 0.56]
+D_MO | 0.941 | 0.929 | 0.963 | 0.631 | 0.834 | 6.2 | 0.963 | 2.61/1.22 | 2.61/1.22 | 1.000/0.897 | 0.00 | [0.957, 0.926, 0.983, 0.981, 0.929, 0.869]
+D_OO | 0.730 | 0.591 | 0.994 | 0.635 | 0.796 | 8.0 | 0.994 | 1.00/1.00 | 1.00/1.00 | 0.478/0.805 | 1.83 | [0.813, 0.823, 0.861, 0.734, 0.597, 0.551]
+purity 0.970 per split [0.979, 0.939, 1.0, 0.99, 0.97, 0.939]
+MO fallback (class had no cluster <= tau): 0 times in 18 runs; from-known reassignments 0; by class {0: 0, 1: 0}; per split {'C1_folda': 0, 'C1_foldb': 0, 'C2_folda': 0, 'C2_foldb': 0, 'C3_folda': 0, 'C3_foldb': 0}
+clusters with e_j <= tau per split (seed-mean): [10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+== K=15: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat | acc_u_m2o(diag) | n_claimed c0/c1 | claimed maj-correct c0/c1 | coverage c0/c1 | unk-clusters with known majority | H per split
+OO | 0.447 | 0.291 | 1.000 | 0.431 | 0.753 | 13.0 | 1.000 | 1.00/1.00 | 1.00/0.67 | 0.321/0.336 | 4.33 | [0.441, 0.462, 0.546, 0.539, 0.364, 0.33]
+MO | 0.000 | 0.857 | 0.000 | 0.000 | 0.345 | 0.0 | 0.000 | 12.11/2.89 | 3.44/1.83 | 0.979/0.667 | 0.00 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+MOnotau | 0.522 | 0.356 | 1.000 | 0.431 | 0.765 | 13.0 | 1.000 | 1.00/1.00 | 1.00/1.00 | 0.312/0.453 | 4.33 | [0.41, 0.462, 0.569, 0.539, 0.616, 0.539]
+D_MO | 0.991 | 0.983 | 1.000 | 0.431 | 0.827 | 8.7 | 1.000 | 3.67/2.67 | 3.67/2.67 | 1.000/1.000 | 0.00 | [0.983, 1.0, 0.983, 0.999, 0.982, 1.0]
+D_OO | 0.486 | 0.323 | 1.000 | 0.431 | 0.753 | 13.0 | 1.000 | 1.00/1.00 | 1.00/1.00 | 0.354/0.506 | 4.33 | [0.363, 0.462, 0.478, 0.531, 0.532, 0.551]
+purity 1.000 per split [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+MO fallback (class had no cluster <= tau): 0 times in 18 runs; from-known reassignments 0; by class {0: 0, 1: 0}; per split {'C1_folda': 0, 'C1_foldb': 0, 'C2_folda': 0, 'C2_foldb': 0, 'C3_folda': 0, 'C3_foldb': 0}
+clusters with e_j <= tau per split (seed-mean): [15.0, 15.0, 15.0, 15.0, 15.0, 15.0]
+
+== claimed cluster composition (T_adapt true counts h,k1,u2,u3,u4 summed over claimed clusters; seed 0) ==
+K5 C1_folda: OO: c0 n1 [85, 0, 192, 0, 0] c1 n1 [0, 334, 0, 0, 0] | MO: c0 n4 [265, 0, 245, 329, 198] c1 n1 [0, 334, 0, 0, 0] | MOnotau: c0 n1 [85, 0, 192, 0, 0] c1 n1 [0, 334, 0, 0, 0] | D_MO: c0 n1 [180, 0, 0, 0, 54] c1 n1 [0, 334, 0, 0, 0]
+K5 C1_foldb: OO: c0 n1 [75, 0, 128, 0, 0] c1 n1 [0, 146, 0, 0, 0] | MO: c0 n4 [215, 0, 235, 151, 122] c1 n1 [0, 146, 0, 0, 0] | MOnotau: c0 n1 [75, 0, 128, 0, 0] c1 n1 [0, 146, 0, 0, 0] | D_MO: c0 n1 [140, 0, 0, 0, 53] c1 n1 [0, 146, 0, 0, 0]
+K5 C2_folda: OO: c0 n1 [85, 0, 192, 0, 0] c1 n1 [0, 178, 0, 0, 133] | MO: c0 n4 [265, 0, 245, 329, 201] c1 n1 [0, 178, 0, 0, 133] | MOnotau: c0 n1 [85, 0, 192, 0, 0] c1 n1 [0, 178, 0, 0, 133] | D_MO: c0 n1 [180, 0, 0, 0, 0] c1 n1 [0, 178, 0, 0, 133]
+K5 C2_foldb: OO: c0 n1 [215, 0, 128, 0, 0] c1 n1 [0, 142, 0, 0, 27] | MO: c0 n4 [215, 0, 235, 151, 119] c1 n1 [0, 142, 0, 0, 27] | MOnotau: c0 n1 [215, 0, 128, 0, 0] c1 n1 [0, 142, 0, 0, 27] | D_MO: c0 n1 [215, 0, 128, 0, 0] c1 n1 [0, 142, 0, 0, 27]
+K5 C3_folda: OO: c0 n1 [85, 0, 192, 0, 0] c1 n1 [180, 54, 0, 0, 0] | MO: c0 n4 [85, 144, 245, 329, 178] c1 n1 [180, 54, 0, 0, 0] | MOnotau: c0 n2 [265, 54, 192, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n1 [180, 54, 0, 0, 0] c1 n1 [0, 144, 53, 0, 0]
+K5 C3_foldb: OO: c0 n1 [75, 0, 128, 0, 0] c1 n1 [140, 122, 0, 0, 0] | MO: c0 n4 [75, 0, 235, 151, 142] c1 n1 [140, 122, 0, 0, 0] | MOnotau: c0 n2 [215, 122, 128, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n1 [140, 122, 0, 0, 0] c1 n0 [0, 0, 0, 0, 0]
+K10 C1_folda: OO: c0 n1 [180, 0, 0, 0, 0] c1 n1 [0, 201, 0, 0, 0] | MO: c0 n8 [265, 0, 245, 329, 198] c1 n2 [0, 334, 0, 0, 0] | MOnotau: c0 n1 [180, 0, 0, 0, 0] c1 n1 [0, 201, 0, 0, 0] | D_MO: c0 n2 [265, 0, 0, 0, 0] c1 n2 [0, 334, 0, 0, 0]
+K10 C1_foldb: OO: c0 n1 [65, 0, 0, 0, 53] c1 n1 [0, 146, 0, 0, 0] | MO: c0 n9 [215, 0, 235, 151, 122] c1 n1 [0, 146, 0, 0, 0] | MOnotau: c0 n1 [65, 0, 0, 0, 53] c1 n1 [0, 146, 0, 0, 0] | D_MO: c0 n3 [215, 0, 0, 0, 53] c1 n1 [0, 146, 0, 0, 0]
+K10 C2_folda: OO: c0 n1 [180, 0, 0, 0, 0] c1 n1 [0, 178, 0, 0, 0] | MO: c0 n8 [265, 0, 245, 329, 201] c1 n2 [0, 178, 0, 0, 133] | MOnotau: c0 n1 [180, 0, 0, 0, 0] c1 n1 [0, 178, 0, 0, 0] | D_MO: c0 n2 [265, 0, 0, 0, 0] c1 n1 [0, 178, 0, 0, 0]
+K10 C2_foldb: OO: c0 n1 [65, 0, 0, 0, 0] c1 n1 [0, 142, 0, 0, 27] | MO: c0 n9 [215, 0, 235, 151, 119] c1 n1 [0, 142, 0, 0, 27] | MOnotau: c0 n1 [65, 0, 0, 0, 0] c1 n1 [0, 142, 0, 0, 27] | D_MO: c0 n3 [215, 0, 0, 0, 0] c1 n1 [0, 142, 0, 0, 27]
+K10 C3_folda: OO: c0 n1 [85, 0, 0, 0, 0] c1 n1 [180, 0, 0, 0, 0] | MO: c0 n9 [265, 198, 245, 222, 178] c1 n1 [0, 0, 0, 107, 0] | MOnotau: c0 n2 [265, 0, 0, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n2 [265, 0, 0, 0, 0] c1 n2 [0, 198, 0, 0, 0]
+K10 C3_foldb: OO: c0 n1 [75, 0, 0, 0, 0] c1 n1 [65, 53, 0, 0, 0] | MO: c0 n9 [215, 122, 235, 98, 142] c1 n1 [0, 0, 0, 53, 0] | MOnotau: c0 n2 [140, 53, 0, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n3 [215, 53, 0, 0, 0] c1 n1 [0, 69, 0, 0, 0]
+K15 C1_folda: OO: c0 n1 [85, 0, 0, 0, 0] c1 n1 [0, 133, 0, 0, 0] | MO: c0 n11 [265, 0, 245, 329, 198] c1 n4 [0, 334, 0, 0, 0] | MOnotau: c0 n0 [0, 0, 0, 0, 0] c1 n2 [0, 227, 0, 0, 0] | D_MO: c0 n3 [265, 0, 0, 0, 0] c1 n4 [0, 334, 0, 0, 0]
+K15 C1_foldb: OO: c0 n1 [75, 0, 0, 0, 0] c1 n1 [0, 66, 0, 0, 0] | MO: c0 n12 [215, 0, 235, 151, 122] c1 n3 [0, 146, 0, 0, 0] | MOnotau: c0 n1 [75, 0, 0, 0, 0] c1 n1 [0, 66, 0, 0, 0] | D_MO: c0 n4 [215, 0, 0, 0, 0] c1 n3 [0, 146, 0, 0, 0]
+K15 C2_folda: OO: c0 n1 [85, 0, 0, 0, 0] c1 n1 [0, 103, 0, 0, 0] | MO: c0 n12 [265, 0, 245, 329, 201] c1 n3 [0, 178, 0, 0, 133] | MOnotau: c0 n0 [0, 0, 0, 0, 0] c1 n2 [0, 178, 0, 0, 0] | D_MO: c0 n3 [265, 0, 0, 0, 0] c1 n2 [0, 178, 0, 0, 0]
+K15 C2_foldb: OO: c0 n1 [65, 0, 0, 0, 0] c1 n1 [0, 83, 0, 0, 0] | MO: c0 n12 [215, 0, 235, 151, 119] c1 n3 [0, 142, 0, 0, 27] | MOnotau: c0 n1 [65, 0, 0, 0, 0] c1 n1 [0, 83, 0, 0, 0] | D_MO: c0 n4 [215, 0, 0, 0, 0] c1 n2 [0, 142, 0, 0, 0]
+K15 C3_folda: OO: c0 n1 [85, 0, 0, 0, 0] c1 n1 [85, 0, 0, 0, 0] | MO: c0 n14 [265, 198, 245, 222, 178] c1 n1 [0, 0, 0, 107, 0] | MOnotau: c0 n2 [170, 0, 0, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n3 [265, 0, 0, 0, 0] c1 n3 [0, 198, 0, 0, 0]
+K15 C3_foldb: OO: c0 n1 [53, 0, 0, 0, 0] c1 n1 [75, 0, 0, 0, 0] | MO: c0 n12 [203, 122, 235, 45, 142] c1 n3 [12, 0, 0, 106, 0] | MOnotau: c0 n2 [113, 0, 0, 0, 0] c1 n0 [0, 0, 0, 0, 0] | D_MO: c0 n5 [215, 0, 0, 0, 0] c1 n2 [0, 122, 0, 0, 0]
+
+== claimed precision (true-class share of windows in clusters claimed by class c; pooled over 18 runs) ==
+K5 OO: c0 0.392 c1 0.726
+K5 MO: c0 0.217 c1 0.726
+K5 MOnotau: c0 0.445 c1 0.928
+K5 D_MO: c0 0.699 c1 0.887
+K10 OO: c0 0.842 c1 0.791
+K10 MO: c0 0.264 c1 0.726
+K10 MOnotau: c0 0.738 c1 0.987
+K10 D_MO: c0 0.894 c1 0.991
+K15 OO: c0 1.000 c1 0.720
+K15 MO: c0 0.264 c1 0.667
+K15 MOnotau: c0 1.000 c1 1.000
+K15 D_MO: c0 1.000 c1 1.000
+
+== paired comparisons on H (split-level bootstrap 95% CI, 10000, rng 0); other metrics: mean diff only ==
+MO − OO [K=5]: -0.6829 [-0.7555, -0.6075] runs +/0/- 0/0/18 per split [-0.6733, -0.7245, -0.6683, -0.8334, -0.5264, -0.6714] -> 未见提升(区间整体 < 0) | other acc_known +0.177 rec_unknown -0.743 acc_unknown_clu -0.668 nmi -0.366
+MO − OO [K=10]: -0.6741 [-0.7999, -0.5062] runs +/0/- 0/0/18 per split [-0.7612, -0.7821, -0.8612, -0.7512, -0.3026, -0.5863] -> 未见提升(区间整体 < 0) | other acc_known +0.310 rec_unknown -0.963 acc_unknown_clu -0.631 nmi -0.469
+MO − OO [K=15]: -0.4470 [-0.5120, -0.3820] runs +/0/- 0/0/18 per split [-0.4406, -0.4621, -0.5458, -0.5387, -0.3641, -0.3304] -> 未见提升(区间整体 < 0) | other acc_known +0.566 rec_unknown -1.000 acc_unknown_clu -0.431 nmi -0.408
+MO(K=10) − M0(K=5, v3.2): -0.6829 [-0.7555, -0.6075] runs +/0/- 0/0/18 per split [-0.6733, -0.7245, -0.6683, -0.8334, -0.5264, -0.6714] -> 未见提升(区间整体 < 0) | other acc_known +0.207 rec_unknown -0.743 acc_unknown_clu -0.668 nmi -0.436
+MO(K=10) − MO(K=5): +0.0000 [+0.0000, +0.0000] runs +/0/- 0/18/0 per split [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] -> 未见提升 | other acc_known +0.031 rec_unknown +0.000 acc_unknown_clu +0.000 nmi -0.070
+MO − MO-noτ [K=5]: -0.7054 [-0.7610, -0.6656] runs +/0/- 0/0/18 per split [-0.6733, -0.7245, -0.6683, -0.8334, -0.6855, -0.6472] -> 未见提升(区间整体 < 0) | other acc_known +0.146 rec_unknown -0.743 acc_unknown_clu -0.668 nmi -0.352
+MO − MO-noτ [K=10]: -0.6928 [-0.7982, -0.5693] runs +/0/- 0/0/18 per split [-0.7612, -0.7821, -0.8612, -0.7512, -0.4409, -0.5599] -> 未见提升(区间整体 < 0) | other acc_known +0.291 rec_unknown -0.963 acc_unknown_clu -0.631 nmi -0.473
+MO − MO-noτ [K=15]: -0.5224 [-0.5746, -0.4661] runs +/0/- 0/0/18 per split [-0.4097, -0.4621, -0.5691, -0.5387, -0.616, -0.5385] -> 未见提升(区间整体 < 0) | other acc_known +0.501 rec_unknown -1.000 acc_unknown_clu -0.431 nmi -0.420
+v3.2 M0 K5 means: {'H': 0.6829, 'acc_known': 0.6557, 'rec_unknown': 0.7433, 'acc_unknown_clu': 0.6677, 'nmi': 0.7635}
+
+== unknown clustering: Hungarian (registered) vs many-to-one diag, by number of unknown categories ==
+K5 OO: unknown categories mean 3.00 (min 3, max 3, runs >3: 0/18); acc_u Hungarian 0.668 vs m2o 0.676 (gap 0.008); rec_u 0.743
+K5 MO: unknown categories mean 0.00 (min 0, max 0, runs >3: 0/18); acc_u Hungarian 0.000 vs m2o 0.000 (gap 0.000); rec_u 0.000
+K5 MOnotau: unknown categories mean 3.00 (min 3, max 3, runs >3: 0/18); acc_u Hungarian 0.668 vs m2o 0.676 (gap 0.008); rec_u 0.743
+K5 D_MO: unknown categories mean 3.17 (min 3, max 4, runs >3: 3/18); acc_u Hungarian 0.784 vs m2o 0.808 (gap 0.024); rec_u 0.875
+K10 OO: unknown categories mean 8.00 (min 8, max 8, runs >3: 18/18); acc_u Hungarian 0.631 vs m2o 0.963 (gap 0.331); rec_u 0.963
+K10 MO: unknown categories mean 0.00 (min 0, max 0, runs >3: 0/18); acc_u Hungarian 0.000 vs m2o 0.000 (gap 0.000); rec_u 0.000
+K10 MOnotau: unknown categories mean 8.00 (min 8, max 8, runs >3: 18/18); acc_u Hungarian 0.631 vs m2o 0.963 (gap 0.331); rec_u 0.963
+K10 D_MO: unknown categories mean 6.17 (min 6, max 7, runs >3: 18/18); acc_u Hungarian 0.631 vs m2o 0.963 (gap 0.331); rec_u 0.963
+K15 OO: unknown categories mean 13.00 (min 13, max 13, runs >3: 18/18); acc_u Hungarian 0.431 vs m2o 1.000 (gap 0.569); rec_u 1.000
+K15 MO: unknown categories mean 0.00 (min 0, max 0, runs >3: 0/18); acc_u Hungarian 0.000 vs m2o 0.000 (gap 0.000); rec_u 0.000
+K15 MOnotau: unknown categories mean 13.00 (min 13, max 13, runs >3: 18/18); acc_u Hungarian 0.431 vs m2o 1.000 (gap 0.569); rec_u 1.000
+K15 D_MO: unknown categories mean 8.67 (min 8, max 10, runs >3: 18/18); acc_u Hungarian 0.431 vs m2o 1.000 (gap 0.569); rec_u 1.000
+
+== U-statistic diagnostic (not used): clusters with e_j^U <= 1.5 tau_s^U vs registered V decision ==
+K5: threshold decision differs in 0/90 clusters
+K10: threshold decision differs in 0/180 clusters
+K15: threshold decision differs in 12/270 clusters
+
+runtime per job mean 0.70s max 0.99s; per K mean {5: 0.225, 10: 0.184, 15: 0.216}
