@@ -1,0 +1,22 @@
+{
+ "note": "cmp-cs-v1 code freeze; run_check_cmp.ps1 / run_cmp.ps1 verify every file",
+ "files": {
+  "README_cmp_v1.md": "3a379860964f1b0879e88e608249906d45fc35f5751456423a36d9f4996510bd",
+  "baselines_da1.py": "9c049f95ce15b619077fe308a4bdc2d344427cf7c5d81e217f55411046df9896",
+  "check_pred.py": "9e17269976a86ae84b461c6676770b8817b837d9e586e6d86fbb41077483caab",
+  "cmp_common.ps1": "1fe4c485676f8fd8850f1948c06bca05321a92cdc7b880fa467f53084171fcbf",
+  "cmp_run.py": "60bc0ed9de7c83ebf01fb91e828e3f182a1663a0e76ca51c825f60398773d093",
+  "collect_cmp.ps1": "67f9a9c090125eae3dfc20980cadac4e19023d289a78aadea85f26f940d45de4",
+  "cs_adapter.py": "adf8d649967a0cc63de0d533c62680f69b0f8f220fbe80e0049c6b6215ced912",
+  "da_common.py": "f04306b97e2929495916669f32f538e3cc9617775e0ae1bee6817bee2b458138",
+  "data_sha256_cmp_v1.json": "744e365a5e5c4d58334305b196d6142e2a28a77c8d002a0be821f237e987cab8",
+  "etf_da.py": "cb4c644baaf3fadacc093e9597c3ba77d5a860923aabb4f02d4c4c7154e25332",
+  "gpu_runtime.py": "ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046",
+  "kr_modules.py": "7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f",
+  "m2_paderborn_kr_cmp.py": "44cd3cedc2fcf757d3d919bc8618368d538fba264d5d5a8f88965404e6187b20",
+  "mfcl_port.py": "d784dc185f7b8420b3ec01d00b68930b8e44dd5839eb69f5adfb5286a5721bc5",
+  "mfcl_sequence_aug.py": "c1c1fc0fb5ee2fd53fbee56f7340a12879fb47648c1237e446cd93b31e6b3add",
+  "run_check_cmp.ps1": "f3a51af5412eef46e0023594d4d00f770e4882e6466974a52a0df8f70ac0dcb6",
+  "run_cmp.ps1": "0e1562b43f89eb9ffc29f3edd3a0168ced3ba35bcb8efc0bf9e81d1a33773f16"
+ }
+}
