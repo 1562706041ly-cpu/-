@@ -1,0 +1,32 @@
+--- /projects/sandbox/code-da-v2-1/m2_paderborn_kr.py	2026-11-30 04:14:15.757705146 +0000
++++ code/m2_paderborn_kr_cmp.py	2026-12-05 15:08:32.205487554 +0000
+@@ -135,6 +135,8 @@
+                           "'global' = per-channel mean/std of the TRAINING windows (keeps the level differences)")
+ _parser.add_argument('--use_optimized_kmeans', action='store_true', help='kept for CLI compatibility; silhouette restarts are the default')
+ _parser.add_argument('--only_fixed_center', action='store_true', help='select restart by inertia instead of silhouette')
++_parser.add_argument('--lab-key', default=None, help="cmp-cs-v1: NPZ bool field over the train rows that defines the labelled set (replaces the internally drawn labels; the draw is still made so the rng stream is unchanged)")
++_parser.add_argument('--save-feat-all', action='store_true', help='cmp-cs-v1: write feat_gcd_<split>_seed<N>.npz for every seed (default: seed 0 only)')
+ _args = _parser.parse_args()
+ 
+ _run_tag = _args.tag
+@@ -936,6 +938,11 @@
+         lab = balanced_labels(rng, known, _args.label_balance_key, _args.label_record_key)
+     else:
+         lab = np.concatenate([rng.choice(np.where(YTR[:N_SRC] == c)[0], int(LABEL_RATIO * (YTR[:N_SRC] == c).sum()), replace=False) for c in known])
++    if _args.lab_key:                                   # cmp-cs-v1: fixed labelled set of the split file (lab_src)
++        _lm = np.asarray(d[_args.lab_key]).astype(bool).reshape(-1)
++        if len(_lm) != N_SRC or not np.isin(YTR[:N_SRC][_lm], known).all():
++            raise ValueError(f'--lab-key {_args.lab_key}: need one bool per source row, labelled rows of known classes only')
++        lab = np.where(_lm)[0].astype(int)
+     unl = np.setdiff1d(tr, lab)
+     XL, yl, XU, yu = XTR[lab], YTR[lab], XTR[unl], YTR[unl]
+     XV_, yv_ = XV, YV
+@@ -1344,7 +1351,7 @@
+     np.savez_compressed(f'{OUT}/pred_{split}_seed{seed}.npz',
+                         yv=yv_, raw_V=raw_V, pred_V=pred_V, yu=yu, raw_U=raw_U, pred_U=pred_U,
+                         mp_V=np.array([mp_V], dtype=object), mp_U=np.array([mp_U], dtype=object))
+-    if seed == 0: np.savez_compressed(f'{OUT}/feat_gcd_{split}_seed0.npz', FU=FU_norm, yu=yu, pu=pu, FV=FV_norm, yv=yv_)
++    if seed == 0 or _args.save_feat_all: np.savez_compressed(f'{OUT}/feat_gcd_{split}_seed{seed}.npz', FU=FU_norm, yu=yu, pu=pu, FV=FV_norm, yv=yv_)
+     return res
+ 
+ 
