@@ -1,0 +1,21 @@
+2026-12-05T14:46:49Z
+C1_foldb seed 1 done in 0.9s (wall 0.9s)
+C1_foldb seed 0 done in 0.9s (wall 1.0s)
+C1_foldb seed 2 done in 0.9s (wall 1.0s)
+C1_folda seed 1 done in 1.0s (wall 1.1s)
+C1_folda seed 2 done in 1.1s (wall 1.1s)
+C1_folda seed 0 done in 1.2s (wall 1.2s)
+C2_folda seed 1 done in 1.2s (wall 1.2s)
+C2_folda seed 0 done in 1.3s (wall 1.3s)
+C2_foldb seed 1 done in 0.7s (wall 1.7s)
+C2_foldb seed 0 done in 0.8s (wall 1.8s)
+C2_foldb seed 2 done in 0.7s (wall 1.8s)
+C2_folda seed 2 done in 0.9s (wall 1.9s)
+C3_foldb seed 0 done in 0.7s (wall 2.0s)
+C3_folda seed 0 done in 0.9s (wall 2.1s)
+C3_folda seed 1 done in 0.8s (wall 2.1s)
+C3_folda seed 2 done in 0.8s (wall 2.1s)
+C3_foldb seed 1 done in 0.5s (wall 2.2s)
+C3_foldb seed 2 done in 0.5s (wall 2.3s)
+all done wall 2.3 s
+2026-12-05T14:46:52Z

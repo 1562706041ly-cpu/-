@@ -1,0 +1,99 @@
+repro K5 OO vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+repro K5 MOnotau vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+repro K10 OO vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+repro K10 MOnotau vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+repro K15 OO vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+repro K15 MOnotau vs v33: max|diff| 0, runs differing 0/18, vmap differing 0/18, E max|diff| 0
+
+== rho_s per split x seed (max over known classes of k-means(2) half-half V-statistic energy) ==
+C1_folda: rho_s [1.3785, 1.3785, 1.3785] | (class, n0, n1, E) [[(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)], [(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)], [(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)]]
+C1_foldb: rho_s [1.3785, 1.3785, 1.3785] | (class, n0, n1, E) [[(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)], [(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)], [(0, 16, 32, 1.3785), (1, 32, 16, 1.0701)]]
+C2_folda: rho_s [1.2992, 1.2992, 1.2992] | (class, n0, n1, E) [[(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)], [(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)], [(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)]]
+C2_foldb: rho_s [1.2992, 1.2992, 1.2992] | (class, n0, n1, E) [[(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)], [(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)], [(0, 13, 27, 1.2992), (1, 20, 20, 0.9361)]]
+C3_folda: rho_s [1.2956, 1.2956, 1.2956] | (class, n0, n1, E) [[(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)], [(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)], [(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)]]
+C3_foldb: rho_s [1.2956, 1.2956, 1.2956] | (class, n0, n1, E) [[(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)], [(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)], [(0, 13, 27, 1.2956), (1, 20, 20, 1.0613)]]
+
+== K=5: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat (min-max) | acc_u_m2o(diag) | cluster-decision acc (w) | known->unk / unk->known clusters | H per split
+OT | 0.611 | 0.857 | 0.491 | 0.426 | 0.727 | 1.67 (1-3) | 0.426 | 0.700 (0.696) | 0.00/1.33 | [0.455, 0.759, 0.84, 0.833, 0.378, 0.4]
+OTnoMin | 0.611 | 0.857 | 0.491 | 0.426 | 0.727 | 1.67 (1-3) | 0.426 | 0.700 (0.696) | 0.00/1.33 | [0.455, 0.759, 0.84, 0.833, 0.378, 0.4]
+OTnoMerge | 0.611 | 0.857 | 0.491 | 0.446 | 0.743 | 1.83 (1-3) | 0.446 | 0.700 (0.696) | 0.00/1.33 | [0.455, 0.759, 0.84, 0.833, 0.378, 0.4]
+MOnotau | 0.705 | 0.686 | 0.743 | 0.668 | 0.749 | 3.00 (3-3) | 0.676 | 0.700 (0.706) | 0.67/0.83 | [0.673, 0.724, 0.668, 0.833, 0.685, 0.647]
+OO | 0.683 | 0.656 | 0.743 | 0.668 | 0.763 | 3.00 (3-3) | 0.676 | 0.633 (0.619) | 0.67/0.83 | [0.673, 0.724, 0.668, 0.833, 0.526, 0.671]
+Otsu raw (step 2) cluster-decision acc 0.767; OT final per split [0.6, 0.8, 0.8, 1.0, 0.4, 0.6]; clusters below Otsu threshold per split [4.0, 3.0, 3.0, 2.0, 3.0, 2.0]; final known clusters per split [4.0, 3.0, 3.0, 2.0, 4.0, 3.0]; step3 triggered 6x, step4 triggered 0x (over 18 runs)
+
+== K=10: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat (min-max) | acc_u_m2o(diag) | cluster-decision acc (w) | known->unk / unk->known clusters | H per split
+OT | 0.780 | 0.856 | 0.749 | 0.558 | 0.739 | 5.00 (3-8) | 0.749 | 0.822 (0.827) | 0.33/1.28 | [0.801, 0.782, 0.777, 0.762, 0.731, 0.824]
+OTnoMin | 0.780 | 0.856 | 0.749 | 0.558 | 0.739 | 5.00 (3-8) | 0.749 | 0.822 (0.827) | 0.33/1.28 | [0.801, 0.782, 0.777, 0.762, 0.731, 0.824]
+OTnoMerge | 0.780 | 0.856 | 0.749 | 0.535 | 0.734 | 5.22 (4-8) | 0.749 | 0.822 (0.827) | 0.33/1.28 | [0.801, 0.782, 0.777, 0.762, 0.731, 0.824]
+MOnotau | 0.693 | 0.572 | 0.963 | 0.631 | 0.800 | 8.00 (8-8) | 0.963 | 0.806 (0.837) | 1.83/0.00 | [0.761, 0.782, 0.861, 0.751, 0.441, 0.56]
+OO | 0.674 | 0.553 | 0.963 | 0.631 | 0.796 | 8.00 (8-8) | 0.963 | 0.783 (0.806) | 1.83/0.00 | [0.761, 0.782, 0.861, 0.751, 0.303, 0.586]
+Otsu raw (step 2) cluster-decision acc 0.811; OT final per split [0.867, 0.8, 0.8, 0.833, 0.733, 0.9]; clusters below Otsu threshold per split [5.33, 2.0, 5.0, 5.67, 4.67, 4.0]; final known clusters per split [5.33, 2.0, 5.0, 5.67, 5.67, 5.0]; step3 triggered 6x, step4 triggered 0x (over 18 runs)
+
+== K=15: mean over 18 runs ==
+arm | H | acc_known | rec_unknown | acc_unknown_clu | nmi | n_unk_cat (min-max) | acc_u_m2o(diag) | cluster-decision acc (w) | known->unk / unk->known clusters | H per split
+OT | 0.723 | 0.846 | 0.673 | 0.529 | 0.731 | 4.39 (3-7) | 0.673 | 0.693 (0.724) | 0.50/3.11 | [0.666, 0.662, 0.829, 0.899, 0.671, 0.612]
+OTnoMin | 0.723 | 0.846 | 0.673 | 0.529 | 0.731 | 4.39 (3-7) | 0.673 | 0.693 (0.724) | 0.50/3.11 | [0.666, 0.662, 0.829, 0.899, 0.671, 0.612]
+OTnoMerge | 0.723 | 0.846 | 0.673 | 0.355 | 0.695 | 6.06 (4-9) | 0.673 | 0.693 (0.724) | 0.50/3.11 | [0.666, 0.662, 0.829, 0.899, 0.671, 0.612]
+MOnotau | 0.522 | 0.356 | 1.000 | 0.431 | 0.765 | 13.00 (13-13) | 1.000 | 0.711 (0.760) | 4.33/0.00 | [0.41, 0.462, 0.569, 0.539, 0.616, 0.539]
+OO | 0.447 | 0.291 | 1.000 | 0.431 | 0.753 | 13.00 (13-13) | 1.000 | 0.689 (0.737) | 4.33/0.00 | [0.441, 0.462, 0.546, 0.539, 0.364, 0.33]
+Otsu raw (step 2) cluster-decision acc 0.704; OT final per split [0.733, 0.667, 0.733, 0.822, 0.6, 0.6]; clusters below Otsu threshold per split [11.0, 10.0, 9.0, 6.67, 8.0, 7.33]; final known clusters per split [11.0, 10.0, 9.0, 6.67, 9.0, 8.0]; step3 triggered 5x, step4 triggered 0x (over 18 runs)
+
+== e_j sorted, Otsu threshold, OT decision, T_adapt majority (seed 0) ==
+K5 C1_folda exp(t) 0.960: [4:n334 maj1 e0.483 ->1] [1:n277 maj2 e0.557 ->0] [2:n234 maj0 e0.658 ->0] [3:n197 maj4 e0.735 ->0] [0:n329 maj3 e1.255 ->Ug0]
+K5 C1_foldb exp(t) 0.809: [2:n146 maj1 e0.566 ->1] [4:n203 maj2 e0.595 ->0] [0:n193 maj0 e0.633 ->0] [1:n176 maj2 e1.034 ->Ug0] [3:n151 maj3 e1.330 ->Ug0]
+K5 C2_folda exp(t) 0.854: [3:n277 maj2 e0.543 ->0] [4:n311 maj1 e0.588 ->1] [1:n180 maj0 e0.730 ->0] [0:n201 maj4 e0.999 ->Ug0] [2:n382 maj3 e1.091 ->Ug1]
+K5 C2_foldb exp(t) 0.862: [0:n343 maj0 e0.419 ->0] [2:n169 maj1 e0.623 ->1] [3:n119 maj4 e1.192 ->Ug1] [4:n151 maj3 e1.351 ->Ug2] [1:n107 maj2 e1.597 ->Ug0]
+K5 C3_folda exp(t) 0.935: [4:n277 maj2 e0.569 ->0] [1:n234 maj0 e0.642 ->0] [3:n197 maj1 e0.703 ->0] [2:n329 maj3 e1.243 ->1] [0:n178 maj4 e1.338 ->Ug0] log [{'step': 3, 'c': 1, 'q': 2, 'E': 1.252128604509189, 'was_known': False}]
+K5 C3_foldb exp(t) 0.891: [2:n262 maj0 e0.531 ->0] [0:n203 maj2 e0.591 ->0] [1:n151 maj3 e1.345 ->1] [3:n142 maj4 e1.361 ->Ug0] [4:n107 maj2 e1.624 ->Ug1] log [{'step': 3, 'c': 1, 'q': 1, 'E': 1.3758594410477774, 'was_known': False}]
+K10 C1_folda exp(t) 1.065: [1:n201 maj1 e0.696 ->1] [2:n180 maj0 e0.706 ->0] [4:n198 maj4 e0.803 ->0] [6:n133 maj1 e0.946 ->1] [3:n85 maj0 e0.960 ->0] [8:n85 maj2 e0.972 ->0] [5:n107 maj2 e1.166 ->Ug1] [7:n53 maj2 e1.453 ->Ug2] [0:n222 maj3 e1.485 ->Ug0] [9:n107 maj3 e1.673 ->Ug0]
+K10 C1_foldb exp(t) 0.845: [2:n146 maj1 e0.566 ->1] [9:n118 maj0 e0.731 ->0] [5:n75 maj0 e0.976 ->Ug4] [1:n75 maj0 e1.034 ->Ug1] [3:n75 maj2 e1.132 ->Ug2] [7:n53 maj2 e1.260 ->Ug6] [4:n69 maj4 e1.271 ->Ug3] [6:n98 maj3 e1.600 ->Ug5] [8:n107 maj2 e1.629 ->Ug7] [0:n53 maj3 e1.787 ->Ug0]
+K10 C2_folda exp(t) 1.088: [4:n178 maj1 e0.697 ->1] [5:n180 maj0 e0.730 ->0] [9:n85 maj0 e0.911 ->0] [6:n85 maj2 e0.967 ->0] [3:n201 maj4 e0.999 ->0] [2:n107 maj2 e1.186 ->Ug2] [0:n133 maj4 e1.197 ->Ug0] [8:n53 maj2 e1.421 ->Ug4] [1:n222 maj3 e1.500 ->Ug1] [7:n107 maj3 e1.671 ->Ug3]
+K10 C2_foldb exp(t) 1.157: [3:n169 maj1 e0.623 ->1] [8:n65 maj0 e0.869 ->0] [7:n75 maj0 e0.936 ->0] [6:n75 maj0 e1.024 ->0] [2:n75 maj2 e1.123 ->0] [1:n119 maj4 e1.192 ->Ug1] [9:n53 maj2 e1.273 ->Ug4] [5:n107 maj2 e1.597 ->Ug3] [4:n98 maj3 e1.637 ->Ug2] [0:n53 maj3 e1.807 ->Ug0]
+K10 C3_folda exp(t) 1.070: [4:n180 maj0 e0.679 ->0] [5:n85 maj0 e0.917 ->0] [1:n85 maj2 e0.991 ->0] [2:n107 maj1 e0.995 ->0] [8:n91 maj1 e1.152 ->1] [7:n107 maj2 e1.172 ->Ug3] [6:n178 maj4 e1.338 ->Ug2] [9:n53 maj2 e1.444 ->Ug4] [3:n222 maj3 e1.496 ->Ug1] [0:n107 maj3 e1.598 ->Ug0] log [{'step': 3, 'c': 1, 'q': 8, 'E': 1.323018915381745, 'was_known': False}]
+K10 C3_foldb exp(t) 1.182: [9:n118 maj0 e0.718 ->0] [6:n75 maj0 e0.933 ->0] [1:n75 maj0 e1.026 ->0] [4:n75 maj2 e1.141 ->0] [5:n69 maj1 e1.225 ->1] [8:n53 maj2 e1.271 ->Ug4] [2:n142 maj4 e1.361 ->Ug1] [3:n107 maj2 e1.624 ->Ug2] [7:n98 maj3 e1.647 ->Ug3] [0:n53 maj3 e1.773 ->Ug0] log [{'step': 3, 'c': 1, 'q': 5, 'E': 1.449509606159341, 'was_known': False}]
+K15 C1_folda exp(t) 1.344: [6:n133 maj1 e0.946 ->1] [13:n94 maj1 e0.955 ->1] [11:n85 maj0 e0.960 ->0] [8:n85 maj2 e0.972 ->0] [7:n85 maj0 e0.975 ->0] [10:n95 maj0 e0.982 ->0] [4:n107 maj4 e1.028 ->0] [2:n54 maj1 e1.131 ->1] [0:n107 maj2 e1.166 ->0] [3:n91 maj4 e1.178 ->0] [12:n53 maj1 e1.244 ->1] [9:n53 maj2 e1.453 ->Ug2] [14:n115 maj3 e1.649 ->Ug0] [5:n107 maj3 e1.673 ->Ug1] [1:n107 maj3 e1.779 ->Ug0]
+K15 C1_foldb exp(t) 1.419: [5:n75 maj0 e0.976 ->0] [10:n66 maj1 e0.977 ->1] [8:n75 maj0 e1.034 ->0] [1:n53 maj1 e1.056 ->1] [11:n53 maj0 e1.078 ->0] [12:n27 maj1 e1.097 ->1] [4:n75 maj2 e1.132 ->0] [2:n53 maj4 e1.179 ->0] [6:n53 maj2 e1.260 ->0] [7:n69 maj4 e1.271 ->0] [14:n12 maj0 e1.584 ->Ug3] [3:n107 maj2 e1.629 ->Ug1] [9:n53 maj3 e1.787 ->Ug2] [0:n45 maj3 e1.876 ->Ug0] [13:n53 maj3 e1.903 ->Ug0]
+K15 C2_folda exp(t) 1.316: [14:n103 maj1 e0.852 ->1] [5:n75 maj1 e0.883 ->1] [9:n85 maj0 e0.911 ->0] [8:n85 maj2 e0.967 ->0] [10:n85 maj0 e0.967 ->0] [4:n95 maj0 e0.986 ->0] [2:n107 maj2 e1.186 ->0] [0:n133 maj4 e1.197 ->1] [12:n53 maj4 e1.218 ->0] [11:n53 maj2 e1.421 ->Ug3] [7:n94 maj4 e1.442 ->Ug2] [13:n54 maj4 e1.507 ->Ug2] [6:n115 maj3 e1.651 ->Ug1] [1:n107 maj3 e1.671 ->Ug0] [3:n107 maj3 e1.826 ->Ug1]
+K15 C2_foldb exp(t) 1.208: [2:n83 maj1 e0.843 ->1] [10:n65 maj0 e0.869 ->0] [7:n60 maj0 e0.996 ->0] [5:n75 maj0 e1.024 ->0] [3:n75 maj2 e1.123 ->0] [11:n59 maj1 e1.146 ->1] [8:n53 maj2 e1.273 ->Ug4] [12:n27 maj4 e1.378 ->Ug5] [0:n66 maj4 e1.427 ->Ug0] [9:n53 maj4 e1.459 ->Ug0] [1:n107 maj2 e1.597 ->Ug1] [14:n15 maj0 e1.597 ->Ug6] [6:n53 maj3 e1.807 ->Ug3] [13:n45 maj3 e1.888 ->Ug2] [4:n53 maj3 e1.928 ->Ug2]
+K15 C3_folda exp(t) 1.301: [8:n85 maj0 e0.917 ->0] [9:n85 maj0 e0.943 ->0] [5:n95 maj0 e0.948 ->0] [7:n91 maj1 e1.152 ->0] [3:n107 maj2 e1.172 ->0] [4:n53 maj2 e1.199 ->0] [1:n53 maj1 e1.228 ->0] [14:n54 maj1 e1.245 ->0] [10:n32 maj2 e1.359 ->1] [11:n53 maj2 e1.444 ->Ug3] [2:n103 maj4 e1.487 ->Ug1] [13:n75 maj4 e1.538 ->Ug1] [6:n107 maj3 e1.598 ->Ug2] [0:n115 maj3 e1.664 ->Ug0] [12:n107 maj3 e1.811 ->Ug0] log [{'step': 3, 'c': 1, 'q': 10, 'E': 1.5370476363427195, 'was_known': False}]
+K15 C3_foldb exp(t) 1.365: [12:n53 maj0 e0.980 ->0] [1:n60 maj0 e0.995 ->0] [9:n75 maj0 e1.026 ->0] [6:n75 maj2 e1.141 ->0] [3:n53 maj1 e1.173 ->0] [8:n69 maj1 e1.225 ->0] [7:n53 maj2 e1.271 ->0] [13:n12 maj0 e1.465 ->1] [10:n83 maj4 e1.560 ->Ug1] [14:n15 maj0 e1.584 ->Ug4] [0:n107 maj2 e1.624 ->Ug0] [2:n59 maj4 e1.705 ->Ug1] [4:n53 maj3 e1.773 ->Ug2] [5:n45 maj3 e1.897 ->Ug3] [11:n53 maj3 e1.935 ->Ug3] log [{'step': 3, 'c': 1, 'q': 13, 'E': 1.4654477121844678, 'was_known': False}]
+
+== merging diagnostics (OT; T_adapt labels) ==
+K5: {"n_unknown_clusters": 33, "n_groups": 30, "n_merged_groups": 3, "n_mixed_groups": 3, "n_mixed_unknown_unknown": 3, "n_groups_with_known_maj": 0, "n_runs_with_mixed": 3, "n_runs_single_group": 9, "true_unknown_classes_mean": 1.8333333333333333, "merged_group_purity_mean": 0.4617737003058104, "pair_D_over_rho_same_maj": {"n": 0, "median": null, "frac_le1": null}, "pair_D_over_rho_diff_maj": {"n": 18, "median": 1.3276518658531582, "frac_le1": 0.16666666666666666}}
+  C1_folda s0 groups: g0 cl[0] maj[3] comp[0, 0, 0, 329, 0]
+  C1_foldb s0 groups: g0 cl[1, 3] maj[2, 3] comp[0, 0, 107, 151, 69]
+  C2_folda s0 groups: g0 cl[0] maj[4] comp[0, 0, 0, 0, 201] | g1 cl[2] maj[3] comp[0, 0, 53, 329, 0]
+  C2_foldb s0 groups: g0 cl[1] maj[2] comp[0, 0, 107, 0, 0] | g1 cl[3] maj[4] comp[0, 0, 0, 0, 119] | g2 cl[4] maj[3] comp[0, 0, 0, 151, 0]
+  C3_folda s0 groups: g0 cl[0] maj[4] comp[0, 0, 0, 0, 178]
+  C3_foldb s0 groups: g0 cl[3] maj[4] comp[0, 0, 0, 0, 142] | g1 cl[4] maj[2] comp[0, 0, 107, 0, 0]
+K10: {"n_unknown_clusters": 94, "n_groups": 90, "n_merged_groups": 4, "n_mixed_groups": 0, "n_mixed_unknown_unknown": 0, "n_groups_with_known_maj": 6, "n_runs_with_mixed": 0, "n_runs_single_group": 0, "true_unknown_classes_mean": 2.7777777777777777, "merged_group_purity_mean": 1.0, "pair_D_over_rho_same_maj": {"n": 44, "median": 1.2291882171614579, "frac_le1": 0.09090909090909091}, "pair_D_over_rho_diff_maj": {"n": 171, "median": 1.6269508232091872, "frac_le1": 0.0}}
+  C1_folda s0 groups: g0 cl[0, 9] maj[3] comp[0, 0, 0, 329, 0] | g1 cl[5] maj[2] comp[0, 0, 107, 0, 0] | g2 cl[7] maj[2] comp[0, 0, 53, 0, 0]
+  C1_foldb s0 groups: g0 cl[0] maj[3] comp[0, 0, 0, 53, 0] | g1 cl[1] maj[0] comp[75, 0, 0, 0, 0] | g2 cl[3] maj[2] comp[0, 0, 75, 0, 0] | g3 cl[4] maj[4] comp[0, 0, 0, 0, 69] | g4 cl[5] maj[0] comp[75, 0, 0, 0, 0] | g5 cl[6] maj[3] comp[0, 0, 0, 98, 0] | g6 cl[7] maj[2] comp[0, 0, 53, 0, 0] | g7 cl[8] maj[2] comp[0, 0, 107, 0, 0]
+  C2_folda s0 groups: g0 cl[0] maj[4] comp[0, 0, 0, 0, 133] | g1 cl[1] maj[3] comp[0, 0, 0, 222, 0] | g2 cl[2] maj[2] comp[0, 0, 107, 0, 0] | g3 cl[7] maj[3] comp[0, 0, 0, 107, 0] | g4 cl[8] maj[2] comp[0, 0, 53, 0, 0]
+  C2_foldb s0 groups: g0 cl[0] maj[3] comp[0, 0, 0, 53, 0] | g1 cl[1] maj[4] comp[0, 0, 0, 0, 119] | g2 cl[4] maj[3] comp[0, 0, 0, 98, 0] | g3 cl[5] maj[2] comp[0, 0, 107, 0, 0] | g4 cl[9] maj[2] comp[0, 0, 53, 0, 0]
+  C3_folda s0 groups: g0 cl[0] maj[3] comp[0, 0, 0, 107, 0] | g1 cl[3] maj[3] comp[0, 0, 0, 222, 0] | g2 cl[6] maj[4] comp[0, 0, 0, 0, 178] | g3 cl[7] maj[2] comp[0, 0, 107, 0, 0] | g4 cl[9] maj[2] comp[0, 0, 53, 0, 0]
+  C3_foldb s0 groups: g0 cl[0] maj[3] comp[0, 0, 0, 53, 0] | g1 cl[2] maj[4] comp[0, 0, 0, 0, 142] | g2 cl[3] maj[2] comp[0, 0, 107, 0, 0] | g3 cl[7] maj[3] comp[0, 0, 0, 98, 0] | g4 cl[8] maj[2] comp[0, 0, 53, 0, 0]
+K15: {"n_unknown_clusters": 109, "n_groups": 79, "n_merged_groups": 30, "n_mixed_groups": 0, "n_mixed_unknown_unknown": 0, "n_groups_with_known_maj": 9, "n_runs_with_mixed": 0, "n_runs_single_group": 0, "true_unknown_classes_mean": 2.6666666666666665, "merged_group_purity_mean": 1.0, "pair_D_over_rho_same_maj": {"n": 73, "median": 1.1715080775047193, "frac_le1": 0.410958904109589}, "pair_D_over_rho_diff_maj": {"n": 220, "median": 1.9591659476503815, "frac_le1": 0.0}}
+  C1_folda s0 groups: g0 cl[1, 14] maj[3] comp[0, 0, 0, 222, 0] | g1 cl[5] maj[3] comp[0, 0, 0, 107, 0] | g2 cl[9] maj[2] comp[0, 0, 53, 0, 0]
+  C1_foldb s0 groups: g0 cl[0, 13] maj[3] comp[0, 0, 0, 98, 0] | g1 cl[3] maj[2] comp[0, 0, 107, 0, 0] | g2 cl[9] maj[3] comp[0, 0, 0, 53, 0] | g3 cl[14] maj[0] comp[12, 0, 0, 0, 0]
+  C2_folda s0 groups: g0 cl[1] maj[3] comp[0, 0, 0, 107, 0] | g1 cl[3, 6] maj[3] comp[0, 0, 0, 222, 0] | g2 cl[7, 13] maj[4] comp[0, 0, 0, 0, 148] | g3 cl[11] maj[2] comp[0, 0, 53, 0, 0]
+  C2_foldb s0 groups: g0 cl[0, 9] maj[4] comp[0, 0, 0, 0, 119] | g1 cl[1] maj[2] comp[0, 0, 107, 0, 0] | g2 cl[4, 13] maj[3] comp[0, 0, 0, 98, 0] | g3 cl[6] maj[3] comp[0, 0, 0, 53, 0] | g4 cl[8] maj[2] comp[0, 0, 53, 0, 0] | g5 cl[12] maj[4] comp[0, 0, 0, 0, 27] | g6 cl[14] maj[0] comp[15, 0, 0, 0, 0]
+  C3_folda s0 groups: g0 cl[0, 12] maj[3] comp[0, 0, 0, 222, 0] | g1 cl[2, 13] maj[4] comp[0, 0, 0, 0, 178] | g2 cl[6] maj[3] comp[0, 0, 0, 107, 0] | g3 cl[11] maj[2] comp[0, 0, 53, 0, 0]
+  C3_foldb s0 groups: g0 cl[0] maj[2] comp[0, 0, 107, 0, 0] | g1 cl[2, 10] maj[4] comp[0, 0, 0, 0, 142] | g2 cl[4] maj[3] comp[0, 0, 0, 53, 0] | g3 cl[5, 11] maj[3] comp[0, 0, 0, 98, 0] | g4 cl[14] maj[0] comp[15, 0, 0, 0, 0]
+
+== paired comparisons (split-level bootstrap 95% CI, 10000, rng 0); primary metric judged, others descriptive ==
+OT − OO [K=10] [H]: +0.1055 [-0.0195, +0.2575] runs +/0/- 8/3/7 per split [0.0402, 0.0, -0.0842, 0.0112, 0.4283, 0.2375] -> 未见提升 | other acc_known +0.303[+0.169,+0.414] rec_unknown -0.214[-0.312,-0.110] acc_unknown_clu -0.073[-0.156,-0.003] nmi -0.057[-0.084,-0.027]
+OT − OO [K=15] [H]: +0.2763 [+0.2355, +0.3171] runs +/0/- 18/0/0 per split [0.2253, 0.1999, 0.2837, 0.3606, 0.307, 0.2813] -> 提升 | other acc_known +0.555[+0.433,+0.668] rec_unknown -0.327[-0.426,-0.230] acc_unknown_clu +0.098[+0.012,+0.180] nmi -0.022[-0.058,+0.018]
+OT − MO-noτ [K=5] [H]: -0.0946 [-0.2255, +0.0492] runs +/0/- 6/3/9 per split [-0.2186, 0.0344, 0.1713, 0.0, -0.3071, -0.2474] -> 未见提升 | other acc_known +0.171[+0.052,+0.297] rec_unknown -0.253[-0.409,-0.081] acc_unknown_clu -0.242[-0.390,-0.087] nmi -0.022[-0.069,+0.009]
+OT − MO-noτ [K=10] [H]: +0.0868 [-0.0195, +0.1957] runs +/0/- 8/3/7 per split [0.0402, 0.0, -0.0842, 0.0112, 0.29, 0.2638] -> 未见提升 | other acc_known +0.284[+0.165,+0.371] rec_unknown -0.214[-0.312,-0.110] acc_unknown_clu -0.073[-0.156,-0.003] nmi -0.061[-0.089,-0.030]
+OT − MO-noτ [K=15] [H]: +0.2009 [+0.1165, +0.2837] runs +/0/- 18/0/0 per split [0.2562, 0.1999, 0.2603, 0.3606, 0.0551, 0.0732] -> 提升 | other acc_known +0.490[+0.306,+0.672] rec_unknown -0.327[-0.426,-0.230] acc_unknown_clu +0.098[+0.012,+0.180] nmi -0.034[-0.074,+0.011]
+OT − OT-noMerge [K=10] [acc_unknown_clu]: +0.0232 [+0.0000, +0.0696] runs +/0/- 3/15/0 per split [0.1391, 0.0, 0.0, 0.0, 0.0, 0.0] -> 未见提升 | other H +0.000[+0.000,+0.000] acc_known +0.000[+0.000,+0.000] rec_unknown +0.000[+0.000,+0.000] nmi +0.006[+0.000,+0.017]
+OT − OT-noMerge [K=15] [acc_unknown_clu]: +0.1737 [+0.1317, +0.2090] runs +/0/- 18/0/0 per split [0.0886, 0.1386, 0.1842, 0.1916, 0.197, 0.242] -> 提升 | other H +0.000[+0.000,+0.000] acc_known +0.000[+0.000,+0.000] rec_unknown +0.000[+0.000,+0.000] nmi +0.036[+0.027,+0.045]
+OT(K=10) − OO(K=5) [H]: +0.0967 [+0.0209, +0.1586] runs +/0/- 16/0/2 per split [0.1281, 0.0576, 0.1087, -0.0709, 0.2044, 0.1523] -> 提升 | other acc_known +0.200[+0.076,+0.322] rec_unknown +0.005[-0.070,+0.085] acc_unknown_clu -0.110[-0.180,-0.060] nmi -0.024[-0.061,+0.012]
+OT − OT-noMin [K=5] [H]: +0.0000 [+0.0000, +0.0000] runs +/0/- 0/18/0 per split [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] -> 未见提升(两者完全相同) | other acc_known +0.000[+0.000,+0.000] rec_unknown +0.000[+0.000,+0.000] acc_unknown_clu +0.000[+0.000,+0.000] nmi +0.000[+0.000,+0.000]
+OT − OT-noMin [K=10] [H]: +0.0000 [+0.0000, +0.0000] runs +/0/- 0/18/0 per split [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] -> 未见提升(两者完全相同) | other acc_known +0.000[+0.000,+0.000] rec_unknown +0.000[+0.000,+0.000] acc_unknown_clu +0.000[+0.000,+0.000] nmi +0.000[+0.000,+0.000]
+OT − OT-noMin [K=15] [H]: +0.0000 [+0.0000, +0.0000] runs +/0/- 0/18/0 per split [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] -> 未见提升(两者完全相同) | other acc_known +0.000[+0.000,+0.000] rec_unknown +0.000[+0.000,+0.000] acc_unknown_clu +0.000[+0.000,+0.000] nmi +0.000[+0.000,+0.000]
+
+runtime per job mean 0.89s max 1.26s; per K mean {5: 0.245, 10: 0.304, 15: 0.238}
