@@ -1,0 +1,121 @@
+{
+ "part_bytes": 41943040,
+ "note": "float16 copies of the float32 originals; X arrays cast with astype(float16); copied unchanged from data-cs-v1/delivery (6 split files only, no window pool)",
+ "source": "data-cs-v1/delivery/parts_sha256_cs_v1.json sha256 3c3ee9eb9aede89f260a91cc557f71467a954786a49a89f941c38ae9cd1bac97",
+ "files": {
+  "cs_C1_folda_f16.npz": {
+   "original": "splits/cs_C1_folda.npz",
+   "original_sha256": "dbae16f4fd44d55cc09517580dd2c2aca37800dc2f1f288debe4c164d3f15246",
+   "merged_sha256": "25290b7d2d57a9e2d5d19c0b40018f37e66a3b9f0b5fe02e96d7f609bf585d70",
+   "merged_bytes": 74666247,
+   "max_abs_float16_error_g": 0.0074863433837890625,
+   "parts": [
+    {
+     "file": "parts/cs_C1_folda_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "5b9cbef24a84611a52821fc1dcd48df77c97a4019c919682b357138a5ed04db3"
+    },
+    {
+     "file": "parts/cs_C1_folda_f16.npz.part01",
+     "bytes": 32723207,
+     "sha256": "14cddcc88315c352dc577e734b06cbaa5a2f981c2e2d8842736bfba3a7faf791"
+    }
+   ]
+  },
+  "cs_C1_foldb_f16.npz": {
+   "original": "splits/cs_C1_foldb.npz",
+   "original_sha256": "cbef511aa16a9a051e07a6a7ed8b0e081eefa7c0e18fb0143f80d0b321aa3d3b",
+   "merged_sha256": "b36b06684235be1df156b269ae83e244551b1af909da5b0d9a9c3ab217a7cb4b",
+   "merged_bytes": 74666247,
+   "max_abs_float16_error_g": 0.0074863433837890625,
+   "parts": [
+    {
+     "file": "parts/cs_C1_foldb_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "5b9cbef24a84611a52821fc1dcd48df77c97a4019c919682b357138a5ed04db3"
+    },
+    {
+     "file": "parts/cs_C1_foldb_f16.npz.part01",
+     "bytes": 32723207,
+     "sha256": "4f57de2c0a8d3c6986d39c2dc7e7949d0b989f383b3247ab733391e6c2d5ad1e"
+    }
+   ]
+  },
+  "cs_C2_folda_f16.npz": {
+   "original": "splits/cs_C2_folda.npz",
+   "original_sha256": "2d5c14bba9ee43da95d8a2cfd54bbb58e8c1cf04a95d153136ca5df616bc8072",
+   "merged_sha256": "c5f4f311a44cbb304a1d83c97f6444f61a794b15f84537edc98a2863de0c2c69",
+   "merged_bytes": 74666247,
+   "max_abs_float16_error_g": 0.0074863433837890625,
+   "parts": [
+    {
+     "file": "parts/cs_C2_folda_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "e1cc77adc76c8d323ea240ef5e63ef78b592cbea7eca31d0e6edf8612f24f706"
+    },
+    {
+     "file": "parts/cs_C2_folda_f16.npz.part01",
+     "bytes": 32723207,
+     "sha256": "03ba9f4dc990aabec6ad9aa1880fdef89ac5c6d51ff416c334b15f73e4fa839d"
+    }
+   ]
+  },
+  "cs_C2_foldb_f16.npz": {
+   "original": "splits/cs_C2_foldb.npz",
+   "original_sha256": "b73be8eb5d8ff1750cae1e1437ad093dd23c31473ce53e834fc18719a97c693f",
+   "merged_sha256": "5801a68d0ffd68f860baa0feb2416984245e28c119e87643471138f43db4ebf1",
+   "merged_bytes": 74666247,
+   "max_abs_float16_error_g": 0.0074863433837890625,
+   "parts": [
+    {
+     "file": "parts/cs_C2_foldb_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "e1cc77adc76c8d323ea240ef5e63ef78b592cbea7eca31d0e6edf8612f24f706"
+    },
+    {
+     "file": "parts/cs_C2_foldb_f16.npz.part01",
+     "bytes": 32723207,
+     "sha256": "646679686ff830d60da2c3234cd292371b5841fe26a4f781c58660f1ea8670cb"
+    }
+   ]
+  },
+  "cs_C3_folda_f16.npz": {
+   "original": "splits/cs_C3_folda.npz",
+   "original_sha256": "a035a9ce70552c7f10ec20d4978c04cd8bbad620942868a4bde787d65cd932ce",
+   "merged_sha256": "2ecc60a42435dc6abe9f1b2a2fbcbcfc3fd973efd9bf1057e0f2066136416650",
+   "merged_bytes": 69333447,
+   "max_abs_float16_error_g": 0.006378173828125,
+   "parts": [
+    {
+     "file": "parts/cs_C3_folda_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "fd583f0ca67017eb15b73e64d4ad4bdf415e00b0211488289e4f8b83c9fce23e"
+    },
+    {
+     "file": "parts/cs_C3_folda_f16.npz.part01",
+     "bytes": 27390407,
+     "sha256": "a20212d011451e22851058312b884363c0d0e61f45f8df0eccaf66459a9accd1"
+    }
+   ]
+  },
+  "cs_C3_foldb_f16.npz": {
+   "original": "splits/cs_C3_foldb.npz",
+   "original_sha256": "fc7d69854b0ef483af7a7e23f0b3cc57c52bf3e1b304e92429a4f8176467f6c0",
+   "merged_sha256": "de300df507c096e5b1f10a2a99b12f36ae95bef82bcf4c680f85959d76e11b64",
+   "merged_bytes": 69333447,
+   "max_abs_float16_error_g": 0.006378173828125,
+   "parts": [
+    {
+     "file": "parts/cs_C3_foldb_f16.npz.part00",
+     "bytes": 41943040,
+     "sha256": "fd583f0ca67017eb15b73e64d4ad4bdf415e00b0211488289e4f8b83c9fce23e"
+    },
+    {
+     "file": "parts/cs_C3_foldb_f16.npz.part01",
+     "bytes": 27390407,
+     "sha256": "53ebfe04ee289f66582cee3a7b19b022a2a152aabd1fe6128660f2fe7dc8cc77"
+    }
+   ]
+  }
+ }
+}
