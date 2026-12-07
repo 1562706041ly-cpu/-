@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """合并 cwru_oscl_paper_v1.npz.part* -> cwru_oscl_paper_v1.npz 并校验 sha256。
-用法: py -3.11 merge_parts.py   (在本文件夹内运行)
+用法: py -3.11 merge_data_paper.py   (在本文件夹内运行)
 """
 import glob
 import hashlib
