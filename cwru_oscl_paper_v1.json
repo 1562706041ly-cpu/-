@@ -1,0 +1,73 @@
+{
+  "classes": [
+    "N",
+    "B007",
+    "B014",
+    "B021",
+    "IR007",
+    "IR014",
+    "IR021",
+    "OR007",
+    "OR014",
+    "OR021",
+    "UNK"
+  ],
+  "unknown_label": 10,
+  "counts_train_test": {
+    "N": [
+      6067,
+      1493
+    ],
+    "B007": [
+      3033,
+      735
+    ],
+    "B014": [
+      3015,
+      730
+    ],
+    "B021": [
+      3018,
+      731
+    ],
+    "IR007": [
+      3000,
+      726
+    ],
+    "IR014": [
+      3015,
+      730
+    ],
+    "IR021": [
+      3022,
+      732
+    ],
+    "OR007": [
+      3018,
+      731
+    ],
+    "OR014": [
+      3015,
+      730
+    ],
+    "OR021": [
+      3029,
+      734
+    ],
+    "UNK(MFPT_OR)": [
+      2258,
+      2258
+    ]
+  },
+  "stride": 32,
+  "seg": 1024,
+  "img": 64,
+  "channels": [
+    "STFT(hann,64,ov32)",
+    "CWT(morlet,scales1..1024)",
+    "TDC(32x32)"
+  ],
+  "split": "per-signal first 80% train / last 20% test",
+  "normal_len": "full",
+  "unknown_source": "MFPT OuterRaceFault_1..3 (97656 Hz, 270 lbs), random subsample (seed 0)"
+}
