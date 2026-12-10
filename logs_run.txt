@@ -1,0 +1,105 @@
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:30:54Z procs 6 threads 1 jobs ['C1_folda_s3', 'C1_folda_s4', 'C1_folda_s5', 'C1_folda_s6', 'C1_folda_s7', 'C1_folda_s8']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C1_folda seed 4 done in 39s train 35s (wall 42s)
+C1_folda seed 7 done in 43s train 39s (wall 46s)
+C1_folda seed 5 done in 50s train 45s (wall 53s)
+C1_folda seed 3 done in 51s train 46s (wall 54s)
+C1_folda seed 8 done in 51s train 46s (wall 54s)
+C1_folda seed 6 done in 51s train 47s (wall 54s)
+end UTC 2026-12-10T14:31:49Z wall 54 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:31:51Z procs 6 threads 1 jobs ['C1_folda_s9', 'C1_foldb_s3', 'C1_foldb_s4', 'C1_foldb_s5', 'C1_foldb_s6', 'C1_foldb_s7']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C1_folda seed 9 done in 44s train 40s (wall 47s)
+C1_foldb seed 7 done in 44s train 40s (wall 48s)
+C1_foldb seed 4 done in 47s train 43s (wall 50s)
+C1_foldb seed 5 done in 47s train 43s (wall 50s)
+C1_foldb seed 3 done in 50s train 47s (wall 53s)
+C1_foldb seed 6 done in 51s train 47s (wall 54s)
+end UTC 2026-12-10T14:32:45Z wall 54 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:32:48Z procs 6 threads 1 jobs ['C1_foldb_s8', 'C1_foldb_s9', 'C2_folda_s3', 'C2_folda_s4', 'C2_folda_s5', 'C2_folda_s6']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C2_folda seed 5 done in 45s train 41s (wall 49s)
+C1_foldb seed 8 done in 47s train 43s (wall 49s)
+C2_folda seed 3 done in 48s train 43s (wall 51s)
+C1_foldb seed 9 done in 49s train 45s (wall 52s)
+C2_folda seed 4 done in 54s train 48s (wall 57s)
+C2_folda seed 6 done in 54s train 48s (wall 57s)
+end UTC 2026-12-10T14:33:45Z wall 57 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:33:51Z procs 6 threads 1 jobs ['C2_folda_s7', 'C2_folda_s8', 'C2_folda_s9', 'C2_foldb_s3', 'C2_foldb_s4', 'C2_foldb_s5']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C2_folda seed 9 done in 45s train 41s (wall 48s)
+C2_foldb seed 5 done in 48s train 44s (wall 51s)
+C2_foldb seed 3 done in 49s train 45s (wall 52s)
+C2_foldb seed 4 done in 51s train 47s (wall 55s)
+C2_folda seed 8 done in 52s train 47s (wall 55s)
+C2_folda seed 7 done in 54s train 49s (wall 56s)
+end UTC 2026-12-10T14:34:47Z wall 56 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:34:49Z procs 6 threads 1 jobs ['C2_foldb_s6', 'C2_foldb_s7', 'C2_foldb_s8', 'C2_foldb_s9', 'C3_folda_s3', 'C3_folda_s4']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C2_foldb seed 7 done in 45s train 42s (wall 48s)
+C2_foldb seed 9 done in 46s train 42s (wall 49s)
+C3_folda seed 3 done in 47s train 43s (wall 50s)
+C2_foldb seed 6 done in 51s train 48s (wall 54s)
+C3_folda seed 4 done in 51s train 46s (wall 54s)
+C2_foldb seed 8 done in 52s train 49s (wall 55s)
+end UTC 2026-12-10T14:35:44Z wall 55 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:35:47Z procs 6 threads 1 jobs ['C3_folda_s5', 'C3_folda_s6', 'C3_folda_s7', 'C3_folda_s8', 'C3_folda_s9', 'C3_foldb_s3']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C3_folda seed 8 done in 45s train 41s (wall 48s)
+C3_foldb seed 3 done in 47s train 43s (wall 50s)
+C3_folda seed 5 done in 48s train 43s (wall 51s)
+C3_folda seed 6 done in 48s train 44s (wall 51s)
+C3_folda seed 7 done in 51s train 46s (wall 53s)
+C3_folda seed 9 done in 54s train 49s (wall 57s)
+end UTC 2026-12-10T14:36:44Z wall 57 s
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T14:36:46Z procs 6 threads 1 jobs ['C3_foldb_s4', 'C3_foldb_s5', 'C3_foldb_s6', 'C3_foldb_s7', 'C3_foldb_s8', 'C3_foldb_s9']
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C3_foldb seed 8 done in 42s train 39s (wall 45s)
+C3_foldb seed 5 done in 48s train 45s (wall 51s)
+C3_foldb seed 7 done in 48s train 45s (wall 51s)
+C3_foldb seed 9 done in 50s train 46s (wall 53s)
+C3_foldb seed 4 done in 52s train 48s (wall 54s)
+C3_foldb seed 6 done in 53s train 49s (wall 56s)
+end UTC 2026-12-10T14:37:42Z wall 56 s

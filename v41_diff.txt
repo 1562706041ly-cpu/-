@@ -1,0 +1,20 @@
+--- v41-cs/v41.py	2026-12-10 14:14:37.047253350 +0000
++++ v41r-cs/v41.py	2026-12-10 14:27:05.307580876 +0000
+@@ -25,7 +25,7 @@
+ from scipy.optimize import linear_sum_assignment              # noqa: E402
+ from scipy.spatial.distance import cdist                      # noqa: E402
+ 
+-OUT = '/projects/sandbox/v41-cs'
++OUT = '/projects/sandbox/v41r-cs'
+ SPL = EV.SPL
+ SEEDS = (0, 1, 2)
+ K = 10
+@@ -272,6 +272,8 @@
+ if __name__ == '__main__':
+     import multiprocessing as mp
+     nproc, nthr = int(sys.argv[1]), int(sys.argv[2])
++    if len(sys.argv) > 4:                       # v41r: seed values "3,4,5,..." (only extension of v41-cs/v41.py)
++        SEEDS = tuple(int(v) for v in sys.argv[4].split(','))
+     todo = [(sp, s, nthr) for sp in SPL for s in SEEDS]
+     if len(sys.argv) > 3:                       # job slice "a:b" (foreground execution within one shell call)
+         a, b = (int(v) for v in sys.argv[3].split(':'))
