@@ -1,0 +1,8 @@
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T12:14:08Z procs 6 threads 1
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256

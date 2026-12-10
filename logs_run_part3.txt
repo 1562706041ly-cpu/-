@@ -1,0 +1,15 @@
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+start UTC 2026-12-10T12:38:52Z procs 6 threads 1
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+C3_foldb seed 1 done in 562s {"V1REPRO": 0.2, "P1_pretrain": 14.0, "P2_pretrain": 546.9} (wall 566s)
+C3_foldb seed 2 done in 566s {"V1REPRO": 0.2, "P1_pretrain": 19.0, "P2_pretrain": 545.7} (wall 569s)
+C3_folda seed 1 done in 569s {"V1REPRO": 0.2, "P1_pretrain": 17.3, "P2_pretrain": 550.3} (wall 572s)
+C3_foldb seed 0 done in 571s {"V1REPRO": 0.2, "P1_pretrain": 13.6, "P2_pretrain": 556.4} (wall 574s)
+C3_folda seed 0 done in 578s {"V1REPRO": 0.2, "P1_pretrain": 17.4, "P2_pretrain": 558.7} (wall 580s)
+C3_folda seed 2 done in 580s {"V1REPRO": 0.2, "P1_pretrain": 18.0, "P2_pretrain": 560.0} (wall 582s)
+end UTC 2026-12-10T12:48:34Z wall 582 s

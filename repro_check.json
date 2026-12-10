@@ -1,0 +1,167 @@
+{
+ "all_exact": true,
+ "rows": [
+  {
+   "split": "C1_folda",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C1_folda",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C1_folda",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C1_foldb",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C1_foldb",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C1_foldb",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_folda",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_folda",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_folda",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_foldb",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_foldb",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C2_foldb",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_folda",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_folda",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_folda",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_foldb",
+   "seed": 0,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_foldb",
+   "seed": 1,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  },
+  {
+   "split": "C3_foldb",
+   "seed": 2,
+   "exact_all_eval_keys": true,
+   "max_abs_diff": 0.0,
+   "purity_equal": true,
+   "e_equal": true,
+   "preds_equal_cmp_v1": true
+  }
+ ]
+}
