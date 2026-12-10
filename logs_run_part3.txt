@@ -1,0 +1,8 @@
+start UTC 2026-12-10T14:18:58Z procs 6 threads 1 jobs ['C3_folda_s0', 'C3_folda_s1', 'C3_folda_s2', 'C3_foldb_s0', 'C3_foldb_s1', 'C3_foldb_s2']
+C3_folda seed 2 done in 44s train 40s (wall 47s)
+C3_folda seed 1 done in 49s train 45s (wall 51s)
+C3_foldb seed 1 done in 49s train 45s (wall 52s)
+C3_foldb seed 2 done in 49s train 46s (wall 53s)
+C3_foldb seed 0 done in 51s train 47s (wall 55s)
+C3_folda seed 0 done in 53s train 49s (wall 56s)
+end UTC 2026-12-10T14:19:53Z wall 56 s

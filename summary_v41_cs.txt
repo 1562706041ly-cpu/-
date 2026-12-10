@@ -1,0 +1,200 @@
+round 0 (teacher) == frozen v34 K10.OT.eval on every key: True | == v40.method_v1 in run: True | check_round0 (T_adapt pseudo-labels per window, composition, vmap, group, e, T_eval preds): True
+
+== 18-run means (T_eval, final = round 3) ==
+arm | acc_known | rec_unknown | H | acc_unknown_clu | nmi | n_unknown_cat | sd_H(runs)
+v1 | 0.856 | 0.749 | 0.780 | 0.558 | 0.739 | 5.00 | 0.067
+PL-cat | 0.805 | 0.840 | 0.801 | 0.605 | 0.766 | 5.44 | 0.158
+PL-HN-cat | 0.858 | 0.873 | 0.859 | 0.639 | 0.787 | 5.56 | 0.109
+PL-z | 0.595 | 0.888 | 0.674 | 0.613 | 0.770 | 7.17 | 0.242
+
+== per split (mean of 3 seeds) ==
+-- acc_known: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 0.967 | 0.800 | 0.849 | 0.714
+C1_foldb | 0.716 | 0.854 | 0.811 | 0.589
+C2_folda | 1.000 | 0.966 | 0.966 | 0.753
+C2_foldb | 1.000 | 1.000 | 1.000 | 0.926
+C3_folda | 0.682 | 0.598 | 0.671 | 0.193
+C3_foldb | 0.769 | 0.611 | 0.854 | 0.399
+-- rec_unknown: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 0.692 | 0.692 | 0.852 | 0.878
+C1_foldb | 0.861 | 0.908 | 0.908 | 0.908
+C2_folda | 0.635 | 0.859 | 0.859 | 0.859
+C2_foldb | 0.625 | 0.906 | 0.906 | 0.937
+C3_folda | 0.791 | 0.791 | 0.792 | 0.858
+C3_foldb | 0.887 | 0.887 | 0.924 | 0.887
+-- H: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 0.801 | 0.700 | 0.842 | 0.779
+C1_foldb | 0.782 | 0.875 | 0.855 | 0.714
+C2_folda | 0.777 | 0.910 | 0.910 | 0.802
+C2_foldb | 0.762 | 0.951 | 0.951 | 0.927
+C3_folda | 0.731 | 0.643 | 0.714 | 0.288
+C3_foldb | 0.824 | 0.724 | 0.882 | 0.532
+-- acc_unknown_clu: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 0.588 | 0.553 | 0.713 | 0.685
+C1_foldb | 0.544 | 0.551 | 0.551 | 0.551
+C2_folda | 0.436 | 0.609 | 0.609 | 0.609
+C2_foldb | 0.449 | 0.583 | 0.632 | 0.549
+C3_folda | 0.657 | 0.657 | 0.657 | 0.656
+C3_foldb | 0.674 | 0.674 | 0.674 | 0.627
+-- nmi: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 0.749 | 0.716 | 0.788 | 0.753
+C1_foldb | 0.798 | 0.819 | 0.818 | 0.831
+C2_folda | 0.706 | 0.783 | 0.783 | 0.753
+C2_foldb | 0.739 | 0.814 | 0.827 | 0.808
+C3_folda | 0.704 | 0.708 | 0.707 | 0.665
+C3_foldb | 0.739 | 0.753 | 0.801 | 0.811
+-- n_unknown_cat: split | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda | 3.333 | 4.000 | 4.333 | 7.000
+C1_foldb | 8.000 | 7.333 | 7.667 | 8.000
+C2_folda | 5.000 | 6.000 | 6.000 | 7.000
+C2_foldb | 4.333 | 6.000 | 5.667 | 7.333
+C3_folda | 4.333 | 4.333 | 4.333 | 7.000
+C3_foldb | 5.000 | 5.000 | 5.333 | 6.667
+-- H per run: split seed | v1 | PL-cat | PL-HN-cat | PL-z
+C1_folda s0 | 0.750 | 0.750 | 0.906 | 0.647
+C1_folda s1 | 0.750 | 0.750 | 0.713 | 0.868
+C1_folda s2 | 0.905 | 0.602 | 0.906 | 0.822
+C1_foldb s0 | 0.782 | 0.921 | 0.860 | 0.790
+C1_foldb s1 | 0.782 | 0.782 | 0.782 | 0.676
+C1_foldb s2 | 0.782 | 0.924 | 0.924 | 0.677
+C2_folda s0 | 0.777 | 0.910 | 0.910 | 0.792
+C2_folda s1 | 0.777 | 0.910 | 0.910 | 0.801
+C2_folda s2 | 0.777 | 0.910 | 0.910 | 0.814
+C2_foldb s0 | 0.887 | 0.951 | 0.951 | 0.936
+C2_foldb s1 | 0.700 | 0.951 | 0.950 | 0.950
+C2_foldb s2 | 0.700 | 0.950 | 0.951 | 0.893
+C3_folda s0 | 0.850 | 0.908 | 0.908 | 0.057
+C3_folda s1 | 0.671 | 0.671 | 0.561 | 0.511
+C3_folda s2 | 0.671 | 0.351 | 0.672 | 0.297
+C3_foldb s0 | 0.824 | 0.724 | 0.867 | 0.577
+C3_foldb s1 | 0.824 | 0.724 | 0.940 | 0.696
+C3_foldb s2 | 0.824 | 0.724 | 0.838 | 0.322
+
+== comparisons (split-level bootstrap 95 % CI, 6 splits, 10000, default_rng(0)) ==
+PL-cat - v1 acc_known: -0.051 [-0.128, +0.037] >0/=0/<0 3/7/8 per-split [-0.167, 0.138, -0.034, 0.0, -0.084, -0.158] -> 未见差异 (次要/描述)
+PL-cat - v1 rec_unknown: +0.092 [+0.008, +0.187] >0/=0/<0 8/10/0 per-split [0.001, 0.046, 0.224, 0.281, 0.0, 0.0] -> 优于方法 v1 (次要/描述)
+PL-cat - v1 H: +0.021 [-0.066, +0.117] >0/=0/<0 9/4/5 per-split [-0.101, 0.093, 0.133, 0.188, -0.087, -0.1] -> 未见差异
+PL-cat - v1 acc_unknown_clu: +0.047 [-0.011, +0.110] >0/=0/<0 6/9/3 per-split [-0.035, 0.007, 0.173, 0.135, -0.001, 0.0] -> 未见差异 (次要/描述)
+PL-cat - v1 nmi: +0.027 [-0.003, +0.057] >0/=0/<0 12/4/2 per-split [-0.033, 0.021, 0.077, 0.075, 0.004, 0.014] -> 未见差异 (次要/描述)
+PL-HN-cat - v1 acc_known: +0.003 [-0.055, +0.058] >0/=0/<0 5/7/6 per-split [-0.118, 0.095, -0.034, 0.0, -0.012, 0.085] -> 未见差异 (次要/描述)
+PL-HN-cat - v1 rec_unknown: +0.125 [+0.046, +0.211] >0/=0/<0 12/6/0 per-split [0.161, 0.046, 0.224, 0.281, 0.001, 0.037] -> 优于方法 v1 (次要/描述)
+PL-HN-cat - v1 H: +0.079 [+0.029, +0.133] >0/=0/<0 15/1/2 per-split [0.04, 0.073, 0.133, 0.188, -0.017, 0.058] -> 优于方法 v1
+PL-HN-cat - v1 acc_unknown_clu: +0.081 [+0.022, +0.146] >0/=0/<0 8/8/2 per-split [0.125, 0.007, 0.173, 0.184, 0.0, -0.0] -> 优于方法 v1 (次要/描述)
+PL-HN-cat - v1 nmi: +0.048 [+0.024, +0.072] >0/=0/<0 15/1/2 per-split [0.039, 0.02, 0.077, 0.089, 0.003, 0.062] -> 优于方法 v1 (次要/描述)
+PL-z - v1 acc_known: -0.260 [-0.370, -0.151] >0/=0/<0 0/1/17 per-split [-0.253, -0.127, -0.247, -0.074, -0.49, -0.37] -> 不如方法 v1 (次要/描述)
+PL-z - v1 rec_unknown: +0.139 [+0.054, +0.229] >0/=0/<0 12/5/1 per-split [0.186, 0.046, 0.224, 0.312, 0.067, 0.0] -> 优于方法 v1 (次要/描述)
+PL-z - v1 H: -0.106 [-0.277, +0.048] >0/=0/<0 8/0/10 per-split [-0.023, -0.068, 0.025, 0.164, -0.442, -0.292] -> 未见差异
+PL-z - v1 acc_unknown_clu: +0.055 [-0.005, +0.119] >0/=0/<0 8/6/4 per-split [0.097, 0.007, 0.173, 0.1, -0.001, -0.047] -> 未见差异 (次要/描述)
+PL-z - v1 nmi: +0.031 [-0.002, +0.060] >0/=0/<0 12/0/6 per-split [0.004, 0.033, 0.047, 0.069, -0.039, 0.072] -> 未见差异 (次要/描述)
+PL-HN-cat - PL-cat acc_known: +0.053 [-0.007, +0.134] >0/=0/<0 5/10/3 per-split [0.049, -0.043, 0.0, 0.0, 0.072, 0.243] -> 描述
+PL-HN-cat - PL-cat rec_unknown: +0.033 [+0.000, +0.086] >0/=0/<0 5/12/1 per-split [0.16, 0.0, 0.0, 0.0, 0.001, 0.037] -> 描述
+PL-HN-cat - PL-cat H: +0.058 [+0.005, +0.117] >0/=0/<0 7/7/4 per-split [0.141, -0.02, 0.0, 0.0, 0.07, 0.158] -> 描述
+PL-HN-cat - PL-cat acc_unknown_clu: +0.035 [-0.000, +0.088] >0/=0/<0 6/11/1 per-split [0.16, 0.0, 0.0, 0.049, 0.001, -0.0] -> 描述
+PL-HN-cat - PL-cat nmi: +0.022 [+0.001, +0.046] >0/=0/<0 10/6/2 per-split [0.071, -0.001, 0.0, 0.013, -0.001, 0.048] -> 描述
+PL-cat - PL-z acc_known: +0.210 [+0.124, +0.303] >0/=0/<0 16/1/1 per-split [0.086, 0.265, 0.214, 0.074, 0.406, 0.212] -> 描述
+PL-cat - PL-z rec_unknown: -0.047 [-0.104, -0.005] >0/=0/<0 3/8/7 per-split [-0.186, 0.0, 0.0, -0.031, -0.067, 0.0] -> 描述
+PL-cat - PL-z H: +0.127 [+0.021, +0.240] >0/=0/<0 16/0/2 per-split [-0.078, 0.161, 0.107, 0.024, 0.355, 0.192] -> 描述
+PL-cat - PL-z acc_unknown_clu: -0.008 [-0.060, +0.029] >0/=0/<0 4/9/5 per-split [-0.132, 0.0, 0.0, 0.035, 0.001, 0.047] -> 描述
+PL-cat - PL-z nmi: -0.004 [-0.033, +0.024] >0/=0/<0 9/1/8 per-split [-0.036, -0.011, 0.03, 0.006, 0.044, -0.058] -> 描述
+
+== per-round diagnostics (T_adapt labels; mean over 18 runs; round 0 = teacher = method v1) ==
+-- PL-cat: quantity | r0 | r1 | r2 | r3
+PL acc open (all) | 0.796 | 0.829 | 0.827 | 0.826
+PL acc hung (all) | 0.678 | 0.693 | 0.687 | 0.680
+PL acc known part | 0.844 | 0.852 | 0.812 | 0.799
+PL unknown recall | 0.768 | 0.813 | 0.838 | 0.844
+PL acc open (selected) | 0.876 | 0.908 | 0.907 | 0.903
+PL acc hung (selected) | 0.651 | 0.646 | 0.638 | 0.627
+selected: frac true unknown | 0.792 | 0.831 | 0.824 | 0.823
+all: frac true unknown | 0.608 | 0.608 | 0.608 | 0.608
+agree prev (open) | — | 0.950 | 0.954 | 0.963
+agree prev (matched) | — | 0.950 | 0.954 | 0.959
+purity K10 | 0.970 | 0.961 | 0.964 | 0.976
+AUROC e_j | 0.979 | 0.974 | 0.948 | 0.935
+cluster decision acc | 0.822 | 0.833 | 0.833 | 0.828
+n unknown cat (adapt) | 5.000 | 5.333 | 5.556 | 5.444
+T_eval H | 0.780 | 0.822 | 0.819 | 0.801
+agree v1 T_eval (open) | 1.000 | 0.935 | 0.897 | 0.865
+agree v1 T_eval (matched) | 1.000 | 0.933 | 0.896 | 0.860
+-- PL-HN-cat: quantity | r0 | r1 | r2 | r3
+PL acc open (all) | 0.796 | 0.841 | 0.855 | 0.868
+PL acc hung (all) | 0.678 | 0.704 | 0.715 | 0.718
+PL acc known part | 0.844 | 0.852 | 0.840 | 0.853
+PL unknown recall | 0.768 | 0.834 | 0.867 | 0.880
+PL acc open (selected) | 0.876 | 0.916 | 0.919 | 0.927
+PL acc hung (selected) | 0.651 | 0.655 | 0.650 | 0.649
+selected: frac true unknown | 0.792 | 0.841 | 0.821 | 0.823
+all: frac true unknown | 0.608 | 0.608 | 0.608 | 0.608
+agree prev (open) | — | 0.938 | 0.962 | 0.964
+agree prev (matched) | — | 0.938 | 0.962 | 0.962
+purity K10 | 0.970 | 0.959 | 0.968 | 0.977
+AUROC e_j | 0.979 | 0.962 | 0.948 | 0.933
+cluster decision acc | 0.822 | 0.844 | 0.850 | 0.861
+n unknown cat (adapt) | 5.000 | 5.444 | 5.500 | 5.556
+T_eval H | 0.780 | 0.836 | 0.850 | 0.859
+agree v1 T_eval (open) | 1.000 | 0.923 | 0.893 | 0.882
+agree v1 T_eval (matched) | 1.000 | 0.920 | 0.890 | 0.881
+-- PL-z: quantity | r0 | r1 | r2 | r3
+PL acc open (all) | 0.796 | 0.779 | 0.776 | 0.756
+PL acc hung (all) | 0.678 | 0.625 | 0.618 | 0.587
+PL acc known part | 0.844 | 0.679 | 0.630 | 0.552
+PL unknown recall | 0.768 | 0.844 | 0.870 | 0.886
+PL acc open (selected) | 0.876 | 0.960 | 0.948 | 0.949
+PL acc hung (selected) | 0.651 | 0.684 | 0.675 | 0.657
+selected: frac true unknown | 0.792 | 0.825 | 0.838 | 0.845
+all: frac true unknown | 0.608 | 0.608 | 0.608 | 0.608
+agree prev (open) | — | 0.859 | 0.912 | 0.890
+agree prev (matched) | — | 0.856 | 0.888 | 0.859
+purity K10 | 0.970 | 0.914 | 0.944 | 0.943
+AUROC e_j | 0.979 | 0.916 | 0.888 | 0.878
+cluster decision acc | 0.822 | 0.783 | 0.750 | 0.728
+n unknown cat (adapt) | 5.000 | 6.667 | 6.944 | 7.167
+T_eval H | 0.780 | 0.746 | 0.716 | 0.674
+agree v1 T_eval (open) | 1.000 | 0.847 | 0.802 | 0.767
+agree v1 T_eval (matched) | 1.000 | 0.839 | 0.794 | 0.756
+
+== does pseudo-label accuracy rise? (round 3 - round 0, split-level bootstrap; acc_open primary) ==
+PL-cat acc_open: r3 - r0 +0.0300 [-0.0481, +0.1048] >0/=0/<0 9/4/5 per-split [-0.0698, 0.1016, 0.148, 0.1196, -0.0187, -0.1006] seq [0.7963, 0.8289, 0.8271, 0.8263] (not monotone) -> 未见变化
+PL-cat acc_hung: r3 - r0 +0.0016 [-0.0605, +0.0621] >0/=0/<0 8/5/5 per-split [-0.0919, 0.0817, 0.0496, 0.0892, -0.0187, -0.1006] seq [0.678, 0.6925, 0.6873, 0.6796] (not monotone) -> 未见变化 (描述)
+PL-cat acc_open r1 - r0 (描述): +0.0326 [+0.0030, +0.0801]
+PL-HN-cat acc_open: r3 - r0 +0.0719 [+0.0336, +0.1119] >0/=0/<0 13/3/2 per-split [0.0525, 0.0733, 0.148, 0.1196, 0.0033, 0.0347] seq [0.7963, 0.8406, 0.8551, 0.8682] (increasing) -> 上升
+PL-HN-cat acc_hung: r3 - r0 +0.0402 [+0.0165, +0.0679] >0/=0/<0 11/4/3 per-split [0.0304, 0.0529, 0.0496, 0.0994, 0.0033, 0.0058] seq [0.678, 0.7042, 0.7151, 0.7182] (increasing) -> 上升 (描述)
+PL-HN-cat acc_open r1 - r0 (描述): +0.0443 [+0.0089, +0.0908]
+PL-z acc_open: r3 - r0 -0.0406 [-0.1256, +0.0443] >0/=0/<0 8/0/10 per-split [-0.0321, -0.0169, 0.0434, 0.114, -0.1715, -0.1807] seq [0.7963, 0.7787, 0.7756, 0.7557] (decreasing) -> 未见变化
+PL-z acc_hung: r3 - r0 -0.0913 [-0.1538, -0.0278] >0/=0/<0 4/0/14 per-split [-0.0751, -0.0372, -0.0807, 0.0289, -0.1855, -0.1981] seq [0.678, 0.625, 0.6182, 0.5867] (decreasing) -> 下降 (描述)
+PL-z acc_open r1 - r0 (描述): -0.0176 [-0.0578, +0.0259]
+
+== delivery rule (decisions 34) ==
+PL-cat: H better than v1: False; pseudo-label accuracy rises: False -> deliver: False
+PL-HN-cat: H better than v1: True; pseudo-label accuracy rises: True -> deliver: True
+PL-z: H better than v1: False; pseudo-label accuracy rises: False -> deliver: False
+
+== final T_eval agreement with method v1 (round 3 vs round 0), per split (3-seed means) open / matched ==
+PL-cat: mean open 0.865 (min 0.753), matched 0.860 (min 0.716) | C1_folda 0.926/0.905 | C1_foldb 0.910/0.910 | C2_folda 0.853/0.852 | C2_foldb 0.811/0.802 | C3_folda 0.924/0.924 | C3_foldb 0.764/0.764
+PL-HN-cat: mean open 0.882 (min 0.712), matched 0.881 (min 0.712) | C1_folda 0.852/0.852 | C1_foldb 0.933/0.933 | C2_folda 0.853/0.852 | C2_foldb 0.811/0.802 | C3_folda 0.954/0.954 | C3_foldb 0.891/0.891
+PL-z: mean open 0.767 (min 0.610), matched 0.756 (min 0.610) | C1_folda 0.777/0.777 | C1_foldb 0.891/0.890 | C2_folda 0.767/0.766 | C2_foldb 0.766/0.731 | C3_folda 0.691/0.691 | C3_foldb 0.712/0.683
+
+== per-split pseudo-label acc_open r0 -> r3 (3-seed means) ==
+C1_folda | PL-cat: 0.842/0.842/0.772/0.772 | PL-HN-cat: 0.842/0.912/0.938/0.894 | PL-z: 0.842/0.759/0.806/0.810
+C1_foldb | PL-cat: 0.766/0.766/0.766/0.868 | PL-HN-cat: 0.766/0.766/0.766/0.840 | PL-z: 0.766/0.760/0.777/0.750
+C2_folda | PL-cat: 0.788/0.936/0.936/0.936 | PL-HN-cat: 0.788/0.936/0.936/0.936 | PL-z: 0.788/0.859/0.865/0.832
+C2_foldb | PL-cat: 0.796/0.826/0.916/0.916 | PL-HN-cat: 0.796/0.826/0.916/0.916 | PL-z: 0.796/0.815/0.851/0.910
+C3_folda | PL-cat: 0.733/0.739/0.763/0.715 | PL-HN-cat: 0.733/0.739/0.737/0.737 | PL-z: 0.733/0.665/0.633/0.562
+C3_foldb | PL-cat: 0.852/0.863/0.809/0.751 | PL-HN-cat: 0.852/0.863/0.838/0.887 | PL-z: 0.852/0.815/0.721/0.671
+
+== SupCon loss (per round: start = mean of first 10 steps, end = mean of last 50 steps) ==
+PL-cat round 1: start 3.883 [3.575, 4.102] end 3.525 [3.148, 3.800]
+PL-cat round 2: start 3.491 [3.221, 3.812] end 3.481 [3.208, 3.801]
+PL-cat round 3: start 3.491 [3.222, 3.798] end 3.490 [3.219, 3.783]
+PL-HN-cat round 1: start 3.938 [3.613, 4.192] end 3.525 [3.148, 3.800]
+PL-HN-cat round 2: start 3.469 [3.187, 3.628] end 3.457 [3.184, 3.622]
+PL-HN-cat round 3: start 3.481 [3.200, 3.728] end 3.479 [3.191, 3.726]
+PL-z round 1: start 3.883 [3.575, 4.102] end 3.525 [3.148, 3.800]
+PL-z round 2: start 3.462 [3.254, 3.638] end 3.452 [3.252, 3.619]
+PL-z round 3: start 3.465 [3.213, 3.728] end 3.450 [3.198, 3.645]
+
+== runtime (1 torch thread, 6 concurrent processes) ==
+PL-cat: training 3x1000 steps mean 15.5s [11.4, 22.0]; 3 decisions 1.0s
+PL-HN-cat: training 3x1000 steps mean 15.1s [11.0, 19.2]; 3 decisions 0.9s
+PL-z: training 3x1000 steps mean 13.8s [10.5, 16.5]; 3 decisions 0.3s
+job total mean 48.6s [41.7, 60.9]; wall = 3 slices x 6 processes (logs_run_part*.txt)

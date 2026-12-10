@@ -1,0 +1,3 @@
+last step in round 1 with |loss_PL - loss_HN| > 1e-3: median 11.0 max 27
+PL-cat vs PL-HN-cat T_adapt pseudo-label agreement (matched) r1/r2/r3: [np.float64(0.988), np.float64(0.96), np.float64(0.912)] n identical r1: 16
+final T_eval agreement PL-cat vs PL-HN-cat matched mean 0.909 n identical 6
