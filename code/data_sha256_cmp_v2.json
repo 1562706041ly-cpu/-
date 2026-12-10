@@ -1,0 +1,11 @@
+{
+ "note": "sha256 of the merged float16 split files (data_delivery/merge_cmp_v1.py output)",
+ "files": {
+  "cs_C1_folda_f16.npz": "25290b7d2d57a9e2d5d19c0b40018f37e66a3b9f0b5fe02e96d7f609bf585d70",
+  "cs_C1_foldb_f16.npz": "b36b06684235be1df156b269ae83e244551b1af909da5b0d9a9c3ab217a7cb4b",
+  "cs_C2_folda_f16.npz": "c5f4f311a44cbb304a1d83c97f6444f61a794b15f84537edc98a2863de0c2c69",
+  "cs_C2_foldb_f16.npz": "5801a68d0ffd68f860baa0feb2416984245e28c119e87643471138f43db4ebf1",
+  "cs_C3_folda_f16.npz": "2ecc60a42435dc6abe9f1b2a2fbcbcfc3fd973efd9bf1057e0f2066136416650",
+  "cs_C3_foldb_f16.npz": "de300df507c096e5b1f10a2a99b12f36ae95bef82bcf4c680f85959d76e11b64"
+ }
+}
