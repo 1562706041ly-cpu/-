@@ -1,0 +1,37 @@
+== means over available runs (T_eval) ==
+arm | n | acc_known | rec_unknown | H | acc_unknown_clu | nmi | n NaN clu
+v1 | 18 | 0.856 | 0.749 | 0.780 | 0.558 | 0.739 | 0
+v1_noTA | 18 | 0.709 | 0.608 | 0.617 | 0.516 | 0.633 | 0
+e0p | 18 | 0.003 | 0.985 | 0.006 | 0.697 | 0.282 | 0
+ovanet | 18 | 0.580 | 0.244 | 0.233 | 0.155 | 0.338 | 0
+mfcl | 18 | 0.092 | 0.760 | 0.139 | 0.522 | 0.509 | 0
+e0p_k3 | 18 | 0.003 | 0.985 | 0.006 | 0.775 | 0.373 | 0
+
+== comparisons: method v1 - X (split-level bootstrap 95 % CI, 6 splits, 10000, default_rng(0)) ==
+v1 - v1_noTA acc_known: +0.147 [+0.054, +0.243] pairs 18 splits 6 >0/=0/<0 12/6/0 per-split [0.307, 0.274, 0.022, 0.0, 0.08, 0.197] -> descriptive
+v1 - v1_noTA rec_unknown: +0.140 [+0.024, +0.270] pairs 18 splits 6 >0/=0/<0 10/0/8 per-split [0.31, 0.394, 0.092, 0.051, 0.037, -0.043] -> descriptive
+v1 - v1_noTA H: +0.163 [+0.073, +0.254] pairs 18 splits 6 >0/=0/<0 13/0/5 per-split [0.325, 0.327, 0.103, 0.033, 0.071, 0.115] -> method v1 better than v1_noTA
+v1 - v1_noTA acc_unknown_clu: +0.042 [-0.024, +0.129] pairs 18 splits 6 >0/=0/<0 11/0/7 per-split [0.22, 0.076, -0.048, -0.035, 0.083, -0.043] -> no difference
+v1 - v1_noTA nmi: +0.106 [+0.012, +0.209] pairs 18 splits 6 >0/=0/<0 13/0/5 per-split [0.284, 0.256, -0.002, -0.045, 0.054, 0.091] -> descriptive
+v1 - e0p acc_known: +0.853 [+0.747, +0.953] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.965, 0.712, 0.995, 0.998, 0.68, 0.765] -> descriptive
+v1 - e0p rec_unknown: -0.237 [-0.321, -0.150] pairs 18 splits 6 >0/=0/<0 0/0/18 per-split [-0.293, -0.114, -0.355, -0.359, -0.205, -0.095] -> descriptive
+v1 - e0p H: +0.773 [+0.750, +0.796] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.798, 0.774, 0.768, 0.759, 0.725, 0.815] -> method v1 better than e0p
+v1 - e0p acc_unknown_clu: -0.139 [-0.185, -0.090] pairs 18 splits 6 >0/=0/<0 1/0/17 per-split [-0.114, -0.208, -0.191, -0.196, -0.058, -0.069] -> e0p better than method v1
+v1 - e0p nmi: +0.457 [+0.418, +0.498] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.534, 0.498, 0.463, 0.381, 0.425, 0.443] -> descriptive
+v1 - ovanet acc_known: +0.276 [+0.147, +0.405] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.486, 0.497, 0.233, 0.053, 0.154, 0.232] -> descriptive
+v1 - ovanet rec_unknown: +0.505 [+0.321, +0.702] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.222, 0.318, 0.375, 0.471, 0.763, 0.88] -> descriptive
+v1 - ovanet H: +0.546 [+0.436, +0.674] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.367, 0.474, 0.44, 0.506, 0.68, 0.81] -> method v1 better than ovanet
+v1 - ovanet acc_unknown_clu: +0.403 [+0.262, +0.548] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.286, 0.197, 0.271, 0.346, 0.646, 0.67] -> method v1 better than ovanet
+v1 - ovanet nmi: +0.401 [+0.345, +0.455] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.429, 0.494, 0.41, 0.455, 0.303, 0.316] -> descriptive
+v1 - mfcl acc_known: +0.763 [+0.665, +0.869] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.768, 0.642, 0.921, 0.941, 0.607, 0.701] -> descriptive
+v1 - mfcl rec_unknown: -0.011 [-0.177, +0.174] pairs 18 splits 6 >0/=0/<0 9/0/9 per-split [-0.169, 0.105, -0.273, -0.2, 0.345, 0.125] -> descriptive
+v1 - mfcl H: +0.641 [+0.586, +0.683] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.517, 0.671, 0.656, 0.664, 0.626, 0.714] -> method v1 better than mfcl
+v1 - mfcl acc_unknown_clu: +0.036 [-0.097, +0.176] pairs 18 splits 6 >0/=0/<0 11/0/7 per-split [0.026, -0.025, -0.232, -0.019, 0.319, 0.148] -> no difference
+v1 - mfcl nmi: +0.230 [+0.176, +0.276] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.233, 0.275, 0.235, 0.309, 0.109, 0.218] -> descriptive
+v1 - e0p_k3 acc_known: +0.853 [+0.747, +0.953] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.965, 0.712, 0.995, 0.998, 0.68, 0.765] -> descriptive
+v1 - e0p_k3 rec_unknown: -0.237 [-0.321, -0.150] pairs 18 splits 6 >0/=0/<0 0/0/18 per-split [-0.293, -0.114, -0.355, -0.359, -0.205, -0.095] -> descriptive
+v1 - e0p_k3 H: +0.773 [+0.750, +0.796] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.798, 0.774, 0.768, 0.759, 0.725, 0.815] -> descriptive
+v1 - e0p_k3 acc_unknown_clu: -0.217 [-0.285, -0.138] pairs 18 splits 6 >0/=0/<0 1/0/17 per-split [-0.037, -0.344, -0.252, -0.268, -0.207, -0.195] -> descriptive
+v1 - e0p_k3 nmi: +0.367 [+0.302, +0.432] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.495, 0.437, 0.378, 0.346, 0.273, 0.269] -> descriptive
+
+missing / failed runs: {}
