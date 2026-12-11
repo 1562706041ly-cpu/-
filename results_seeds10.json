@@ -1,0 +1,2042 @@
+[
+ {
+  "split": "C1_folda",
+  "seed": 0,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7594627594627594,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7419430799862925,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G1": {
+   "acc_known": 0.7922437673130194,
+   "rec_unknown": 0.7480314960629921,
+   "H": 0.7695030941557982,
+   "acc_unknown_clu": 0.6456692913385826,
+   "nmi": 0.7474695337667829,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7480314960629921
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 1,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.4035433070866142,
+   "nmi": 0.6859699521378892,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.8956692913385826,
+   "H": 0.8216920912053833,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7890080361148581,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8956692913385826
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 2,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.8503937007874016,
+   "H": 0.9048504999339823,
+   "acc_unknown_clu": 0.7480314960629921,
+   "nmi": 0.8232816589639658,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.8503937007874016
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.8523622047244095,
+   "H": 0.9059636396336985,
+   "acc_unknown_clu": 0.7480314960629921,
+   "nmi": 0.8235567668022272,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.8523622047244095
+  },
+  "G1": {
+   "acc_known": 0.8199445983379502,
+   "rec_unknown": 0.8503937007874016,
+   "H": 0.8348916166100812,
+   "acc_unknown_clu": 0.7480314960629921,
+   "nmi": 0.7983585994183992,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8503937007874016
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 3,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.610236220472441,
+   "H": 0.7579462102689487,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7412179277108295,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.610236220472441
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.8956692913385826,
+   "H": 0.8216920912053833,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7890080361148581,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8956692913385826
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 4,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.610236220472441,
+   "H": 0.7481967621247433,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7111752111691697,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.610236220472441
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.8421927280483651,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7365432751662062,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  },
+  "G1": {
+   "acc_known": 0.8199445983379502,
+   "rec_unknown": 0.8503937007874016,
+   "H": 0.8348916166100812,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7765078185134322,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8503937007874016
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 5,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.7480314960629921,
+   "H": 0.753477197400605,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7184678440744825,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 6,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.4015748031496063,
+   "H": 0.5730337078651686,
+   "acc_unknown_clu": 0.4015748031496063,
+   "nmi": 0.7049306474181021,
+   "n_unknown_cat": 2,
+   "n_unknown_cat_used_eval": 2,
+   "acc_unknown_clu_m2o_diag": 0.4015748031496063
+  },
+  "G2": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.7524772563412327,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7218514193797376,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  },
+  "G1": {
+   "acc_known": 0.7922437673130194,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.7684601941816402,
+   "acc_unknown_clu": 0.639763779527559,
+   "nmi": 0.6955443663846373,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7421259842519685
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 7,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704235,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.610236220472441,
+   "H": 0.7481967621247433,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7111752111691697,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.610236220472441
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.7519685039370079,
+   "H": 0.7554692631381408,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7211159374934095,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.7519685039370079
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 8,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.8421927280483651,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7365432751662062,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.85456595264938,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7656869965178688,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.7460629921259843,
+   "H": 0.7524772563412327,
+   "acc_unknown_clu": 0.6437007874015748,
+   "nmi": 0.7216829009064829,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7460629921259843
+  }
+ },
+ {
+  "split": "C1_folda",
+  "seed": 9,
+  "H0": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.6122047244094488,
+   "H": 0.7496745095195173,
+   "acc_unknown_clu": 0.5078740157480315,
+   "nmi": 0.7119062868704236,
+   "n_unknown_cat": 3,
+   "n_unknown_cat_used_eval": 3,
+   "acc_unknown_clu_m2o_diag": 0.6122047244094488
+  },
+  "G2": {
+   "acc_known": 0.9667590027700831,
+   "rec_unknown": 0.610236220472441,
+   "H": 0.7481967621247433,
+   "acc_unknown_clu": 0.4035433070866142,
+   "nmi": 0.687474585454632,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.610236220472441
+  },
+  "G1": {
+   "acc_known": 0.7590027700831025,
+   "rec_unknown": 0.8956692913385826,
+   "H": 0.8216920912053833,
+   "acc_unknown_clu": 0.5393700787401575,
+   "nmi": 0.7603783021397644,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8937007874015748
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 0,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.67779632721202,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7586471415505355,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.8029085676149499,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 1,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7145242070116862,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7811172814857201,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7980953229627931,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 2,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 3,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 4,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.6160267111853088,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7183370096442784,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.8175983267082475,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 5,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7095158597662772,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7781150412631551,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7986104500190219,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 6,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7045075125208681,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7750935964944988,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7991688087160874,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 7,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7095158597662772,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7781150412631551,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7986104500190219,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 8,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659257,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C1_foldb",
+  "seed": 9,
+  "H0": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G2": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  },
+  "G1": {
+   "acc_known": 0.7161936560934892,
+   "rec_unknown": 0.8613989637305699,
+   "H": 0.7821137921628242,
+   "acc_unknown_clu": 0.5440414507772021,
+   "nmi": 0.7979331300659256,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8613989637305699
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 0,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9971988795518207,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.922967825018934,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8066146304784106,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8590225563909775
+  },
+  "G1": {
+   "acc_known": 0.7899159663865546,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.823021141669301,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7822756897331896,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 1,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.6334586466165414,
+   "H": 0.7652814391358865,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.6805596962672452,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6334586466165414
+  },
+  "G1": {
+   "acc_known": 0.7563025210084033,
+   "rec_unknown": 1.0,
+   "H": 0.8612440191387559,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8122812787520453,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 2,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.909547173403252,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7849650106411565,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8590225563909775
+  },
+  "G1": {
+   "acc_known": 0.7899159663865546,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.823021141669301,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7822756897331896,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 3,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.909547173403252,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7849650106411566,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8590225563909775
+  },
+  "G1": {
+   "acc_known": 0.7563025210084033,
+   "rec_unknown": 0.8571428571428571,
+   "H": 0.8035714285714285,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7629496304214712,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 4,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7666515453344115,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.6812443676801667,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G1": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.909547173403252,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7849650106411566,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8590225563909775
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 5,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.909547173403252,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7817387155423092,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  },
+  "G1": {
+   "acc_known": 0.7563025210084033,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.804396507045559,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7601770084319408,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 6,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6334586466165414,
+   "H": 0.7756041426927504,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.7057511972303439,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6334586466165414
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.8590225563909775,
+   "H": 0.9241658240647118,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8103439244218354,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8590225563909775
+  },
+  "G1": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.8571428571428571,
+   "H": 0.923076923076923,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8099174685414283,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 7,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G1": {
+   "acc_known": 0.7563025210084033,
+   "rec_unknown": 1.0,
+   "H": 0.8612440191387559,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8132847179337456,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 8,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.8571428571428571,
+   "H": 0.9084924292297564,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7845427745800181,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  },
+  "G1": {
+   "acc_known": 0.7899159663865546,
+   "rec_unknown": 0.8571428571428571,
+   "H": 0.8221574344023324,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.7850431020733182,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.8571428571428571
+  }
+ },
+ {
+  "split": "C2_folda",
+  "seed": 9,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7770114942528735,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.706435383182475,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G2": {
+   "acc_known": 0.9663865546218487,
+   "rec_unknown": 0.6353383458646616,
+   "H": 0.7666515453344115,
+   "acc_unknown_clu": 0.43609022556390975,
+   "nmi": 0.6812443676801667,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.6353383458646616
+  },
+  "G1": {
+   "acc_known": 0.7563025210084033,
+   "rec_unknown": 1.0,
+   "H": 0.8612440191387559,
+   "acc_unknown_clu": 0.6090225563909775,
+   "nmi": 0.8103080758137895,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.9981203007518797
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 0,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7973568281938326,
+   "H": 0.8872549019607843,
+   "acc_unknown_clu": 0.6211453744493393,
+   "nmi": 0.7718635757969353,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7973568281938326
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 1.0,
+   "H": 0.8938826466916354,
+   "acc_unknown_clu": 0.5825991189427313,
+   "nmi": 0.8330711187570936,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 1,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140292,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 1.0,
+   "H": 0.8938826466916354,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8331370054216091,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.8524229074889867,
+   "H": 0.8296838367173394,
+   "acc_unknown_clu": 0.4790748898678414,
+   "nmi": 0.7612644226925551,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8524229074889867
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 2,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140292,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.998898678414097,
+   "H": 0.8934423861377284,
+   "acc_unknown_clu": 0.5572687224669604,
+   "nmi": 0.8065403901925121,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.998898678414097
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 3,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7973568281938326,
+   "H": 0.8872549019607843,
+   "acc_unknown_clu": 0.6211453744493393,
+   "nmi": 0.7718635757969353,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7973568281938326
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 1.0,
+   "H": 0.8938826466916354,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8331370054216092,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 4,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140293,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.6531398237176822,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.8524229074889867,
+   "H": 0.8296838367173394,
+   "acc_unknown_clu": 0.4746696035242291,
+   "nmi": 0.7547184542292615,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8524229074889867
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 5,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7973568281938326,
+   "H": 0.8872549019607843,
+   "acc_unknown_clu": 0.6211453744493393,
+   "nmi": 0.7718635757969353,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7973568281938326
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  },
+  "G1": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 6,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140293,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7599118942731278,
+   "H": 0.8635794743429287,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.7597002065220634,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7599118942731278
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.8524229074889867,
+   "H": 0.8296838367173394,
+   "acc_unknown_clu": 0.4944933920704846,
+   "nmi": 0.7618156223890223,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8524229074889867
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 7,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140293,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.9063876651982379,
+   "H": 0.950895436164067,
+   "acc_unknown_clu": 0.5837004405286343,
+   "nmi": 0.8147622593860567,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9063876651982379
+  },
+  "G1": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.7588105726872246,
+   "H": 0.8628678772698809,
+   "acc_unknown_clu": 0.5825991189427313,
+   "nmi": 0.7567907286935601,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.7588105726872246
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 8,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140292,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.998898678414097,
+   "H": 0.8934423861377284,
+   "acc_unknown_clu": 0.5825991189427313,
+   "nmi": 0.830712943067009,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.998898678414097
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.998898678414097,
+   "H": 0.8934423861377284,
+   "acc_unknown_clu": 0.5825991189427313,
+   "nmi": 0.8307129430670089,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.998898678414097
+  }
+ },
+ {
+  "split": "C2_foldb",
+  "seed": 9,
+  "H0": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.538546255506608,
+   "H": 0.7000715819613457,
+   "acc_unknown_clu": 0.3623348017621145,
+   "nmi": 0.7220119983140293,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.538546255506608
+  },
+  "G2": {
+   "acc_known": 1.0,
+   "rec_unknown": 0.998898678414097,
+   "H": 0.9994490358126722,
+   "acc_unknown_clu": 0.5825991189427313,
+   "nmi": 0.8584689538526484,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.998898678414097
+  },
+  "G1": {
+   "acc_known": 0.8081264108352144,
+   "rec_unknown": 0.8524229074889867,
+   "H": 0.8296838367173394,
+   "acc_unknown_clu": 0.5803964757709251,
+   "nmi": 0.7726185740531661,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.8524229074889867
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 0,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 1.0,
+   "H": 0.7378277153558053,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.8016506614823969,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 1,
+  "H0": {
+   "acc_known": 0.6023738872403561,
+   "rec_unknown": 0.7575757575757576,
+   "H": 0.6711187516530018,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.6865224048369108,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7575757575757576
+  },
+  "G2": {
+   "acc_known": 0.3798219584569733,
+   "rec_unknown": 0.759469696969697,
+   "H": 0.5063905564791018,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.6374084690642764,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7575757575757576
+  },
+  "G1": {
+   "acc_known": 0.3798219584569733,
+   "rec_unknown": 0.9015151515151515,
+   "H": 0.5344655169388935,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7264953296822283,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.8996212121212122
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 2,
+  "H0": {
+   "acc_known": 0.6023738872403561,
+   "rec_unknown": 0.7575757575757576,
+   "H": 0.6711187516530018,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.6865224048369108,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7575757575757576
+  },
+  "G2": {
+   "acc_known": 0.6023738872403561,
+   "rec_unknown": 0.7575757575757576,
+   "H": 0.6711187516530018,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.6865224048369108,
+   "n_unknown_cat": 4,
+   "n_unknown_cat_used_eval": 4,
+   "acc_unknown_clu_m2o_diag": 0.7575757575757576
+  },
+  "G1": {
+   "acc_known": 0.3798219584569733,
+   "rec_unknown": 0.9015151515151515,
+   "H": 0.5344655169388935,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.762784203130265,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.9015151515151515
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 3,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8560606060606061,
+   "H": 0.8493429845571597,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7381590984491914,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G2": {
+   "acc_known": 0.7418397626112759,
+   "rec_unknown": 0.8560606060606061,
+   "H": 0.7948678268454298,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7189210679775442,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.6953564207155297,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7137803525670762,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 4,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8071216617210683,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8317621685112243,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7125933248865028,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 1.0,
+   "H": 0.7378277153558053,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.8005606372176284,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 5,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8071216617210683,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8317621685112243,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7125933248865028,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 1.0,
+   "H": 0.7378277153558053,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.8007009202445171,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.9981060606060606
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 6,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8560606060606061,
+   "H": 0.8493429845571597,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7381590984491914,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G2": {
+   "acc_known": 0.6201780415430267,
+   "rec_unknown": 0.8560606060606061,
+   "H": 0.7192739344287258,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7351845336569218,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G1": {
+   "acc_known": 0.6201780415430267,
+   "rec_unknown": 0.8541666666666666,
+   "H": 0.7186045536500482,
+   "acc_unknown_clu": 0.6553030303030303,
+   "nmi": 0.7310657229762171,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8541666666666666
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 7,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8071216617210683,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8317621685112243,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7125933248865028,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 1.0,
+   "H": 0.7378277153558053,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.8016506614823969,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 8,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8071216617210683,
+   "rec_unknown": 0.8560606060606061,
+   "H": 0.8308711225248361,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7120175191218964,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G1": {
+   "acc_known": 0.5875370919881305,
+   "rec_unknown": 1.0,
+   "H": 0.7401869158878503,
+   "acc_unknown_clu": 0.6553030303030303,
+   "nmi": 0.7206951182437166,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 0.9981060606060606
+  }
+ },
+ {
+  "split": "C3_folda",
+  "seed": 9,
+  "H0": {
+   "acc_known": 0.8427299703264095,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8502741124802966,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.738736598816129,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8579545454545454
+  },
+  "G2": {
+   "acc_known": 0.8071216617210683,
+   "rec_unknown": 0.8579545454545454,
+   "H": 0.8317621685112243,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7091158725376565,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.8560606060606061
+  },
+  "G1": {
+   "acc_known": 0.5845697329376854,
+   "rec_unknown": 1.0,
+   "H": 0.7378277153558053,
+   "acc_unknown_clu": 0.6571969696969697,
+   "nmi": 0.7986419248382008,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 0.9981060606060606
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 0,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 1.0,
+   "H": 0.7384196185286104,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7835663986829384,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 1,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 1.0,
+   "H": 0.7384196185286104,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7835663986829384,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 2,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G1": {
+   "acc_known": 0.5745140388768899,
+   "rec_unknown": 1.0,
+   "H": 0.729766803840878,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.774798606880022,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 3,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 1.0,
+   "H": 0.7384196185286104,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7835663986829384,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 4,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 0.9986702127659575,
+   "H": 0.7380567719240986,
+   "acc_unknown_clu": 0.6728723404255319,
+   "nmi": 0.7806467761422573,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.9986702127659575
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 5,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 1.0,
+   "H": 0.7384196185286104,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.781342139088683,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 6,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G1": {
+   "acc_known": 0.5831533477321814,
+   "rec_unknown": 1.0,
+   "H": 0.7366984993178717,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7448537928313428,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 7,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G1": {
+   "acc_known": 0.5853131749460043,
+   "rec_unknown": 0.9986702127659575,
+   "H": 0.7380567719240986,
+   "acc_unknown_clu": 0.6728723404255319,
+   "nmi": 0.7806467761422573,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 0.9986702127659575
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 8,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5831533477321814,
+   "rec_unknown": 1.0,
+   "H": 0.7366984993178717,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7811067419750695,
+   "n_unknown_cat": 7,
+   "n_unknown_cat_used_eval": 7,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ },
+ {
+  "split": "C3_foldb",
+  "seed": 9,
+  "H0": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 0.886968085106383,
+   "H": 0.8237238805064064,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.739303358270226,
+   "n_unknown_cat": 5,
+   "n_unknown_cat_used_eval": 5,
+   "acc_unknown_clu_m2o_diag": 0.886968085106383
+  },
+  "G2": {
+   "acc_known": 0.7688984881209503,
+   "rec_unknown": 1.0,
+   "H": 0.8693528693528693,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.8046655505110636,
+   "n_unknown_cat": 6,
+   "n_unknown_cat_used_eval": 6,
+   "acc_unknown_clu_m2o_diag": 1.0
+  },
+  "G1": {
+   "acc_known": 0.5334773218142549,
+   "rec_unknown": 1.0,
+   "H": 0.695774647887324,
+   "acc_unknown_clu": 0.6742021276595744,
+   "nmi": 0.7713697495087868,
+   "n_unknown_cat": 8,
+   "n_unknown_cat_used_eval": 8,
+   "acc_unknown_clu_m2o_diag": 1.0
+  }
+ }
+]
