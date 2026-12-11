@@ -1,0 +1,9 @@
+arm      n                 H        acc_known      rec_unknown  acc_unknown_clu              nmi           purity   H>=人工(同划分同种子)
+handcraft  18           0.780            0.856            0.749            0.558            0.739            0.970
+ep0       18           0.394            0.404            0.427            0.264            0.369            0.751   0/18
+pixels    18           0.308            0.273            0.641            0.557            0.714            0.958   0/18
+
+每划分 H (3 种子平均):
+handcraft C1_folda=0.801  C1_foldb=0.782  C2_folda=0.777  C2_foldb=0.762  C3_folda=0.731  C3_foldb=0.824
+ep0      C1_folda=0.465  C1_foldb=0.547  C2_folda=0.368  C2_foldb=0.477  C3_folda=0.294  C3_foldb=0.212
+pixels   C1_folda=0.572  C1_foldb=0.663  C2_folda=0.252  C2_foldb=0.220  C3_folda=0.137  C3_foldb=0.004
