@@ -1,0 +1,9 @@
+v1 | acc_known 0.553 | rec_unknown 0.241 | H 0.317 | acc_unknown_clu 0.181 | nmi 0.226 | n_unk 2.10
+  per split H P1_folda 0.311 P1_foldb 0.367 P2_folda 0.262 P2_foldb 0.327
+v2 | acc_known 0.595 | rec_unknown 0.309 | H 0.369 | acc_unknown_clu 0.217 | nmi 0.242 | n_unk 2.48
+  per split H P1_folda 0.321 P1_foldb 0.373 P2_folda 0.331 P2_foldb 0.452
+v2 - v1 acc_known: +0.042 [-0.054, +0.137] 24/0/16
+v2 - v1 rec_unknown: +0.069 [+0.028, +0.118] 25/13/2
+v2 - v1 H: +0.052 [+0.008, +0.097] 30/0/10
+v2 - v1 acc_unknown_clu: +0.036 [+0.021, +0.048] 22/14/4
+v2 - v1 nmi: +0.016 [-0.008, +0.037] 24/0/16
