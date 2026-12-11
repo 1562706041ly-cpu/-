@@ -1,0 +1,17 @@
+表示       规则  H      未知聚类准确率  NMI    组数分布(真实=3)            混合组/运行
+handcraft  R0   0.780  0.558           0.739  {3: 2, 4: 5, 5: 8, 8: 3}     0.00
+handcraft  A    0.780  0.650           0.725  {3: 18}                      0.67
+handcraft  B    0.780  0.621           0.708  {2: 9, 3: 7, 4: 2}           1.06
+handcraft  未知簇数(合并前)分布 {4: 6, 5: 8, 6: 1, 8: 3}
+S3-G2      R0   0.817  0.594           0.763  {3: 1, 4: 4, 5: 4, 6: 5, 8: 4} 0.00
+S3-G2      A    0.817  0.719           0.751  {3: 18}                      0.78
+S3-G2      B    0.817  0.688           0.742  {2: 8, 3: 7, 4: 3}           0.94
+S3-G2      未知簇数(合并前)分布 {4: 4, 5: 5, 6: 5, 8: 4}
+
+每划分未知聚类准确率 (3 种子平均):
+handcraft  R0  C1_folda=0.588  C1_foldb=0.544  C2_folda=0.436  C2_foldb=0.449  C3_folda=0.657  C3_foldb=0.674
+handcraft  A   C1_folda=0.588  C1_foldb=0.793  C2_folda=0.434  C2_foldb=0.547  C3_folda=0.723  C3_foldb=0.816
+handcraft  B   C1_folda=0.588  C1_foldb=0.793  C2_folda=0.383  C2_foldb=0.527  C3_folda=0.758  C3_foldb=0.674
+S3-G2      R0  C1_folda=0.553  C1_foldb=0.544  C2_folda=0.551  C2_foldb=0.584  C3_folda=0.657  C3_foldb=0.674
+S3-G2      A   C1_folda=0.588  C1_foldb=0.793  C2_folda=0.650  C2_foldb=0.789  C3_folda=0.723  C3_foldb=0.769
+S3-G2      B   C1_folda=0.543  C1_foldb=0.793  C2_folda=0.623  C2_foldb=0.730  C3_folda=0.758  C3_foldb=0.680

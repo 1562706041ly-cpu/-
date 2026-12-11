@@ -1,0 +1,1730 @@
+[
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C1_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C1_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8503937007874016,
+    "H": 0.9048504999339823,
+    "acc_unknown_clu": 0.7480314960629921,
+    "nmi": 0.8232816589639658,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8503937007874016
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8503937007874016,
+    "H": 0.9048504999339823,
+    "acc_unknown_clu": 0.7480314960629921,
+    "nmi": 0.7774794476327096,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7480314960629921
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8503937007874016,
+    "H": 0.9048504999339823,
+    "acc_unknown_clu": 0.7480314960629921,
+    "nmi": 0.8232816589639658,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8503937007874016
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 6,
+  "rep": "handcraft",
+  "split": "C1_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659257,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "handcraft",
+  "split": "C1_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659256,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "handcraft",
+  "split": "C1_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659256,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "handcraft",
+  "split": "C1_foldb",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.43609022556390975,
+    "nmi": 0.706435383182475,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.6353383458646616
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.4342105263157895,
+    "nmi": 0.6447577838016854,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.4342105263157895
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.38345864661654133,
+    "nmi": 0.6170255673036203,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.38345864661654133
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C2_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.43609022556390975,
+    "nmi": 0.706435383182475,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.6353383458646616
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.4342105263157895,
+    "nmi": 0.6447577838016854,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.4342105263157895
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.38345864661654133,
+    "nmi": 0.6170255673036203,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.38345864661654133
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C2_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.43609022556390975,
+    "nmi": 0.706435383182475,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.6353383458646616
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.4342105263157895,
+    "nmi": 0.6447577838016854,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.4342105263157895
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6353383458646616,
+    "H": 0.7770114942528735,
+    "acc_unknown_clu": 0.38345864661654133,
+    "nmi": 0.6170255673036203,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.38345864661654133
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C2_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.7973568281938326,
+    "H": 0.8872549019607843,
+    "acc_unknown_clu": 0.6211453744493393,
+    "nmi": 0.7718635757969353,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.7973568281938326
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.7973568281938326,
+    "H": 0.8872549019607843,
+    "acc_unknown_clu": 0.6795154185022027,
+    "nmi": 0.747628985828714,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6795154185022027
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.7973568281938326,
+    "H": 0.8872549019607843,
+    "acc_unknown_clu": 0.6211453744493393,
+    "nmi": 0.6995433167011107,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6211453744493393
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C2_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.3623348017621145,
+    "nmi": 0.7220119983140292,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.538546255506608
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.4801762114537445,
+    "nmi": 0.7606653955304926,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.538546255506608
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.4801762114537445,
+    "nmi": 0.7094518263726042,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.4801762114537445
+   },
+   "n_groups": 2,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C2_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.3623348017621145,
+    "nmi": 0.7220119983140292,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.538546255506608
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.4801762114537445,
+    "nmi": 0.7606653955304926,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.538546255506608
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.538546255506608,
+    "H": 0.7000715819613457,
+    "acc_unknown_clu": 0.4801762114537445,
+    "nmi": 0.7094518263726042,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.4801762114537445
+   },
+   "n_groups": 2,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C2_foldb",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.738736598816129,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.8579545454545454
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.6553030303030303,
+    "nmi": 0.6810207419340885,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6553030303030303
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.7650417086129432,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8579545454545454
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C3_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.6865224048369108,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C3_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.6865224048369108,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "handcraft",
+  "split": "C3_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.739303358270226,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.886968085106383
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.8164893617021277,
+    "nmi": 0.728215965893163,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.8164893617021277
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.6589837658083378,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6742021276595744
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C3_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.739303358270226,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.886968085106383
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.8164893617021277,
+    "nmi": 0.728215965893163,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.8164893617021277
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.6589837658083378,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6742021276595744
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C3_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.739303358270226,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.886968085106383
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.8164893617021277,
+    "nmi": 0.728215965893163,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.8164893617021277
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.6589837658083378,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6742021276595744
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "handcraft",
+  "split": "C3_foldb",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7594627594627594,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7419430799862925,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7594627594627594,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7419430799862925,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7594627594627594,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7419430799862925,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "S3-G2",
+  "split": "C1_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.4035433070866142,
+    "nmi": 0.6859699521378892,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.6122047244094488,
+    "H": 0.7496745095195173,
+    "acc_unknown_clu": 0.5078740157480315,
+    "nmi": 0.7119062868704236,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "S3-G2",
+  "split": "C1_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8523622047244095,
+    "H": 0.9059636396336985,
+    "acc_unknown_clu": 0.7480314960629921,
+    "nmi": 0.8235567668022272,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8523622047244095
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8523622047244095,
+    "H": 0.9059636396336985,
+    "acc_unknown_clu": 0.7480314960629921,
+    "nmi": 0.7772483121878755,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7480314960629921
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9667590027700831,
+    "rec_unknown": 0.8523622047244095,
+    "H": 0.9059636396336985,
+    "acc_unknown_clu": 0.6122047244094488,
+    "nmi": 0.7671412012568397,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6122047244094488
+   },
+   "n_groups": 2,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 5,
+  "rep": "S3-G2",
+  "split": "C1_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659257,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "S3-G2",
+  "split": "C1_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659256,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "S3-G2",
+  "split": "C1_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.5440414507772021,
+    "nmi": 0.7979331300659257,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 0.8613989637305699
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7161936560934892,
+    "rec_unknown": 0.8613989637305699,
+    "H": 0.7821137921628242,
+    "acc_unknown_clu": 0.7927461139896373,
+    "nmi": 0.7863707410196309,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7927461139896373
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 8,
+  "rep": "S3-G2",
+  "split": "C1_foldb",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9971988795518207,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.922967825018934,
+    "acc_unknown_clu": 0.6090225563909775,
+    "nmi": 0.8066146304784106,
+    "n_unknown_cat": 6,
+    "n_unknown_cat_used_eval": 6,
+    "acc_unknown_clu_m2o_diag": 0.8590225563909775
+   },
+   "n_groups": 6,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9971988795518207,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.922967825018934,
+    "acc_unknown_clu": 0.7593984962406015,
+    "nmi": 0.8055974417466393,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7593984962406015
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9971988795518207,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.922967825018934,
+    "acc_unknown_clu": 0.7593984962406015,
+    "nmi": 0.8530478708290851,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8590225563909775
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 6,
+  "rep": "S3-G2",
+  "split": "C2_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.6334586466165414,
+    "H": 0.7652814391358865,
+    "acc_unknown_clu": 0.43609022556390975,
+    "nmi": 0.6805596962672452,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.6334586466165414
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.6334586466165414,
+    "H": 0.7652814391358865,
+    "acc_unknown_clu": 0.4323308270676692,
+    "nmi": 0.6104120592882755,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.4323308270676692
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.6334586466165414,
+    "H": 0.7652814391358865,
+    "acc_unknown_clu": 0.34962406015037595,
+    "nmi": 0.6117247067014093,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.34962406015037595
+   },
+   "n_groups": 2,
+   "n_mixed": 1
+  },
+  "m_unknown_clusters": 5,
+  "rep": "S3-G2",
+  "split": "C2_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.909547173403252,
+    "acc_unknown_clu": 0.6090225563909775,
+    "nmi": 0.7849650106411565,
+    "n_unknown_cat": 6,
+    "n_unknown_cat_used_eval": 6,
+    "acc_unknown_clu_m2o_diag": 0.8590225563909775
+   },
+   "n_groups": 6,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.909547173403252,
+    "acc_unknown_clu": 0.7593984962406015,
+    "nmi": 0.7797900499168917,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7593984962406015
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.9663865546218487,
+    "rec_unknown": 0.8590225563909775,
+    "H": 0.909547173403252,
+    "acc_unknown_clu": 0.7593984962406015,
+    "nmi": 0.8281579921946877,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8590225563909775
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 6,
+  "rep": "S3-G2",
+  "split": "C2_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.5837004405286343,
+    "nmi": 0.8147622593860567,
+    "n_unknown_cat": 6,
+    "n_unknown_cat_used_eval": 6,
+    "acc_unknown_clu_m2o_diag": 0.9063876651982379
+   },
+   "n_groups": 6,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.788546255506608,
+    "nmi": 0.8299613833815949,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.788546255506608
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.7301762114537445,
+    "nmi": 0.7844200250785623,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.7301762114537445
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 6,
+  "rep": "S3-G2",
+  "split": "C2_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.8081264108352144,
+    "rec_unknown": 1.0,
+    "H": 0.8938826466916354,
+    "acc_unknown_clu": 0.5837004405286343,
+    "nmi": 0.8331370054216091,
+    "n_unknown_cat": 8,
+    "n_unknown_cat_used_eval": 8,
+    "acc_unknown_clu_m2o_diag": 1.0
+   },
+   "n_groups": 8,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.8081264108352144,
+    "rec_unknown": 1.0,
+    "H": 0.8938826466916354,
+    "acc_unknown_clu": 0.788546255506608,
+    "nmi": 0.7778133479576063,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.788546255506608
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.8081264108352144,
+    "rec_unknown": 1.0,
+    "H": 0.8938826466916354,
+    "acc_unknown_clu": 0.7301762114537445,
+    "nmi": 0.7287677372366244,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.7301762114537445
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 8,
+  "rep": "S3-G2",
+  "split": "C2_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.5837004405286343,
+    "nmi": 0.8147622593860567,
+    "n_unknown_cat": 6,
+    "n_unknown_cat_used_eval": 6,
+    "acc_unknown_clu_m2o_diag": 0.9063876651982379
+   },
+   "n_groups": 6,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.788546255506608,
+    "nmi": 0.8299613833815949,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.788546255506608
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 1.0,
+    "rec_unknown": 0.9063876651982379,
+    "H": 0.950895436164067,
+    "acc_unknown_clu": 0.7301762114537445,
+    "nmi": 0.7844200250785623,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.7301762114537445
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 6,
+  "rep": "S3-G2",
+  "split": "C2_foldb",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.738736598816129,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.8579545454545454
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.6553030303030303,
+    "nmi": 0.6810207419340885,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.6553030303030303
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.8427299703264095,
+    "rec_unknown": 0.8579545454545454,
+    "H": 0.8502741124802966,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.7650417086129432,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.8579545454545454
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 5,
+  "rep": "S3-G2",
+  "split": "C3_folda",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.3798219584569733,
+    "rec_unknown": 0.759469696969697,
+    "H": 0.5063905564791018,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.6374084690642764,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.3798219584569733,
+    "rec_unknown": 0.759469696969697,
+    "H": 0.5063905564791018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.6576048732896155,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.3798219584569733,
+    "rec_unknown": 0.759469696969697,
+    "H": 0.5063905564791018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.6576048732896155,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "S3-G2",
+  "split": "C3_folda",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.6571969696969697,
+    "nmi": 0.6865224048369108,
+    "n_unknown_cat": 4,
+    "n_unknown_cat_used_eval": 4,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 4,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.6023738872403561,
+    "rec_unknown": 0.7575757575757576,
+    "H": 0.6711187516530018,
+    "acc_unknown_clu": 0.7575757575757576,
+    "nmi": 0.710103940621256,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7575757575757576
+   },
+   "n_groups": 3,
+   "n_mixed": 0
+  },
+  "m_unknown_clusters": 4,
+  "rep": "S3-G2",
+  "split": "C3_folda",
+  "seed": 2
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.739303358270226,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.886968085106383
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.7446808510638298,
+    "nmi": 0.7159896016096701,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7446808510638298
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.6589837658083378,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6742021276595744
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "S3-G2",
+  "split": "C3_foldb",
+  "seed": 0
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 1.0,
+    "H": 0.8693528693528693,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.8046655505110636,
+    "n_unknown_cat": 6,
+    "n_unknown_cat_used_eval": 6,
+    "acc_unknown_clu_m2o_diag": 1.0
+   },
+   "n_groups": 6,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 1.0,
+    "H": 0.8693528693528693,
+    "acc_unknown_clu": 0.7446808510638298,
+    "nmi": 0.7955436920086618,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.7632978723404256
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 1.0,
+    "H": 0.8693528693528693,
+    "acc_unknown_clu": 0.6928191489361702,
+    "nmi": 0.7423784569484806,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6928191489361702
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 6,
+  "rep": "S3-G2",
+  "split": "C3_foldb",
+  "seed": 1
+ },
+ {
+  "R0": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.739303358270226,
+    "n_unknown_cat": 5,
+    "n_unknown_cat_used_eval": 5,
+    "acc_unknown_clu_m2o_diag": 0.886968085106383
+   },
+   "n_groups": 5,
+   "n_mixed": 0
+  },
+  "A": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.8164893617021277,
+    "nmi": 0.728215965893163,
+    "n_unknown_cat": 3,
+    "n_unknown_cat_used_eval": 3,
+    "acc_unknown_clu_m2o_diag": 0.8164893617021277
+   },
+   "n_groups": 3,
+   "n_mixed": 1
+  },
+  "B": {
+   "eval": {
+    "acc_known": 0.7688984881209503,
+    "rec_unknown": 0.886968085106383,
+    "H": 0.8237238805064064,
+    "acc_unknown_clu": 0.6742021276595744,
+    "nmi": 0.6589837658083378,
+    "n_unknown_cat": 2,
+    "n_unknown_cat_used_eval": 2,
+    "acc_unknown_clu_m2o_diag": 0.6742021276595744
+   },
+   "n_groups": 2,
+   "n_mixed": 2
+  },
+  "m_unknown_clusters": 5,
+  "rep": "S3-G2",
+  "split": "C3_foldb",
+  "seed": 2
+ }
+]
