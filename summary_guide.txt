@@ -1,0 +1,12 @@
+arm                 H        acc_known      rec_unknown  acc_unknown_clu              nmi   H>=H0
+H0              0.780            0.856            0.749            0.558            0.739
+G1              0.798            0.858            0.771            0.572            0.742   16/18
+G2              0.794            0.850            0.771            0.580            0.739   15/18
+
+每划分 H (3 种子平均):
+H0    C1_folda=0.801  C1_foldb=0.782  C2_folda=0.777  C2_foldb=0.762  C3_folda=0.731  C3_foldb=0.824
+G1    C1_folda=0.801  C1_foldb=0.782  C2_folda=0.773  C2_foldb=0.859  C3_folda=0.746  C3_foldb=0.824
+G2    C1_folda=0.802  C1_foldb=0.782  C2_folda=0.770  C2_foldb=0.859  C3_folda=0.725  C3_foldb=0.824
+
+能量距离比 (seed0, 诊断): 人工 1.61  G1 3.68
+伪标签质量 (诊断): 已知伪标签正确率 0.624, 未知伪标签中真未知 0.959
