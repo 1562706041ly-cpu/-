@@ -1,0 +1,109 @@
+== means over available runs (T_eval) ==
+arm | n | acc_known | rec_unknown | H | acc_unknown_clu | nmi | mean n_unknown_cat | n NaN clu
+v1 | 18 | 0.856 | 0.749 | 0.780 | 0.558 | 0.739 | 5.00 | 0
+v2 | 18 | 0.805 | 0.840 | 0.801 | 0.605 | 0.766 | 5.44 | 0
+osbp | 18 | 0.664 | 0.064 | 0.074 | 0.044 | 0.286 | 3.00 | 3
+dann | 18 | 0.690 | 0.074 | 0.131 | 0.040 | 0.308 | 3.00 | 0
+dcc | 18 | 0.643 | 0.141 | 0.193 | 0.127 | 0.445 | 1.00 | 0
+placlm | 18 | 0.271 | 0.618 | 0.287 | 0.374 | 0.414 | 3.00 | 0
+dcc_k3 | 18 | 0.643 | 0.141 | 0.193 | 0.111 | 0.441 | 3.00 | 3
+e0p | 18 | 0.003 | 0.985 | 0.006 | 0.697 | 0.282 | 3.00 | 0
+ovanet | 18 | 0.580 | 0.244 | 0.233 | 0.155 | 0.338 | 3.00 | 0
+mfcl | 18 | 0.092 | 0.760 | 0.139 | 0.522 | 0.509 | 3.00 | 0
+
+== per split H (mean of 3 seeds) ==
+arm | C1_folda | C1_foldb | C2_folda | C2_foldb | C3_folda | C3_foldb
+v1 | 0.801 | 0.782 | 0.777 | 0.762 | 0.731 | 0.824
+v2 | 0.700 | 0.875 | 0.910 | 0.951 | 0.643 | 0.724
+osbp | 0.035 | 0.165 | 0.035 | 0.023 | 0.155 | 0.030
+dann | 0.048 | 0.123 | 0.204 | 0.197 | 0.124 | 0.089
+dcc | 0.269 | 0.150 | 0.113 | 0.371 | 0.098 | 0.158
+placlm | 0.400 | 0.253 | 0.354 | 0.041 | 0.274 | 0.403
+dcc_k3 | 0.269 | 0.150 | 0.113 | 0.371 | 0.098 | 0.158
+e0p | 0.004 | 0.008 | 0.009 | 0.003 | 0.006 | 0.009
+ovanet | 0.435 | 0.308 | 0.337 | 0.256 | 0.050 | 0.014
+mfcl | 0.285 | 0.111 | 0.121 | 0.099 | 0.105 | 0.109
+
+== comparisons A - X (split-level bootstrap 95 % CI, 6 splits, 10000, default_rng(0)) ==
+v1 - osbp acc_known: +0.192 [+0.127, +0.253] pairs 18 splits 6 >0/=0/<0 16/0/2 per-split [0.175, 0.063, 0.302, 0.138, 0.213, 0.263] -> descriptive
+v1 - osbp rec_unknown: +0.685 [+0.619, +0.770] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.673, 0.736, 0.617, 0.613, 0.6, 0.871] -> descriptive
+v1 - osbp H: +0.706 [+0.638, +0.767] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.766, 0.617, 0.742, 0.739, 0.576, 0.794] -> v1 better than osbp
+v1 - osbp acc_unknown_clu: +0.507 [+0.452, +0.570] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.572, 0.489, 0.425, 0.442, 0.484, 0.632] -> v1 better than osbp
+v1 - osbp nmi: +0.474 [+0.415, +0.540] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.417, 0.552, 0.396, 0.405, 0.472, 0.603] -> descriptive
+v1 - dann acc_known: +0.166 [+0.063, +0.253] pairs 18 splits 6 >0/=0/<0 14/0/4 per-split [0.3, -0.044, 0.123, 0.259, 0.098, 0.26] -> descriptive
+v1 - dann rec_unknown: +0.674 [+0.572, +0.773] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.666, 0.794, 0.518, 0.509, 0.721, 0.837] -> descriptive
+v1 - dann H: +0.649 [+0.591, +0.710] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.753, 0.659, 0.573, 0.565, 0.607, 0.734] -> v1 better than dann
+v1 - dann acc_unknown_clu: +0.518 [+0.430, +0.599] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.572, 0.497, 0.373, 0.394, 0.622, 0.649] -> v1 better than dann
+v1 - dann nmi: +0.431 [+0.389, +0.468] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.468, 0.447, 0.35, 0.484, 0.377, 0.46] -> descriptive
+v1 - dcc acc_known: +0.213 [+0.115, +0.293] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.301, -0.016, 0.217, 0.193, 0.241, 0.341] -> descriptive
+v1 - dcc rec_unknown: +0.608 [+0.472, +0.733] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.428, 0.77, 0.575, 0.368, 0.727, 0.778] -> descriptive
+v1 - dcc H: +0.587 [+0.501, +0.654] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.533, 0.632, 0.664, 0.392, 0.633, 0.666] -> v1 better than dcc
+v1 - dcc acc_unknown_clu: +0.431 [+0.320, +0.530] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.405, 0.454, 0.375, 0.192, 0.593, 0.566] -> v1 better than dcc
+v1 - dcc nmi: +0.294 [+0.237, +0.347] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.308, 0.407, 0.186, 0.245, 0.308, 0.309] -> descriptive
+v1 - placlm acc_known: +0.584 [+0.454, +0.759] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.631, 0.462, 0.61, 0.965, 0.444, 0.396] -> descriptive
+v1 - placlm rec_unknown: +0.131 [+0.006, +0.274] pairs 18 splits 6 >0/=0/<0 10/0/8 per-split [-0.033, 0.29, 0.038, 0.099, -0.017, 0.409] -> descriptive
+v1 - placlm H: +0.492 [+0.421, +0.592] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.402, 0.529, 0.423, 0.721, 0.457, 0.421] -> v1 better than placlm
+v1 - placlm acc_unknown_clu: +0.184 [+0.105, +0.302] pairs 18 splits 6 >0/=0/<0 15/0/3 per-split [0.131, 0.125, 0.062, 0.127, 0.206, 0.452] -> v1 better than placlm
+v1 - placlm nmi: +0.326 [+0.292, +0.359] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.382, 0.31, 0.378, 0.271, 0.289, 0.324] -> descriptive
+v1 - dcc_k3 acc_known: +0.213 [+0.115, +0.293] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.301, -0.016, 0.217, 0.193, 0.241, 0.341] -> descriptive
+v1 - dcc_k3 rec_unknown: +0.608 [+0.472, +0.733] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.428, 0.77, 0.575, 0.368, 0.727, 0.778] -> descriptive
+v1 - dcc_k3 H: +0.587 [+0.501, +0.654] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.533, 0.632, 0.664, 0.392, 0.633, 0.666] -> descriptive
+v1 - dcc_k3 acc_unknown_clu: +0.429 [+0.315, +0.543] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.284, 0.461, 0.402, 0.23, 0.624, 0.574] -> descriptive
+v1 - dcc_k3 nmi: +0.297 [+0.239, +0.358] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.269, 0.432, 0.186, 0.263, 0.314, 0.318] -> descriptive
+v1 - e0p acc_known: +0.853 [+0.747, +0.953] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.965, 0.712, 0.995, 0.998, 0.68, 0.765] -> descriptive
+v1 - e0p rec_unknown: -0.237 [-0.321, -0.150] pairs 18 splits 6 >0/=0/<0 0/0/18 per-split [-0.293, -0.114, -0.355, -0.359, -0.205, -0.095] -> descriptive
+v1 - e0p H: +0.773 [+0.750, +0.796] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.798, 0.774, 0.768, 0.759, 0.725, 0.815] -> descriptive
+v1 - e0p acc_unknown_clu: -0.139 [-0.185, -0.090] pairs 18 splits 6 >0/=0/<0 1/0/17 per-split [-0.114, -0.208, -0.191, -0.196, -0.058, -0.069] -> descriptive
+v1 - e0p nmi: +0.457 [+0.418, +0.498] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.534, 0.498, 0.463, 0.381, 0.425, 0.443] -> descriptive
+v1 - ovanet acc_known: +0.276 [+0.147, +0.405] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.486, 0.497, 0.233, 0.053, 0.154, 0.232] -> descriptive
+v1 - ovanet rec_unknown: +0.505 [+0.321, +0.702] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.222, 0.318, 0.375, 0.471, 0.763, 0.88] -> descriptive
+v1 - ovanet H: +0.546 [+0.436, +0.674] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.367, 0.474, 0.44, 0.506, 0.68, 0.81] -> descriptive
+v1 - ovanet acc_unknown_clu: +0.403 [+0.262, +0.548] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.286, 0.197, 0.271, 0.346, 0.646, 0.67] -> descriptive
+v1 - ovanet nmi: +0.401 [+0.345, +0.455] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.429, 0.494, 0.41, 0.455, 0.303, 0.316] -> descriptive
+v1 - mfcl acc_known: +0.763 [+0.665, +0.869] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.768, 0.642, 0.921, 0.941, 0.607, 0.701] -> descriptive
+v1 - mfcl rec_unknown: -0.011 [-0.177, +0.174] pairs 18 splits 6 >0/=0/<0 9/0/9 per-split [-0.169, 0.105, -0.273, -0.2, 0.345, 0.125] -> descriptive
+v1 - mfcl H: +0.641 [+0.586, +0.683] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.517, 0.671, 0.656, 0.664, 0.626, 0.714] -> descriptive
+v1 - mfcl acc_unknown_clu: +0.036 [-0.097, +0.176] pairs 18 splits 6 >0/=0/<0 11/0/7 per-split [0.026, -0.025, -0.232, -0.019, 0.319, 0.148] -> descriptive
+v1 - mfcl nmi: +0.230 [+0.176, +0.276] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.233, 0.275, 0.235, 0.309, 0.109, 0.218] -> descriptive
+v2 - osbp acc_known: +0.141 [+0.078, +0.207] pairs 18 splits 6 >0/=0/<0 16/0/2 per-split [0.007, 0.201, 0.268, 0.138, 0.129, 0.106] -> descriptive
+v2 - osbp rec_unknown: +0.777 [+0.688, +0.855] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.674, 0.782, 0.841, 0.894, 0.6, 0.871] -> descriptive
+v2 - osbp H: +0.727 [+0.616, +0.839] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.665, 0.71, 0.874, 0.928, 0.489, 0.694] -> v2 better than osbp
+v2 - osbp acc_unknown_clu: +0.554 [+0.512, +0.596] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.537, 0.496, 0.598, 0.577, 0.483, 0.632] -> v2 better than osbp
+v2 - osbp nmi: +0.501 [+0.445, +0.563] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.384, 0.574, 0.473, 0.48, 0.478, 0.617] -> descriptive
+v2 - dann acc_known: +0.115 [+0.061, +0.182] pairs 18 splits 6 >0/=0/<0 15/0/3 per-split [0.133, 0.094, 0.09, 0.259, 0.014, 0.102] -> descriptive
+v2 - dann rec_unknown: +0.766 [+0.715, +0.814] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.667, 0.84, 0.742, 0.79, 0.721, 0.837] -> descriptive
+v2 - dann H: +0.670 [+0.600, +0.728] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.652, 0.752, 0.706, 0.754, 0.52, 0.634] -> v2 better than dann
+v2 - dann acc_unknown_clu: +0.564 [+0.525, +0.607] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.537, 0.503, 0.546, 0.529, 0.621, 0.649] -> v2 better than dann
+v2 - dann nmi: +0.458 [+0.416, +0.504] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.436, 0.468, 0.427, 0.559, 0.381, 0.474] -> descriptive
+v2 - dcc acc_known: +0.162 [+0.140, +0.182] pairs 18 splits 6 >0/=0/<0 14/0/4 per-split [0.134, 0.122, 0.183, 0.193, 0.157, 0.184] -> descriptive
+v2 - dcc rec_unknown: +0.700 [+0.585, +0.789] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.428, 0.816, 0.798, 0.649, 0.727, 0.778] -> descriptive
+v2 - dcc H: +0.608 [+0.517, +0.707] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.432, 0.725, 0.797, 0.58, 0.545, 0.566] -> v2 better than dcc
+v2 - dcc acc_unknown_clu: +0.478 [+0.393, +0.555] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.37, 0.461, 0.548, 0.327, 0.593, 0.566] -> v2 better than dcc
+v2 - dcc nmi: +0.320 [+0.283, +0.367] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.275, 0.429, 0.263, 0.32, 0.313, 0.323] -> descriptive
+v2 - placlm acc_known: +0.534 [+0.371, +0.737] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.464, 0.6, 0.576, 0.965, 0.36, 0.238] -> descriptive
+v2 - placlm rec_unknown: +0.223 [+0.080, +0.360] pairs 18 splits 6 >0/=0/<0 13/0/5 per-split [-0.033, 0.336, 0.262, 0.38, -0.017, 0.409] -> descriptive
+v2 - placlm H: +0.513 [+0.361, +0.704] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.301, 0.623, 0.555, 0.909, 0.37, 0.321] -> v2 better than placlm
+v2 - placlm acc_unknown_clu: +0.230 [+0.149, +0.329] pairs 18 splits 6 >0/=0/<0 15/0/3 per-split [0.096, 0.132, 0.235, 0.261, 0.205, 0.452] -> v2 better than placlm
+v2 - placlm nmi: +0.352 [+0.319, +0.398] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.35, 0.331, 0.455, 0.346, 0.294, 0.338] -> descriptive
+v2 - dcc_k3 acc_known: +0.162 [+0.140, +0.182] pairs 18 splits 6 >0/=0/<0 14/0/4 per-split [0.134, 0.122, 0.183, 0.193, 0.157, 0.184] -> descriptive
+v2 - dcc_k3 rec_unknown: +0.700 [+0.585, +0.789] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.428, 0.816, 0.798, 0.649, 0.727, 0.778] -> descriptive
+v2 - dcc_k3 H: +0.608 [+0.517, +0.707] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.432, 0.725, 0.797, 0.58, 0.545, 0.566] -> descriptive
+v2 - dcc_k3 acc_unknown_clu: +0.481 [+0.376, +0.572] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.284, 0.461, 0.575, 0.365, 0.624, 0.574] -> descriptive
+v2 - dcc_k3 nmi: +0.326 [+0.285, +0.375] pairs 15 splits 6 >0/=0/<0 15/0/0 per-split [0.269, 0.438, 0.262, 0.338, 0.318, 0.332] -> descriptive
+v2 - e0p acc_known: +0.802 [+0.675, +0.925] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.798, 0.85, 0.962, 0.998, 0.595, 0.607] -> descriptive
+v2 - e0p rec_unknown: -0.145 [-0.214, -0.088] pairs 18 splits 6 >0/=0/<0 1/0/17 per-split [-0.293, -0.068, -0.132, -0.077, -0.205, -0.095] -> descriptive
+v2 - e0p H: +0.794 [+0.704, +0.885] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.697, 0.868, 0.9, 0.948, 0.638, 0.715] -> descriptive
+v2 - e0p acc_unknown_clu: -0.093 [-0.147, -0.047] pairs 18 splits 6 >0/=0/<0 0/0/18 per-split [-0.149, -0.201, -0.018, -0.061, -0.059, -0.069] -> descriptive
+v2 - e0p nmi: +0.484 [+0.453, +0.516] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.502, 0.519, 0.539, 0.457, 0.429, 0.457] -> descriptive
+v2 - ovanet acc_known: +0.225 [+0.087, +0.404] pairs 18 splits 6 >0/=0/<0 16/0/2 per-split [0.319, 0.635, 0.2, 0.053, 0.07, 0.074] -> descriptive
+v2 - ovanet rec_unknown: +0.597 [+0.399, +0.773] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.223, 0.364, 0.599, 0.752, 0.763, 0.88] -> descriptive
+v2 - ovanet H: +0.567 [+0.441, +0.663] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.266, 0.567, 0.572, 0.694, 0.593, 0.71] -> descriptive
+v2 - ovanet acc_unknown_clu: +0.449 [+0.305, +0.590] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.251, 0.204, 0.444, 0.481, 0.645, 0.67] -> descriptive
+v2 - ovanet nmi: +0.428 [+0.359, +0.496] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.396, 0.515, 0.486, 0.531, 0.308, 0.33] -> descriptive
+v2 - mfcl acc_known: +0.713 [+0.586, +0.848] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.601, 0.78, 0.887, 0.941, 0.523, 0.543] -> descriptive
+v2 - mfcl rec_unknown: +0.081 [-0.046, +0.210] pairs 18 splits 6 >0/=0/<0 12/0/6 per-split [-0.169, 0.151, -0.049, 0.081, 0.345, 0.125] -> descriptive
+v2 - mfcl H: +0.662 [+0.539, +0.780] pairs 18 splits 6 >0/=0/<0 18/0/0 per-split [0.416, 0.764, 0.788, 0.852, 0.538, 0.614] -> descriptive
+v2 - mfcl acc_unknown_clu: +0.083 [-0.011, +0.194] pairs 18 splits 6 >0/=0/<0 12/0/6 per-split [-0.009, -0.018, -0.059, 0.115, 0.318, 0.148] -> descriptive
+v2 - mfcl nmi: +0.256 [+0.187, +0.325] pairs 18 splits 6 >0/=0/<0 17/0/1 per-split [0.2, 0.296, 0.312, 0.385, 0.114, 0.232] -> descriptive
+
+missing / failed runs: {}

@@ -1,0 +1,203 @@
+{
+ "all_exact": true,
+ "runs": {
+  "C1_folda_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 3
+  },
+  "C1_folda_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 3
+  },
+  "C1_folda_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C1_foldb_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C1_foldb_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 8
+  },
+  "C1_foldb_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 8
+  },
+  "C2_folda_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C2_folda_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C2_folda_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C2_foldb_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C2_foldb_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C2_foldb_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 6
+  },
+  "C3_folda_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 5
+  },
+  "C3_folda_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 4
+  },
+  "C3_folda_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 4
+  },
+  "C3_foldb_s0": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 5
+  },
+  "C3_foldb_s1": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 5
+  },
+  "C3_foldb_s2": {
+   "diff": {
+    "acc_known": 0.0,
+    "rec_unknown": 0.0,
+    "H": 0.0,
+    "acc_unknown_clu": 0.0,
+    "nmi": 0.0
+   },
+   "exact": true,
+   "n_unknown_cat": 5
+  }
+ }
+}
