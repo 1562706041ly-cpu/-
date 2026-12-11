@@ -1,0 +1,778 @@
+{
+ "K001": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "K002": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "K003": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "K004": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "K005": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "K006": {
+  "n": 0,
+  "comp": null,
+  "method": null,
+  "extent": null,
+  "symptom": null,
+  "comb": null
+ },
+ "KA01": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "EDM machining",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA03": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA04": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "Pitting",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA05": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA06": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA07": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "drilled",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA08": {
+  "n": 1,
+  "comp": [
+   "AR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "drilled",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA09": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "drilled",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA15": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "particle-caused",
+   "indentations",
+   "Damage"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA16": {
+  "n": 2,
+  "comp": [
+   "OR",
+   "OR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "2",
+   "2",
+   "Width"
+  ],
+  "symptom": [
+   "Pitting",
+   "Pitting",
+   "Damage"
+  ],
+  "comb": [
+   "R",
+   "R",
+   "Arrangement of the"
+  ]
+ },
+ "KA22": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "Pitting",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KA30": {
+  "n": 1,
+  "comp": [
+   "OR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "particle-caused",
+   "indentations",
+   "Damage"
+  ],
+  "comb": [
+   "R",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KB23": {
+  "n": 3,
+  "comp": [
+   "IR",
+   "IR",
+   "OR"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "lifetime  test"
+  ],
+  "extent": [
+   "1",
+   "2",
+   "2"
+  ],
+  "symptom": [
+   "Pitting",
+   "Pitting",
+   "Pitting"
+  ],
+  "comb": [
+   "R",
+   "R",
+   "R"
+  ]
+ },
+ "KB24": {
+  "n": 2,
+  "comp": [
+   "IR",
+   "OR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "3",
+   "n/a",
+   "Width"
+  ],
+  "symptom": [
+   "Pitting",
+   "particle-caused",
+   "indentations"
+  ],
+  "comb": [
+   "M",
+   "M",
+   "Arrangement of the"
+  ]
+ },
+ "KB27": {
+  "n": 2,
+  "comp": [
+   "OR",
+   "IR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "1",
+   "1",
+   "Width"
+  ],
+  "symptom": [
+   "particle-caused",
+   "indentations",
+   "particle-caused"
+  ],
+  "comb": [
+   "M",
+   "M",
+   "Arrangement of the"
+  ]
+ },
+ "KI01": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "n/a",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI03": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI04": {
+  "n": 2,
+  "comp": [
+   "IR",
+   "OR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "1",
+   "n/a",
+   "Width"
+  ],
+  "symptom": [
+   "Pitting",
+   "particle-caused",
+   "indentations"
+  ],
+  "comb": [
+   "M",
+   "M",
+   "Arrangement of the"
+  ]
+ },
+ "KI05": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI07": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI08": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "electric engraver",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "n/a",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI14": {
+  "n": 2,
+  "comp": [
+   "IR",
+   "OR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "1",
+   "n/a",
+   "Width"
+  ],
+  "symptom": [
+   "Pitting",
+   "particle-caused",
+   "indentations"
+  ],
+  "comb": [
+   "M",
+   "M",
+   "Arrangement of the"
+  ]
+ },
+ "KI16": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "3",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "Pitting",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI17": {
+  "n": 2,
+  "comp": [
+   "IR",
+   "IR",
+   "Position of damage"
+  ],
+  "method": [
+   "lifetime  test",
+   "lifetime  test",
+   "Cause of damage"
+  ],
+  "extent": [
+   "1",
+   "1",
+   "Width"
+  ],
+  "symptom": [
+   "Pitting",
+   "Pitting",
+   "Damage"
+  ],
+  "comb": [
+   "R",
+   "R",
+   "Arrangement of the"
+  ]
+ },
+ "KI18": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "2",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "Pitting",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ },
+ "KI21": {
+  "n": 1,
+  "comp": [
+   "IR",
+   "Position of damage",
+   "raceway"
+  ],
+  "method": [
+   "lifetime  test",
+   "Cause of damage",
+   "(category)"
+  ],
+  "extent": [
+   "1",
+   "Width",
+   "mm"
+  ],
+  "symptom": [
+   "Pitting",
+   "Damage",
+   "location"
+  ],
+  "comb": [
+   "S",
+   "Arrangement of the",
+   "respective damages"
+  ]
+ }
+}
