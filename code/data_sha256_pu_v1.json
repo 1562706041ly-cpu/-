@@ -1,0 +1,8 @@
+{
+ "note": "cmp-pu-v1 merged data files",
+ "files": {
+  "pool_pu_f16.npy": "4fe588570e5d200f71eec6448e93ef6348e7d5adcddc7540d42846cb09b14e28",
+  "pool_index.npy": "3232520f1446d5791125b82377dd071bd1613ed25295802e70188aae275b2d21",
+  "splits_pu_v1.npz": "ed355842ad6a2b72e8c32ab8b222419eee3510510296624c1bfe016fc8471e8d"
+ }
+}
