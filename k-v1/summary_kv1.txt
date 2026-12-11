@@ -1,0 +1,20 @@
+repro K=10 exact in all 18 runs: True
+== fixed K curve (descriptive): mean over 18 runs ==
+K | acc_known | rec_unknown | H | acc_unknown_clu | nmi | n_unknown_cat | stability ARI
+6 | 0.853 | 0.542 | 0.652 | 0.489 | 0.752 | 2.44 | 0.929
+8 | 0.839 | 0.788 | 0.785 | 0.671 | 0.795 | 4.17 | 0.879
+10 | 0.856 | 0.749 | 0.780 | 0.558 | 0.739 | 5.00 | 0.864
+12 | 0.857 | 0.592 | 0.689 | 0.498 | 0.708 | 3.67 | 0.899
+15 | 0.846 | 0.673 | 0.723 | 0.529 | 0.731 | 4.39 | 0.923
+20 | 0.802 | 0.760 | 0.752 | 0.540 | 0.740 | 6.11 | 0.880
+== rules: mean over 18 runs ==
+K10 | acc_known 0.856 | rec_unknown 0.749 | H 0.780 | acc_unknown_clu 0.558 | nmi 0.739
+R-stab | acc_known 0.859 | rec_unknown 0.573 | H 0.676 | acc_unknown_clu 0.526 | nmi 0.754
+R-merge | acc_known 0.863 | rec_unknown 0.712 | H 0.764 | acc_unknown_clu 0.543 | nmi 0.730
+R-stab chosen K per run: {'C1_folda_s0': 15, 'C1_folda_s1': 15, 'C1_folda_s2': 8, 'C1_foldb_s0': 6, 'C1_foldb_s1': 6, 'C1_foldb_s2': 15, 'C2_folda_s0': 10, 'C2_folda_s1': 8, 'C2_folda_s2': 15, 'C2_foldb_s0': 6, 'C2_foldb_s1': 6, 'C2_foldb_s2': 6, 'C3_folda_s0': 12, 'C3_folda_s1': 12, 'C3_folda_s2': 6, 'C3_foldb_s0': 6, 'C3_foldb_s1': 6, 'C3_foldb_s2': 6}
+R-merge clusters after premerge (from K=20): {'C1_folda_s0': 11, 'C1_folda_s1': 11, 'C1_folda_s2': 11, 'C1_foldb_s0': 12, 'C1_foldb_s1': 13, 'C1_foldb_s2': 13, 'C2_folda_s0': 10, 'C2_folda_s1': 10, 'C2_folda_s2': 10, 'C2_foldb_s0': 11, 'C2_foldb_s1': 11, 'C2_foldb_s2': 12, 'C3_folda_s0': 11, 'C3_folda_s1': 11, 'C3_folda_s2': 10, 'C3_foldb_s0': 13, 'C3_foldb_s1': 13, 'C3_foldb_s2': 13} degenerate: 0
+== judgement: rule - K10 (H), non-inferiority margin 0.03 (lower bound > -0.03) ==
+R-stab - K10 H: -0.103 [-0.254, +0.033] >0/=0/<0 4/1/13 per-split [-0.167, -0.055, 0.062, 0.119, -0.156, -0.424] -> 未达到非劣
+R-stab - K10 acc_unknown_clu: -0.032 [-0.209, +0.152] >0/=0/<0 7/3/8 per-split [-0.186, -0.017, 0.131, 0.34, -0.096, -0.367] -> 描述
+R-merge - K10 H: -0.016 [-0.107, +0.076] >0/=0/<0 7/3/8 per-split [0.042, -0.055, 0.0, 0.175, -0.062, -0.196] -> 未达到非劣
+R-merge - K10 acc_unknown_clu: -0.015 [-0.075, +0.052] >0/=0/<0 4/5/9 per-split [0.056, -0.125, 0.0, 0.109, -0.057, -0.072] -> 描述
