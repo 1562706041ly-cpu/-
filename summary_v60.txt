@@ -1,0 +1,18 @@
+== cs (60 runs) K_R [10] adapt records 33
+W | acc_known 0.875 | rec_unknown 0.744 | H 0.785 | acc_unknown_clu 0.548 | nmi 0.739 | n_unk 5.03
+Wvote | acc_known 0.875 | rec_unknown 0.746 | H 0.786 | acc_unknown_clu 0.549 | nmi 0.740 | n_unk 5.03
+R | acc_known 0.774 | rec_unknown 0.645 | H 0.672 | acc_unknown_clu 0.511 | nmi 0.734 | n_unk 4.22
+R - W H: -0.113 [-0.189, -0.043] 5/13/42 per-split [-0.06, -0.167, -0.037, 0.003, -0.151, -0.265] -> 不如
+R - W acc_unknown_clu: -0.037 [-0.103, +0.026] 19/14/27 per-split [-0.101, 0.044, -0.022, 0.056, -0.02, -0.178] -> 未见差异
+R - Wvote H: -0.114 [-0.189, -0.046] 4/14/42 per-split [-0.06, -0.167, -0.037, -0.004, -0.151, -0.265] -> 不如
+R - Wvote acc_unknown_clu: -0.039 [-0.103, +0.023] 19/14/27 per-split [-0.101, 0.044, -0.022, 0.046, -0.02, -0.178] -> 未见差异
+Wvote - W H: +0.001 [+0.000, +0.003] 9/51/0 per-split [0.0, 0.0, 0.0, 0.006, 0.0, 0.0] -> 优于
+== pu (40 runs) K_R [10] adapt records 320
+W | acc_known 0.553 | rec_unknown 0.241 | H 0.317 | acc_unknown_clu 0.181 | nmi 0.226 | n_unk 2.10
+Wvote | acc_known 0.561 | rec_unknown 0.235 | H 0.312 | acc_unknown_clu 0.177 | nmi 0.251 | n_unk 2.10
+R | acc_known 0.509 | rec_unknown 0.391 | H 0.316 | acc_unknown_clu 0.246 | nmi 0.248 | n_unk 2.42
+R - W H: -0.000 [-0.055, +0.040] 31/0/9 per-split [0.011, 0.049, -0.079, 0.017] -> 未见差异
+R - W acc_unknown_clu: +0.065 [-0.025, +0.170] 22/15/3 per-split [0.0, 0.227, -0.05, 0.083] -> 未见差异
+R - Wvote H: +0.004 [-0.053, +0.051] 30/0/10 per-split [0.008, 0.065, -0.077, 0.02] -> 未见差异
+R - Wvote acc_unknown_clu: +0.069 [-0.025, +0.184] 20/17/3 per-split [0.0, 0.245, -0.05, 0.082] -> 未见差异
+Wvote - W H: -0.005 [-0.012, +0.001] 11/0/29 per-split [0.003, -0.016, -0.002, -0.004] -> 未见差异
