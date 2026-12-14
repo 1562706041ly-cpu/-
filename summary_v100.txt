@@ -1,0 +1,44 @@
+v1 | acc_known 0.875 | rec_unknown 0.744 | H 0.785 | acc_unknown_clu 0.548 | nmi 0.739 | n_unk 5.03
+v2 | acc_known 0.857 | rec_unknown 0.822 | H 0.824 | acc_unknown_clu 0.594 | nmi 0.765 | n_unk 5.50
+RL-T | acc_known 0.844 | rec_unknown 0.908 | H 0.866 | acc_unknown_clu 0.592 | nmi 0.812 | n_unk 6.40
+S-A1 | acc_known 0.767 | rec_unknown 0.911 | H 0.820 | acc_unknown_clu 0.598 | nmi 0.789 | n_unk 6.65
+S-A2 | acc_known 0.702 | rec_unknown 0.886 | H 0.759 | acc_unknown_clu 0.585 | nmi 0.770 | n_unk 6.75
+O-A1-M1 | acc_known 0.638 | rec_unknown 0.859 | H 0.690 | acc_unknown_clu 0.606 | nmi 0.766 | n_unk 6.12
+O-A1-M2 | acc_known 0.647 | rec_unknown 0.866 | H 0.706 | acc_unknown_clu 0.605 | nmi 0.772 | n_unk 6.47
+O-A2-M1 | acc_known 0.650 | rec_unknown 0.861 | H 0.705 | acc_unknown_clu 0.615 | nmi 0.759 | n_unk 6.10
+O-A2-M2 | acc_known 0.624 | rec_unknown 0.857 | H 0.695 | acc_unknown_clu 0.604 | nmi 0.757 | n_unk 6.45
+S-A1 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, nan, nan, nan], [0.072, 0.236, nan, nan, nan], [0.063, 0.233, nan, nan, nan]]
+S-A2 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, nan, nan, nan], [0.047, 0.381, nan, nan, nan], [0.068, 0.401, nan, nan, nan]]
+O-A1-M1 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, -0.297, 0.677, 4.011], [0.069, 0.419, -0.316, 7.477, 3.356], [0.066, 0.397, -0.293, 5.537, 3.775]]
+O-A1-M2 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, 0.0, 9.844, 1.346], [0.061, 0.473, 0.0, 3.607, 0.581], [0.058, 0.341, 0.0, 2.63, 1.094]]
+O-A2-M1 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, -0.482, 0.677, 6.482], [0.055, 0.412, -0.359, 9.113, 3.931], [0.065, 0.431, -0.372, 7.419, 3.595]]
+O-A2-M2 per round [sus frac, sus wrong, m, L_open first, L_open last]: [[0.162, 0.581, 0.0, 9.844, 1.417], [0.063, 0.345, 0.0, 4.163, 0.869], [0.065, 0.439, 0.0, 3.864, 0.804]]
+S-A1 - v2 H: -0.004 [-0.065, +0.050] 31/2/27 per-split [0.086, -0.069, 0.026, 0.02, 0.04, -0.126] -> 未见差异
+    acc_known: -0.090 [-0.140, -0.049]
+    rec_unknown: +0.089 [+0.024, +0.148]
+    acc_unknown_clu: +0.004 [-0.014, +0.021]
+S-A2 - v2 H: -0.065 [-0.148, +0.010] 21/2/37 per-split [0.072, -0.106, -0.059, 0.013, -0.063, -0.244] -> 未见差异
+    acc_known: -0.155 [-0.225, -0.101]
+    rec_unknown: +0.064 [+0.005, +0.127]
+    acc_unknown_clu: -0.008 [-0.033, +0.015]
+O-A1-M1 - v2 H: -0.134 [-0.251, -0.027] 22/0/38 per-split [-0.017, -0.102, -0.012, -0.01, -0.301, -0.362] -> 不如
+    acc_known: -0.220 [-0.334, -0.112]
+    rec_unknown: +0.037 [-0.014, +0.090]
+    acc_unknown_clu: +0.012 [-0.021, +0.037]
+O-A1-M2 - v2 H: -0.118 [-0.242, -0.029] 22/0/38 per-split [-0.051, -0.075, 0.034, -0.07, -0.149, -0.396] -> 不如
+    acc_known: -0.210 [-0.326, -0.126]
+    rec_unknown: +0.044 [-0.006, +0.097]
+    acc_unknown_clu: +0.011 [-0.031, +0.047]
+O-A2-M1 - v2 H: -0.119 [-0.229, -0.023] 19/3/38 per-split [-0.06, -0.123, 0.015, 0.01, -0.205, -0.352] -> 不如
+    acc_known: -0.208 [-0.304, -0.123]
+    rec_unknown: +0.039 [-0.019, +0.101]
+    acc_unknown_clu: +0.021 [-0.006, +0.044]
+O-A2-M2 - v2 H: -0.130 [-0.216, -0.063] 14/0/46 per-split [-0.046, -0.129, -0.053, -0.051, -0.171, -0.327] -> 不如
+    acc_known: -0.234 [-0.308, -0.176]
+    rec_unknown: +0.035 [-0.013, +0.077]
+    acc_unknown_clu: +0.010 [-0.014, +0.033]
+RL-T - v2 H: +0.042 [-0.008, +0.091] 38/10/12 per-split [0.135, 0.0, 0.066, 0.078, 0.033, -0.061] -> 未见差异
+    acc_known: -0.013 [-0.062, +0.029]
+    rec_unknown: +0.086 [+0.038, +0.132]
+    acc_unknown_clu: -0.002 [-0.024, +0.019]
+candidates (lower bound > 0): []
