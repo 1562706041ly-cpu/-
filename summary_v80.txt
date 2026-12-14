@@ -1,0 +1,20 @@
+v1 | acc_known 0.875 | rec_unknown 0.744 | H 0.785 | acc_unknown_clu 0.548 | nmi 0.739 | n_unk 5.03
+v2 | acc_known 0.857 | rec_unknown 0.822 | H 0.824 | acc_unknown_clu 0.594 | nmi 0.765 | n_unk 5.50
+CE | acc_known 0.873 | rec_unknown 0.834 | H 0.840 | acc_unknown_clu 0.608 | nmi 0.772 | n_unk 5.40
+CE-IM | acc_known 0.880 | rec_unknown 0.817 | H 0.833 | acc_unknown_clu 0.591 | nmi 0.769 | n_unk 5.37
+CE-IM-CV | acc_known 0.900 | rec_unknown 0.819 | H 0.844 | acc_unknown_clu 0.595 | nmi 0.774 | n_unk 5.38
+CE: per round [pl acc all, pl acc of training windows, kept/sel] [[0.847, 0.892, 1.0], [0.862, 0.922, 1.0], [0.857, 0.919, 1.0]]
+CE-IM: per round [pl acc all, pl acc of training windows, kept/sel] [[0.848, 0.892, 1.0], [0.848, 0.915, 1.0], [0.851, 0.919, 1.0]]
+CE-IM-CV: per round [pl acc all, pl acc of training windows, kept/sel] [[0.848, 0.892, 1.0], [0.849, 0.922, 0.964], [0.858, 0.918, 0.962]]
+CE-IM-CV - v2 H: +0.020 [-0.047, +0.066] 29/18/13 per-split [0.073, 0.07, 0.022, -0.127, 0.003, 0.078] -> 未见差异
+CE-IM-CV - v2 acc_known: +0.042 [-0.011, +0.098] 20/31/9 per-split [0.09, 0.088, -0.042, -0.019, -0.005, 0.143] -> 描述
+CE-IM-CV - v2 acc_unknown_clu: +0.001 [-0.054, +0.044] 15/34/11 per-split [0.071, 0.006, 0.052, -0.125, -0.0, 0.0] -> 描述
+CE - v2 H: +0.016 [-0.022, +0.052] 23/13/24 per-split [0.055, 0.076, 0.018, -0.06, -0.025, 0.032] -> 未见差异
+CE - v2 acc_known: +0.016 [-0.023, +0.054] 18/28/14 per-split [0.029, 0.088, -0.021, 0.0, -0.058, 0.057] -> 描述
+CE - v2 acc_unknown_clu: +0.014 [-0.015, +0.046] 16/33/11 per-split [0.079, 0.008, 0.04, -0.044, -0.001, 0.0] -> 描述
+CE-IM - CE H: -0.008 [-0.035, +0.018] 19/25/16 per-split [-0.031, 0.008, -0.02, -0.063, 0.028, 0.033] -> 未见差异
+CE-IM - CE acc_known: +0.007 [-0.028, +0.042] 16/36/8 per-split [-0.061, 0.029, -0.036, -0.003, 0.053, 0.063] -> 描述
+CE-IM - CE acc_unknown_clu: -0.017 [-0.041, -0.002] 8/39/13 per-split [-0.011, -0.002, -0.015, -0.073, 0.0, 0.0] -> 描述
+CE-IM-CV - CE-IM H: +0.011 [-0.004, +0.028] 12/41/7 per-split [0.048, -0.014, 0.024, -0.004, 0.0, 0.013] -> 未见差异
+CE-IM-CV - CE-IM acc_known: +0.019 [-0.013, +0.063] 7/48/5 per-split [0.122, -0.028, 0.015, -0.016, 0.0, 0.022] -> 描述
+CE-IM-CV - CE-IM acc_unknown_clu: +0.004 [-0.003, +0.014] 8/47/5 per-split [0.003, 0.0, 0.027, -0.007, 0.0, 0.0] -> 描述
