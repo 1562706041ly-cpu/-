@@ -1,0 +1,15 @@
+v1 | acc_known 0.875 | rec_unknown 0.744 | H 0.785 | acc_unknown_clu 0.548 | nmi 0.739 | n_unk 5.03
+v2 | acc_known 0.857 | rec_unknown 0.822 | H 0.824 | acc_unknown_clu 0.594 | nmi 0.765 | n_unk 5.50
+DC | acc_known 0.869 | rec_unknown 0.812 | H 0.827 | acc_unknown_clu 0.591 | nmi 0.761 | n_unk 5.42
+DC-only | acc_known 0.866 | rec_unknown 0.806 | H 0.821 | acc_unknown_clu 0.589 | nmi 0.759 | n_unk 5.37
+pseudo-label acc_open r1-r3 v2: [0.829, 0.836, 0.837]
+pseudo-label acc_open r1-r3 DC: [0.822, 0.84, 0.835]
+pseudo-label acc_open r1-r3 DC-only: [0.824, 0.837, 0.83]
+DC - v2 acc_known: +0.012 [-0.011, +0.044] 10/42/8 per-split [0.088, -0.027, 0.0, 0.0, -0.0, 0.014] -> 描述
+DC - v2 rec_unknown: -0.010 [-0.027, +0.008] 7/44/9 per-split [0.024, -0.024, -0.045, -0.015, -0.0, -0.0] -> 描述
+DC - v2 H: +0.003 [-0.018, +0.029] 14/33/13 per-split [0.061, -0.026, -0.029, -0.009, 0.011, 0.011] -> 未见差异
+DC - v2 acc_unknown_clu: -0.003 [-0.021, +0.015] 10/39/11 per-split [0.034, -0.015, -0.04, 0.0, -0.001, -0.0] -> 描述
+DC - v2 nmi: -0.004 [-0.014, +0.009] 14/25/21 per-split [0.024, -0.006, -0.023, -0.006, -0.005, -0.009] -> 描述
+DC-only - v2 H: -0.003 [-0.018, +0.012] 9/38/13 per-split [0.024, -0.02, -0.029, -0.011, 0.017, -0.0] -> 未见差异
+DC-only - v2 acc_unknown_clu: -0.005 [-0.018, +0.003] 7/41/12 per-split [0.007, -0.002, -0.035, 0.0, -0.001, -0.0] -> 描述
+DC - v1 H: +0.043 [+0.003, +0.088] 36/11/13 per-split [0.057, 0.007, 0.061, 0.144, -0.025, 0.011] -> 描述
