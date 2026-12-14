@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.pt
+experiments/models/
+experiments/results/
+mimii/
+mimii_ch1/
+mimii_banks/
+kdsj/assets/background.*
