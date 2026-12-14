@@ -1,0 +1,17 @@
+ovanet n=12 | acc_known 0.638 | rec_unknown 0.008 | H 0.015 | acc_unknown_clu 0.032 | nmi 0.089
+dcc n=12 | acc_known 0.278 | rec_unknown 0.375 | H 0.254 | acc_unknown_clu 0.286 | nmi 0.116
+placlm n=4 | acc_known 0.470 | rec_unknown 0.400 | H 0.305 | acc_unknown_clu 0.390 | nmi 0.243
+v1 n=12 | acc_known 0.551 | rec_unknown 0.228 | H 0.313 | acc_unknown_clu 0.176 | nmi 0.228
+v2 n=12 | acc_known 0.614 | rec_unknown 0.275 | H 0.353 | acc_unknown_clu 0.191 | nmi 0.232
+v1-ovanet H: +0.298 [+0.273,+0.319] pairs 12 12/0/0 -> 优于
+v1-ovanet acc_unknown_clu: +0.126 [+0.126,+0.126] pairs 2 2/0/0 -> 优于
+v1-dcc H: +0.059 [+0.032,+0.095] pairs 12 7/0/5 -> 优于
+v1-dcc acc_unknown_clu: -0.110 [-0.157,-0.062] pairs 12 2/0/10 -> 不如
+v1-placlm H: +0.010 [-0.140,+0.165] pairs 4 2/0/2 -> 未见差异
+v1-placlm acc_unknown_clu: -0.211 [-0.270,-0.117] pairs 3 0/0/3 -> 不如
+v2-ovanet H: +0.338 [+0.286,+0.419] pairs 12 12/0/0 -> 优于
+v2-ovanet acc_unknown_clu: +0.134 [+0.134,+0.134] pairs 2 2/0/0 -> 优于
+v2-dcc H: +0.100 [+0.048,+0.151] pairs 12 9/0/3 -> 优于
+v2-dcc acc_unknown_clu: -0.095 [-0.129,-0.052] pairs 12 2/0/10 -> 不如
+v2-placlm H: +0.047 [-0.083,+0.206] pairs 4 2/0/2 -> 未见差异
+v2-placlm acc_unknown_clu: -0.194 [-0.270,-0.088] pairs 3 0/0/3 -> 不如
