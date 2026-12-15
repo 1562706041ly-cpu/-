@@ -1,0 +1,481 @@
+{
+ "pool_sha256": "24a405b218c53b929ab7dc93e0f1bd417c273d8e2ac0c02f2adf87b1e2de2471",
+ "label_seed": 20261204,
+ "assignment_tsv_sha256": "68daad7924abf6624d4754ad8471ed28e46423608e6b26ee27ce6ffe06d46a0f",
+ "splits": {
+  "C1_folda": {
+   "file": "cs75_C1_folda.npz",
+   "sha256": "f8d497c002fdb115911888547a13784cdf0f837ab5ac2a57c3c401ea9526db6b",
+   "bytes": 148066567,
+   "feasible": true,
+   "n_src": 2240,
+   "n_lab": 96,
+   "n_tgt": 2240,
+   "labelled_per_installation": {
+    "healthy 1": 16,
+    "healthy 2": 16,
+    "healthy 3": 16,
+    "bearing bpfo 1": 16,
+    "bearing bpfo 2": 16,
+    "bearing bpfo 3": 16
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "bearing bpfo 1": 3,
+    "bearing bpfo 2": 3,
+    "bearing bpfo 3": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "soft foot 1": 3,
+    "soft foot 2": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 48,
+     "adapt_windows": 241,
+     "eval_windows": 239,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "motor BPFO": {
+     "label": 1,
+     "src_windows": 480,
+     "src_labelled": 48,
+     "adapt_windows": 351,
+     "eval_windows": 129,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 280,
+     "eval_windows": 200,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 321,
+     "eval_windows": 159,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "soft foot": {
+     "label": 4,
+     "src_windows": 320,
+     "src_labelled": 0,
+     "adapt_windows": 210,
+     "eval_windows": 110,
+     "adapt_records": 4,
+     "eval_records": 2
+    }
+   }
+  },
+  "C1_foldb": {
+   "file": "cs75_C1_foldb.npz",
+   "sha256": "5b7071aeca3bb56e32784f8a25f2c4f3cdb7b57fdb9ef42fbfb80f3d41bedf23",
+   "bytes": 148066567,
+   "feasible": true,
+   "n_src": 2240,
+   "n_lab": 96,
+   "n_tgt": 2240,
+   "labelled_per_installation": {
+    "healthy 1": 16,
+    "healthy 2": 16,
+    "healthy 3": 16,
+    "bearing bpfo 1": 16,
+    "bearing bpfo 2": 16,
+    "bearing bpfo 3": 16
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "bearing bpfo 1": 3,
+    "bearing bpfo 2": 3,
+    "bearing bpfo 3": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "soft foot 1": 3,
+    "soft foot 2": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 48,
+     "adapt_windows": 239,
+     "eval_windows": 241,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "motor BPFO": {
+     "label": 1,
+     "src_windows": 480,
+     "src_labelled": 48,
+     "adapt_windows": 129,
+     "eval_windows": 351,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 200,
+     "eval_windows": 280,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 159,
+     "eval_windows": 321,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "soft foot": {
+     "label": 4,
+     "src_windows": 320,
+     "src_labelled": 0,
+     "adapt_windows": 110,
+     "eval_windows": 210,
+     "adapt_records": 2,
+     "eval_records": 4
+    }
+   }
+  },
+  "C2_folda": {
+   "file": "cs75_C2_folda.npz",
+   "sha256": "2015a1dd2ad0a61c4408db31eb0589d09190b11c3a5511157adc6c55a43f92c6",
+   "bytes": 148066567,
+   "feasible": true,
+   "n_src": 2240,
+   "n_lab": 80,
+   "n_tgt": 2240,
+   "labelled_per_installation": {
+    "healthy 1": 14,
+    "healthy 2": 13,
+    "healthy 3": 13,
+    "bearing bpfi 1": 20,
+    "bearing bpfi 2": 20
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "bearing bpfi 1": 3,
+    "bearing bpfi 2": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "bearing bpfo 1": 3,
+    "bearing bpfo 2": 3,
+    "bearing bpfo 3": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 40,
+     "adapt_windows": 241,
+     "eval_windows": 239,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "motor BPFI": {
+     "label": 1,
+     "src_windows": 320,
+     "src_labelled": 40,
+     "adapt_windows": 227,
+     "eval_windows": 93,
+     "adapt_records": 4,
+     "eval_records": 2
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 280,
+     "eval_windows": 200,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 321,
+     "eval_windows": 159,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "motor BPFO": {
+     "label": 4,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 351,
+     "eval_windows": 129,
+     "adapt_records": 6,
+     "eval_records": 3
+    }
+   }
+  },
+  "C2_foldb": {
+   "file": "cs75_C2_foldb.npz",
+   "sha256": "4a2bc7c4373508c027bd2d5603f6b37d58a121a349a7778f70b8878c827a5030",
+   "bytes": 148066567,
+   "feasible": true,
+   "n_src": 2240,
+   "n_lab": 80,
+   "n_tgt": 2240,
+   "labelled_per_installation": {
+    "healthy 1": 14,
+    "healthy 2": 13,
+    "healthy 3": 13,
+    "bearing bpfi 1": 20,
+    "bearing bpfi 2": 20
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "bearing bpfi 1": 3,
+    "bearing bpfi 2": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "bearing bpfo 1": 3,
+    "bearing bpfo 2": 3,
+    "bearing bpfo 3": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 40,
+     "adapt_windows": 239,
+     "eval_windows": 241,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "motor BPFI": {
+     "label": 1,
+     "src_windows": 320,
+     "src_labelled": 40,
+     "adapt_windows": 93,
+     "eval_windows": 227,
+     "adapt_records": 2,
+     "eval_records": 4
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 200,
+     "eval_windows": 280,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 159,
+     "eval_windows": 321,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "motor BPFO": {
+     "label": 4,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 129,
+     "eval_windows": 351,
+     "adapt_records": 3,
+     "eval_records": 6
+    }
+   }
+  },
+  "C3_folda": {
+   "file": "cs75_C3_folda.npz",
+   "sha256": "7218826151c020e44400bda8e1984598adb4a573bbb2befd547bd94f01867a95",
+   "bytes": 137490887,
+   "feasible": true,
+   "n_src": 2080,
+   "n_lab": 80,
+   "n_tgt": 2080,
+   "labelled_per_installation": {
+    "healthy 1": 14,
+    "healthy 2": 13,
+    "healthy 3": 13,
+    "soft foot 1": 20,
+    "soft foot 2": 20
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "soft foot 1": 3,
+    "soft foot 2": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "bearing bpfi 1": 3,
+    "bearing bpfi 2": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 40,
+     "adapt_windows": 241,
+     "eval_windows": 239,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "soft foot": {
+     "label": 1,
+     "src_windows": 320,
+     "src_labelled": 40,
+     "adapt_windows": 210,
+     "eval_windows": 110,
+     "adapt_records": 4,
+     "eval_records": 2
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 280,
+     "eval_windows": 200,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 321,
+     "eval_windows": 159,
+     "adapt_records": 6,
+     "eval_records": 3
+    },
+    "motor BPFI": {
+     "label": 4,
+     "src_windows": 320,
+     "src_labelled": 0,
+     "adapt_windows": 227,
+     "eval_windows": 93,
+     "adapt_records": 4,
+     "eval_records": 2
+    }
+   }
+  },
+  "C3_foldb": {
+   "file": "cs75_C3_foldb.npz",
+   "sha256": "14821a575d5efa2195ac8e294f1a9725fdf5a9206545af385525ad2251f8c37c",
+   "bytes": 137490887,
+   "feasible": true,
+   "n_src": 2080,
+   "n_lab": 80,
+   "n_tgt": 2080,
+   "labelled_per_installation": {
+    "healthy 1": 14,
+    "healthy 2": 13,
+    "healthy 3": 13,
+    "soft foot 1": 20,
+    "soft foot 2": 20
+   },
+   "target_records_per_installation": {
+    "healthy 1": 12,
+    "healthy 2": 12,
+    "healthy 3": 12,
+    "soft foot 1": 3,
+    "soft foot 2": 3,
+    "impeller 1": 3,
+    "impeller 2": 3,
+    "impeller 3": 3,
+    "bearing pump 1": 3,
+    "bearing pump 2": 3,
+    "bearing pump 3": 3,
+    "bearing bpfi 1": 3,
+    "bearing bpfi 2": 3
+   },
+   "per_class": {
+    "healthy": {
+     "label": 0,
+     "src_windows": 480,
+     "src_labelled": 40,
+     "adapt_windows": 239,
+     "eval_windows": 241,
+     "adapt_records": 18,
+     "eval_records": 18
+    },
+    "soft foot": {
+     "label": 1,
+     "src_windows": 320,
+     "src_labelled": 40,
+     "adapt_windows": 110,
+     "eval_windows": 210,
+     "adapt_records": 2,
+     "eval_records": 4
+    },
+    "impeller": {
+     "label": 2,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 200,
+     "eval_windows": 280,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "pump bearing": {
+     "label": 3,
+     "src_windows": 480,
+     "src_labelled": 0,
+     "adapt_windows": 159,
+     "eval_windows": 321,
+     "adapt_records": 3,
+     "eval_records": 6
+    },
+    "motor BPFI": {
+     "label": 4,
+     "src_windows": 320,
+     "src_labelled": 0,
+     "adapt_windows": 93,
+     "eval_windows": 227,
+     "adapt_records": 2,
+     "eval_records": 4
+    }
+   }
+  }
+ }
+}
