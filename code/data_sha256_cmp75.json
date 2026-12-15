@@ -1,0 +1,11 @@
+{
+ "note": "sha256 of the merged float16 75 % split files",
+ "files": {
+  "cs75_C1_folda_f16.npz": "ec9afb45afe5d3b9f1044ddf0aedfeb86d4eafb6560d3210184af2608d9a19e6",
+  "cs75_C1_foldb_f16.npz": "e4ac61015024d67d52f561c5cc38706592126324884f373ac3eda6b0124d6ddf",
+  "cs75_C2_folda_f16.npz": "13dbd89678c615dff96e02ef9bc96602f7c650f8d2f38681faaf34ceb616246f",
+  "cs75_C2_foldb_f16.npz": "3abe84d7d0082c1cb9f66af69b2edc4084f8dadd6984716a33de20a006b28ca0",
+  "cs75_C3_folda_f16.npz": "68f14ade795bf7944a7de84468e705ceb6fe508c3fddcd007e7b0543be611c5e",
+  "cs75_C3_foldb_f16.npz": "89bf8f487e8ba4b0266b791b04190246a1d84a5011c1ad30c2f50ec8813fac76"
+ }
+}
