@@ -1,0 +1,24 @@
+{
+ "package": "mcc5-confirm baselines",
+ "files": {
+  "README_mc5.md": "178f317a19fc86ac0229f1cd8602ffd2410b6fbe08ae152fb47c892641237d64",
+  "baselines_cmp2.py": "ed13851bb1e9223e937808023c6b4d187f849531f433d606e37b6893140f2179",
+  "baselines_da1.py": "9c049f95ce15b619077fe308a4bdc2d344427cf7c5d81e217f55411046df9896",
+  "check_pred.py": "9e17269976a86ae84b461c6676770b8817b837d9e586e6d86fbb41077483caab",
+  "cmp_run2.py": "7e5be4342c558a5e1a1beb1ed70f1dbad9a40ea2ca9978d95516b3ee6de91db6",
+  "collect_mc5.ps1": "1548ca90bf3aff11e4fe2fdfe8edcabf9a5dbb15393fe2db11fb912d363847a0",
+  "cs_adapter.py": "c39c9694070c147514dfc0b0f874a5f5d8f295b6b29af3229e6707976200c0bf",
+  "da_common.py": "f04306b97e2929495916669f32f538e3cc9617775e0ae1bee6817bee2b458138",
+  "etf_da.py": "cb4c644baaf3fadacc093e9597c3ba77d5a860923aabb4f02d4c4c7154e25332",
+  "gpu_runtime.py": "ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046",
+  "kr_modules.py": "7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f",
+  "make_splits_mc5.ps1": "fdf496c21e3cbbb03c3cfef10bc9724711789309dc645719c18cffcbcf058c45",
+  "make_splits_mc5.py": "9fa59f7fa40c610a89b85c2a63871ddcad7c27bfc8c8bb5b38d670f8d0cb1df4",
+  "mc5_common.ps1": "1b3254f0bad489f57d534ab4df343e628e97dbfc91cfef9a5edab289b1c3af0d",
+  "placlm_port.py": "3b3f411c397eec711636c5d1a37a3d0c5e1fd9bae81c1f0e871a5ab8efb5f001",
+  "run_check_mc5.ps1": "3bb99c59a7b953510242ad1f4b6d237a73be43f66c6caf6cefe40745ce7fbfb7",
+  "run_mc5.ps1": "010d730e2ac486283cf0e39b2aac8cfcb1fc8f46a9d4b11323a820e19b6bf640",
+  "src_index_mc5.npz": "d787d226d44c8f503189e4370c119db6a5de6c688c3b2c6cb61219dba5059767",
+  "win_sha256_mc5.json": "b059758963948ee9394afeab77777a9c2855017076a2bde17cb3f40aee1ae115"
+ }
+}
