@@ -1,0 +1,127 @@
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+[device] cpu; augmentation=legacy; FP32; feature_batch=256
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 4 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 0 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 2 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 5 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 1 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 3 11
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 0 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 1 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 6 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 8 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_folda 7 9
+P1_folda 9 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 2 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 3 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 4 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 5 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 6 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 7 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 8 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P1_foldb 9 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 0 9
+P2_folda 2 9
+P2_folda 1 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 3 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 4 9
+P2_folda 5 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 6 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 7 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 8 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_folda 9 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_foldb 0 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_foldb 1 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_foldb 2 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_foldb 3 9
+/projects/sandbox/pu-v1/pu_data.py:78: RuntimeWarning: divide by zero encountered in log
+  X[:, jj] = np.log(X[:, jj])
+P2_foldb 4 9
+P2_foldb 5 9
+P2_foldb 6 8
+P2_foldb 7 8
+P2_foldb 8 8
+P2_foldb 9 8
