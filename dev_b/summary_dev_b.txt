@@ -1,0 +1,7 @@
+v2  acc_k 0.604 rec_u 0.424 H 0.443 clu 0.367
+v3  acc_k 0.595 rec_u 0.513 H 0.486 clu 0.438
+K   acc_k 0.593 rec_u 0.542 H 0.494 clu 0.436 | -v3 +0.008 [-0.001, +0.019] d_acck -0.002 r1 prec 1.000 (n 5324) whole 0 eligible True | -v2 +0.051 [+0.005, +0.127] per split +0.000 -0.001 +0.022 -0.003 +0.000 +0.031
+G   acc_k 0.604 rec_u 0.424 H 0.443 clu 0.367 | -v3 -0.043 [-0.111, -0.003] d_acck +0.009 r1 prec 1.000 (n 4) whole 0 eligible False | -v2 +0.000 [+0.000, +0.000] per split +0.000 -0.032 -0.207 -0.003 +0.000 -0.015
+W   acc_k 0.593 rec_u 0.613 H 0.566 clu 0.508 | -v3 +0.080 [+0.000, +0.175] d_acck -0.002 r1 prec 1.000 (n 8950) whole 40 eligible True | -v2 +0.123 [+0.043, +0.213] per split +0.197 +0.000 +0.000 +0.000 +0.285 +0.000
+KG  acc_k 0.604 rec_u 0.424 H 0.443 clu 0.367 | -v3 -0.043 [-0.111, -0.003] d_acck +0.009 r1 prec 1.000 (n 4) whole 0 eligible False | -v2 +0.000 [+0.000, +0.000] per split +0.000 -0.032 -0.207 -0.003 +0.000 -0.015
+eligible: ['K', 'W']; frozen as optimised v3: W
