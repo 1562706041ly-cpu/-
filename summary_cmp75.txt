@@ -1,0 +1,36 @@
+descriptive (seeds 0-2, 18 runs each)
+          acc_k  rec_u  H      cluacc nmi    n_unk
+v1        0.972  0.813  0.879  0.635  0.827  4.33  clu_nan=0
+v2        0.912  0.840  0.862  0.607  0.802  4.83  clu_nan=0
+v3        0.957  0.839  0.888  0.589  0.801  5.00  clu_nan=0
+OVANet    0.695  0.160  0.213  0.113  0.343  3.00  clu_nan=0
+DCC       0.671  0.114  0.164  0.094  0.324  0.72  clu_nan=0
+PLA-CLM   0.181  0.581  0.178  0.364  0.332  3.00  clu_nan=0
+
+per-split H
+v1        C1_folda:0.746 C1_foldb:0.851 C2_folda:0.911 C2_foldb:0.999 C3_folda:0.766 C3_foldb:1.000
+v2        C1_folda:0.768 C1_foldb:0.851 C2_folda:0.897 C2_foldb:1.000 C3_folda:0.767 C3_foldb:0.891
+v3        C1_folda:0.765 C1_foldb:0.851 C2_folda:0.897 C2_foldb:1.000 C3_folda:0.814 C3_foldb:1.000
+OVANet    C1_folda:0.191 C1_foldb:0.253 C2_folda:0.358 C2_foldb:0.333 C3_folda:0.065 C3_foldb:0.075
+DCC       C1_folda:0.331 C1_foldb:0.098 C2_folda:0.244 C2_foldb:0.066 C3_folda:0.166 C3_foldb:0.081
+PLA-CLM   C1_folda:0.186 C1_foldb:0.409 C2_folda:0.101 C2_foldb:0.046 C3_folda:0.119 C3_foldb:0.209
+
+paired comparisons (split-level bootstrap 95 %)
+v1 - OVANet | H                  +0.666 [+0.580, +0.782] A better       pairs 18 (+18 =0 -0)
+v1 - OVANet | acc_unknown_clu    +0.522 [+0.421, +0.616] A better       pairs 18 (+18 =0 -0)
+v1 - DCC | H                     +0.715 [+0.570, +0.852] A better       pairs 18 (+18 =0 -0)
+v1 - DCC | acc_unknown_clu       +0.541 [+0.406, +0.641] A better       pairs 18 (+18 =0 -0)
+v1 - PLA-CLM | H                 +0.700 [+0.567, +0.830] A better       pairs 18 (+18 =0 -0)
+v1 - PLA-CLM | acc_unknown_clu   +0.271 [+0.194, +0.344] A better       pairs 18 (+17 =0 -1)
+v2 - OVANet | H                  +0.650 [+0.582, +0.728] A better       pairs 18 (+18 =0 -0)
+v2 - OVANet | acc_unknown_clu    +0.494 [+0.414, +0.577] A better       pairs 18 (+18 =0 -0)
+v2 - DCC | H                     +0.698 [+0.572, +0.821] A better       pairs 18 (+18 =0 -0)
+v2 - DCC | acc_unknown_clu       +0.513 [+0.418, +0.587] A better       pairs 18 (+18 =0 -0)
+v2 - PLA-CLM | H                 +0.684 [+0.559, +0.814] A better       pairs 18 (+18 =0 -0)
+v2 - PLA-CLM | acc_unknown_clu   +0.243 [+0.173, +0.307] A better       pairs 18 (+17 =0 -1)
+v3 - OVANet | H                  +0.675 [+0.582, +0.788] A better       pairs 18 (+18 =0 -0)
+v3 - OVANet | acc_unknown_clu    +0.476 [+0.378, +0.570] A better       pairs 18 (+18 =0 -0)
+v3 - DCC | H                     +0.723 [+0.587, +0.852] A better       pairs 18 (+18 =0 -0)
+v3 - DCC | acc_unknown_clu       +0.495 [+0.387, +0.586] A better       pairs 18 (+18 =0 -0)
+v3 - PLA-CLM | H                 +0.709 [+0.581, +0.838] A better       pairs 18 (+18 =0 -0)
+v3 - PLA-CLM | acc_unknown_clu   +0.225 [+0.155, +0.300] A better       pairs 18 (+17 =0 -1)
