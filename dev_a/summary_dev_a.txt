@@ -1,0 +1,20 @@
+means (60 runs)       acc_known rec_unknown         H acc_unknown_clu       nmi n_unknown_cat
+v1                        0.595     0.360     0.364     0.300     0.540     1.833
+v2                        0.604     0.424     0.443     0.367     0.603     2.233
+v3                        0.595     0.513     0.486     0.438     0.614     2.883
+per-split H
+v1 M0:0.310 M1:0.593 M2:0.268 M3:0.420 M4:0.000 M5:0.593
+v2 M0:0.471 M1:0.576 M2:0.413 M3:0.447 M4:0.160 M5:0.593
+v3 M0:0.471 M1:0.608 M2:0.619 M3:0.449 M4:0.160 M5:0.607
+v1 diag: purity 0.959 auroc_e 0.871
+v2 - v1 H +0.079 [+0.020, +0.136] per split +0.161 -0.017 +0.145 +0.027 +0.160 +0.000
+v3 - v2 H +0.043 [+0.003, +0.111] per split +0.000 +0.032 +0.207 +0.003 +0.000 +0.015
+v3 - v1 H +0.122 [+0.041, +0.232] per split +0.161 +0.015 +0.352 +0.030 +0.160 +0.015
+mechanism {"changed_frac": 0.086, "precision": 1.0, "base_rate": 0.565, "recall": 0.234, "damage": 0.0, "err_before": 0.369, "err_after": 0.282}
+  M0 precision 0.000 base 0.528 changed 0.000
+  M1 precision 1.000 base 0.632 changed 0.187
+  M2 precision 1.000 base 0.526 changed 0.082
+  M3 precision 1.000 base 0.538 changed 0.060
+  M4 precision 1.000 base 0.578 changed 0.000
+  M5 precision 1.000 base 0.632 changed 0.188
+registered premise check (base >= 0.10 and precision > base): True
