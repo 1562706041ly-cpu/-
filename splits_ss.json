@@ -1,0 +1,44 @@
+{
+ "ss_C1_folda": {
+  "sha256": "b3ee16c5923145fde1ec32f4c8c9ad7e2efd0bead8e9e429906dd01459c6eadd",
+  "n_src": 820,
+  "n_lab": 96,
+  "adapt": 732,
+  "eval": 688
+ },
+ "ss_C1_foldb": {
+  "sha256": "89e9c0a092ba2d0cf4eea43b11ffe0d912290319431d0b65e26678146ceed45f",
+  "n_src": 820,
+  "n_lab": 96,
+  "adapt": 688,
+  "eval": 732
+ },
+ "ss_C2_folda": {
+  "sha256": "4c64fb86435586aa21d5a23ad7ffd1fbc2af013724b6733a3a628009371affe4",
+  "n_src": 820,
+  "n_lab": 80,
+  "adapt": 732,
+  "eval": 688
+ },
+ "ss_C2_foldb": {
+  "sha256": "219101e3abf968683aefb569d46c7f3532f87bc62c6ce910df17c240b6fe33f5",
+  "n_src": 820,
+  "n_lab": 80,
+  "adapt": 688,
+  "eval": 732
+ },
+ "ss_C3_folda": {
+  "sha256": "46dc3693bbdb9bc6dd8a3c6b72304544c6e07f79ac5a255690379e4875ad5b22",
+  "n_src": 717,
+  "n_lab": 80,
+  "adapt": 697,
+  "eval": 666
+ },
+ "ss_C3_foldb": {
+  "sha256": "889f9a9dd366ed736c3ec3dd012b8beff53b0a476caab207d64ebf14668f3e38",
+  "n_src": 717,
+  "n_lab": 80,
+  "adapt": 666,
+  "eval": 697
+ }
+}
