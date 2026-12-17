@@ -1,0 +1,98 @@
+== 50 % (seeds 0-2, 18 runs) ==
+v1           acc_known 0.856 rec_unknown 0.749 H 0.780 acc_unknown_clu 0.558 nmi 0.739
+v2           acc_known 0.805 rec_unknown 0.840 H 0.801 acc_unknown_clu 0.605 nmi 0.766
+v3           acc_known 0.877 rec_unknown 0.926 H 0.893 acc_unknown_clu 0.589 nmi 0.823
+OSBP(特征)     acc_known 0.642 rec_unknown 0.038 H 0.056 acc_unknown_clu 0.088 nmi 0.357
+DANN(特征)     acc_known 0.718 rec_unknown 0.030 H 0.052 acc_unknown_clu 0.070 nmi 0.394
+DCC(特征)      acc_known 0.802 rec_unknown 0.096 H 0.066 acc_unknown_clu 0.068 nmi 0.424
+OVANet(特征)   acc_known 0.787 rec_unknown 0.206 H 0.185 acc_unknown_clu 0.318 nmi 0.621
+MSP(特征)      acc_known 0.000 rec_unknown 1.000 H 0.000 acc_unknown_clu 0.671 nmi 0.485
+MAHA(特征)     acc_known 0.000 rec_unknown 1.000 H 0.000 acc_unknown_clu 0.832 nmi 0.654
+  v1 - OSBP(特征) H                +0.724 [+0.658, +0.784] 优于
+  v1 - OSBP(特征) acc_unknown_clu  +0.468 [+0.339, +0.577] 优于
+  v1 - DANN(特征) H                +0.728 [+0.659, +0.784] 优于
+  v1 - DANN(特征) acc_unknown_clu  +0.530 [+0.404, +0.657] 优于
+  v1 - DCC(特征) H                +0.714 [+0.622, +0.800] 优于
+  v1 - DCC(特征) acc_unknown_clu  +0.490 [+0.415, +0.554] 优于
+  v1 - OVANet(特征) H                +0.595 [+0.506, +0.678] 优于
+  v1 - OVANet(特征) acc_unknown_clu  +0.205 [+0.065, +0.341] 优于
+  v1 - MSP(特征) H                +0.780 [+0.756, +0.803] 优于
+  v1 - MSP(特征) acc_unknown_clu  -0.113 [-0.276, +0.041] 未见差异
+  v1 - MAHA(特征) H                +0.780 [+0.756, +0.803] 优于
+  v1 - MAHA(特征) acc_unknown_clu  -0.274 [-0.343, -0.200] 不如
+  v2 - OSBP(特征) H                +0.745 [+0.641, +0.845] 优于
+  v2 - OSBP(特征) acc_unknown_clu  +0.516 [+0.454, +0.584] 优于
+  v2 - DANN(特征) H                +0.749 [+0.615, +0.862] 优于
+  v2 - DANN(特征) acc_unknown_clu  +0.530 [+0.404, +0.657] 优于
+  v2 - DCC(特征) H                +0.734 [+0.622, +0.838] 优于
+  v2 - DCC(特征) acc_unknown_clu  +0.536 [+0.496, +0.574] 优于
+  v2 - OVANet(特征) H                +0.616 [+0.583, +0.647] 优于
+  v2 - OVANet(特征) acc_unknown_clu  +0.249 [+0.092, +0.390] 优于
+  v2 - MSP(特征) H                +0.801 [+0.711, +0.892] 优于
+  v2 - MSP(特征) acc_unknown_clu  -0.066 [-0.178, +0.049] 未见差异
+  v2 - MAHA(特征) H                +0.801 [+0.711, +0.892] 优于
+  v2 - MAHA(特征) acc_unknown_clu  -0.228 [-0.298, -0.167] 不如
+  v3 - OSBP(特征) H                +0.837 [+0.773, +0.892] 优于
+  v3 - OSBP(特征) acc_unknown_clu  +0.516 [+0.454, +0.584] 优于
+  v3 - DANN(特征) H                +0.841 [+0.750, +0.914] 优于
+  v3 - DANN(特征) acc_unknown_clu  +0.530 [+0.404, +0.657] 优于
+  v3 - DCC(特征) H                +0.827 [+0.741, +0.894] 优于
+  v3 - DCC(特征) acc_unknown_clu  +0.521 [+0.490, +0.549] 优于
+  v3 - OVANet(特征) H                +0.708 [+0.668, +0.754] 优于
+  v3 - OVANet(特征) acc_unknown_clu  +0.235 [+0.082, +0.371] 优于
+  v3 - MSP(特征) H                +0.893 [+0.847, +0.946] 优于
+  v3 - MSP(特征) acc_unknown_clu  -0.082 [-0.194, +0.042] 未见差异
+  v3 - MAHA(特征) H                +0.893 [+0.847, +0.946] 优于
+  v3 - MAHA(特征) acc_unknown_clu  -0.243 [-0.305, -0.183] 不如
+  描述 OSBP(特征) - OSBP(信号) H -0.018 [-0.092, +0.061]
+  描述 DANN(特征) - DANN(信号) H -0.079 [-0.155, +0.032]
+  描述 DCC(特征) - DCC(信号) H -0.127 [-0.202, -0.035]
+  描述 OVANet(特征) - OVANet(信号) H -0.049 [-0.155, +0.048]
+== 75 % (seeds 0-2, 18 runs) ==
+v1           acc_known 0.972 rec_unknown 0.813 H 0.879 acc_unknown_clu 0.635 nmi 0.827
+v2           acc_known 0.912 rec_unknown 0.840 H 0.862 acc_unknown_clu 0.607 nmi 0.802
+v3           acc_known 0.957 rec_unknown 0.839 H 0.888 acc_unknown_clu 0.589 nmi 0.801
+OSBP(特征)     acc_known 0.693 rec_unknown 0.047 H 0.060 acc_unknown_clu 0.065 nmi 0.437
+DANN(特征)     acc_known 0.808 rec_unknown 0.021 H 0.027 acc_unknown_clu 0.079 nmi 0.466
+DCC(特征)      acc_known 0.926 rec_unknown 0.175 H 0.207 acc_unknown_clu 0.125 nmi 0.511
+OVANet(特征)   acc_known 0.937 rec_unknown 0.196 H 0.229 acc_unknown_clu 0.483 nmi 0.754
+MSP(特征)      acc_known 0.030 rec_unknown 1.000 H 0.055 acc_unknown_clu 0.774 nmi 0.597
+MAHA(特征)     acc_known 0.000 rec_unknown 1.000 H 0.000 acc_unknown_clu 0.911 nmi 0.733
+  v1 - OSBP(特征) H                +0.819 [+0.721, +0.916] 优于
+  v1 - OSBP(特征) acc_unknown_clu  +0.538 [+0.486, +0.592] 优于
+  v1 - DANN(特征) H                +0.852 [+0.786, +0.920] 优于
+  v1 - DANN(特征) acc_unknown_clu  +0.534 [+0.481, +0.623] 优于
+  v1 - DCC(特征) H                +0.672 [+0.493, +0.848] 优于
+  v1 - DCC(特征) acc_unknown_clu  +0.510 [+0.439, +0.598] 优于
+  v1 - OVANet(特征) H                +0.650 [+0.575, +0.713] 优于
+  v1 - OVANet(特征) acc_unknown_clu  +0.152 [-0.047, +0.336] 未见差异
+  v1 - MSP(特征) H                +0.824 [+0.701, +0.946] 优于
+  v1 - MSP(特征) acc_unknown_clu  -0.138 [-0.242, -0.018] 不如
+  v1 - MAHA(特征) H                +0.879 [+0.798, +0.960] 优于
+  v1 - MAHA(特征) acc_unknown_clu  -0.276 [-0.294, -0.248] 不如
+  v2 - OSBP(特征) H                +0.802 [+0.710, +0.901] 优于
+  v2 - OSBP(特征) acc_unknown_clu  +0.505 [+0.461, +0.539] 优于
+  v2 - DANN(特征) H                +0.835 [+0.791, +0.877] 优于
+  v2 - DANN(特征) acc_unknown_clu  +0.459 [+0.389, +0.506] 优于
+  v2 - DCC(特征) H                +0.655 [+0.468, +0.848] 优于
+  v2 - DCC(特征) acc_unknown_clu  +0.482 [+0.413, +0.545] 优于
+  v2 - OVANet(特征) H                +0.633 [+0.570, +0.694] 优于
+  v2 - OVANet(特征) acc_unknown_clu  +0.143 [-0.088, +0.368] 未见差异
+  v2 - MSP(特征) H                +0.808 [+0.704, +0.909] 优于
+  v2 - MSP(特征) acc_unknown_clu  -0.167 [-0.269, -0.061] 不如
+  v2 - MAHA(特征) H                +0.862 [+0.802, +0.927] 优于
+  v2 - MAHA(特征) acc_unknown_clu  -0.304 [-0.357, -0.251] 不如
+  v3 - OSBP(特征) H                +0.827 [+0.740, +0.915] 优于
+  v3 - OSBP(特征) acc_unknown_clu  +0.474 [+0.421, +0.526] 优于
+  v3 - DANN(特征) H                +0.860 [+0.806, +0.924] 优于
+  v3 - DANN(特征) acc_unknown_clu  +0.478 [+0.390, +0.537] 优于
+  v3 - DCC(特征) H                +0.681 [+0.511, +0.854] 优于
+  v3 - DCC(特征) acc_unknown_clu  +0.464 [+0.397, +0.532] 优于
+  v3 - OVANet(特征) H                +0.659 [+0.602, +0.712] 优于
+  v3 - OVANet(特征) acc_unknown_clu  +0.114 [-0.094, +0.321] 未见差异
+  v3 - MSP(特征) H                +0.833 [+0.711, +0.952] 优于
+  v3 - MSP(特征) acc_unknown_clu  -0.185 [-0.291, -0.076] 不如
+  v3 - MAHA(特征) H                +0.888 [+0.817, +0.958] 优于
+  v3 - MAHA(特征) acc_unknown_clu  -0.322 [-0.377, -0.260] 不如
+  描述 DCC(特征) - DCC(信号) H +0.043 [-0.146, +0.218]
+  描述 OVANet(特征) - OVANet(信号) H +0.016 [-0.087, +0.121]
