@@ -1,0 +1,12 @@
+== 50 %   (v1: H 0.780, clu 0.558)
+OSBP    orig H 0.017 (acck 0.764 recu 0.010) | otsu H 0.109 (acck 0.146 recu 0.538 clu 0.407) | otsu-orig +0.092 [+0.006,+0.182] | v1-otsu H +0.671 [+0.586,+0.754] clu +0.151 [+0.055,+0.239]
+DANN    orig H 0.032 (acck 0.725 recu 0.020) | otsu H 0.293 (acck 0.290 recu 0.510 clu 0.383) | otsu-orig +0.261 [+0.199,+0.333] | v1-otsu H +0.487 [+0.421,+0.550] clu +0.175 [+0.073,+0.281]
+OVANet  orig H 0.185 (acck 0.791 recu 0.206) | otsu H 0.341 (acck 0.486 recu 0.484 clu 0.352) | otsu-orig +0.156 [+0.091,+0.217] | v1-otsu H +0.439 [+0.398,+0.478] clu +0.206 [+0.131,+0.290]
+MSP     orig H 0.000 (acck 0.000 recu 1.000) | otsu H 0.598 (acck 0.555 recu 0.821 clu 0.562) | otsu-orig +0.598 [+0.408,+0.765] | v1-otsu H +0.182 [+0.015,+0.383] clu -0.004 [-0.082,+0.081]
+MAHA    orig H 0.000 (acck 0.000 recu 1.000) | otsu H 0.711 (acck 0.722 recu 0.723 clu 0.639) | otsu-orig +0.711 [+0.668,+0.759] | v1-otsu H +0.068 [+0.016,+0.126] clu -0.081 [-0.175,+0.017]
+== 75 %   (v1: H 0.879, clu 0.635)
+OSBP    orig H 0.039 (acck 0.753 recu 0.023) | otsu H 0.230 (acck 0.349 recu 0.379 clu 0.298) | otsu-orig +0.191 [+0.125,+0.282] | v1-otsu H +0.649 [+0.568,+0.736] clu +0.337 [+0.226,+0.458]
+DANN    orig H 0.031 (acck 0.781 recu 0.022) | otsu H 0.359 (acck 0.300 recu 0.608 clu 0.416) | otsu-orig +0.327 [+0.148,+0.479] | v1-otsu H +0.520 [+0.379,+0.666] clu +0.219 [+0.145,+0.299]
+OVANet  orig H 0.229 (acck 0.938 recu 0.196) | otsu H 0.463 (acck 0.548 recu 0.502 clu 0.432) | otsu-orig +0.234 [+0.212,+0.259] | v1-otsu H +0.415 [+0.323,+0.489] clu +0.203 [+0.167,+0.245]
+MSP     orig H 0.055 (acck 0.030 recu 1.000) | otsu H 0.850 (acck 0.808 recu 0.916 clu 0.731) | otsu-orig +0.796 [+0.713,+0.882] | v1-otsu H +0.028 [-0.068,+0.160] clu -0.096 [-0.209,+0.041]
+MAHA    orig H 0.000 (acck 0.000 recu 1.000) | otsu H 0.801 (acck 0.855 recu 0.785 clu 0.709) | otsu-orig +0.801 [+0.723,+0.858] | v1-otsu H +0.078 [-0.046,+0.215] clu -0.074 [-0.183,+0.057]
