@@ -1,0 +1,24 @@
+{
+ "package": "cmp-mt",
+ "files": {
+  "README_mt.md": "56ea071a606c08abdb39eca86402685e5ce1f8b75aa25c42d6dfe68cd5ed251b",
+  "baselines_cmp2.py": "b09a574ae5a20b81b9decad49b8db67921903b0207fd34226373dde631a67163",
+  "baselines_da1.py": "9c049f95ce15b619077fe308a4bdc2d344427cf7c5d81e217f55411046df9896",
+  "check_pred.py": "9e17269976a86ae84b461c6676770b8817b837d9e586e6d86fbb41077483caab",
+  "cmp_run2.py": "7e5be4342c558a5e1a1beb1ed70f1dbad9a40ea2ca9978d95516b3ee6de91db6",
+  "collect_mt.ps1": "ef254459a9f5bf124386aeb45319adb479afa8ecf444500c5824eac6f44bd833",
+  "cs_adapter.py": "b0d4ff2c163cd673c547f32b0ef718f3075c09afe40b164126bcc09a9a853cb3",
+  "da_common.py": "f04306b97e2929495916669f32f538e3cc9617775e0ae1bee6817bee2b458138",
+  "etf_da.py": "cb4c644baaf3fadacc093e9597c3ba77d5a860923aabb4f02d4c4c7154e25332",
+  "gpu_runtime.py": "ea887065b94e6c07692121bbd249012d36b808ebc914283050afc9d52d075046",
+  "kr_modules.py": "7dfe0e59aed59963b03386fd78a0d00ef4966d2d776d6846112385f1b88a303f",
+  "make_splits_mt.ps1": "69e6bedf920f73110158fca6a46e78a1b593cc0c00e3e0aa8fa1bbc1dc03bb3f",
+  "make_splits_mt.py": "3096e4ba20f8dd88ceb837f32685d22878828306e96850a8e0860895524effff",
+  "mt_common.ps1": "b6499bce4a48938a790c37210a0aed609d71aec30d0daac197faa81edb31d2e2",
+  "placlm_port.py": "3b3f411c397eec711636c5d1a37a3d0c5e1fd9bae81c1f0e871a5ab8efb5f001",
+  "pool_mt_f16.sha256": "544b1b6293cca45f9566f532963a56998ea74e82ecf6e922ef6cb1a5e8483df0",
+  "register_mt.md": "42eb46258f32585eb87180d72b09ff297b3a7754cf34c3e4688895f12dac50d8",
+  "run_check_mt.ps1": "dbdb2b50f9ae4defa7b2fc8eef0555f9d901c1e1c7ee1490413856b27a9f6b1c",
+  "run_mt.ps1": "a8dfa982c748506ddcad972be98345074166fcfcc326dcecbfe61d8463a209c8"
+ }
+}
