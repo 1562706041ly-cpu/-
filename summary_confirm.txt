@@ -1,0 +1,44 @@
+means seeds 0-9: 
+  v1    acc_known 0.570 rec_unknown 0.740 H 0.587 acc_unknown_clu 0.551 nmi 0.593 n_unknown_cat 3.000
+  v2    acc_known 0.481 rec_unknown 0.772 H 0.552 acc_unknown_clu 0.587 nmi 0.624 n_unknown_cat 3.917
+  v3    acc_known 0.516 rec_unknown 0.839 H 0.603 acc_unknown_clu 0.574 nmi 0.642 n_unknown_cat 4.300
+  v3W   acc_known 0.382 rec_unknown 0.847 H 0.500 acc_unknown_clu 0.579 nmi 0.624 n_unknown_cat 4.250
+per-split H (seeds 0-9): v2: 0.669 0.512 0.613 0.646 0.384 0.489 | v3: 0.762 0.515 0.812 0.632 0.410 0.488 | v3W: 0.760 0.515 0.413 0.415 0.410 0.488
+主判定 v3W - v2 H: -0.052 [-0.148, +0.036] 未见差异  per split +0.091 +0.003 -0.200 -0.231 +0.026 -0.001
+v3 - v2 H: +0.051 [+0.000, +0.117] 优于  per split +0.092 +0.002 +0.199 -0.013 +0.026 -0.001
+v3W - v3 H: -0.103 [-0.236, -0.000] 不如  per split -0.001 +0.000 -0.399 -0.217 +0.000 +0.000
+v2 - v1 H: -0.035 [-0.085, +0.013] 未见差异  per split -0.128 -0.012 -0.102 +0.053 +0.007 -0.029
+means seeds 0-2:
+  v1      acc_known 0.568 rec_unknown 0.730 H 0.586 acc_unknown_clu 0.539 nmi 0.583 n_unknown_cat 2.944
+  v2      acc_known 0.498 rec_unknown 0.757 H 0.561 acc_unknown_clu 0.569 nmi 0.602 n_unknown_cat 3.667
+  v3      acc_known 0.516 rec_unknown 0.828 H 0.605 acc_unknown_clu 0.565 nmi 0.639 n_unknown_cat 4.389
+  v3W     acc_known 0.372 rec_unknown 0.835 H 0.491 acc_unknown_clu 0.572 nmi 0.620 n_unknown_cat 4.333
+  OVANET  acc_known 0.545 rec_unknown 0.006 H 0.011 acc_unknown_clu 0.016 nmi 0.055 n_unknown_cat 3.000
+  DCC     acc_known 0.405 rec_unknown 0.260 H 0.092 acc_unknown_clu 0.150 nmi 0.287 n_unknown_cat 1.278
+  PLACLM  acc_known 0.437 rec_unknown 0.205 H 0.189 acc_unknown_clu 0.228 nmi 0.333 n_unknown_cat 3.000
+  v1 - OVANET H                +0.574 [+0.460, +0.693] 优于 (splits 6)
+  v1 - OVANET acc_unknown_clu  +0.485 [+0.444, +0.528] 优于 (splits 3)
+  v1 - DCC H                +0.494 [+0.346, +0.641] 优于 (splits 6)
+  v1 - DCC acc_unknown_clu  +0.389 [+0.237, +0.556] 优于 (splits 6)
+  v1 - PLACLM H                +0.397 [+0.267, +0.520] 优于 (splits 6)
+  v1 - PLACLM acc_unknown_clu  +0.346 [+0.197, +0.480] 优于 (splits 6)
+  v2 - OVANET H                +0.550 [+0.456, +0.638] 优于 (splits 6)
+  v2 - OVANET acc_unknown_clu  +0.562 [+0.444, +0.655] 优于 (splits 3)
+  v2 - DCC H                +0.469 [+0.342, +0.592] 优于 (splits 6)
+  v2 - DCC acc_unknown_clu  +0.420 [+0.279, +0.568] 优于 (splits 6)
+  v2 - PLACLM H                +0.372 [+0.254, +0.511] 优于 (splits 6)
+  v2 - PLACLM acc_unknown_clu  +0.366 [+0.227, +0.486] 优于 (splits 6)
+  v3 - OVANET H                +0.594 [+0.484, +0.725] 优于 (splits 6)
+  v3 - OVANET acc_unknown_clu  +0.583 [+0.483, +0.716] 优于 (splits 3)
+  v3 - DCC H                +0.513 [+0.370, +0.677] 优于 (splits 6)
+  v3 - DCC acc_unknown_clu  +0.415 [+0.263, +0.565] 优于 (splits 6)
+  v3 - PLACLM H                +0.416 [+0.279, +0.555] 优于 (splits 6)
+  v3 - PLACLM acc_unknown_clu  +0.370 [+0.207, +0.547] 优于 (splits 6)
+  v3W - OVANET H                +0.480 [+0.404, +0.591] 优于 (splits 6)
+  v3W - OVANET acc_unknown_clu  +0.552 [+0.483, +0.622] 优于 (splits 3)
+  v3W - DCC H                +0.399 [+0.304, +0.518] 优于 (splits 6)
+  v3W - DCC acc_unknown_clu  +0.422 [+0.268, +0.599] 优于 (splits 6)
+  v3W - PLACLM H                +0.302 [+0.236, +0.371] 优于 (splits 6)
+  v3W - PLACLM acc_unknown_clu  +0.372 [+0.217, +0.512] 优于 (splits 6)
+v3W round-1: changed 7865, precision 0.632, whole-cluster 75
+v3 mechanism: base rate 0.488, precision 0.640, recall 0.409, damage 0.219
