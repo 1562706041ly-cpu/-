@@ -1,0 +1,72 @@
+== 50to100 (seeds 0-2)
+  v1      acc_k 0.812 rec_u 0.713 H 0.732 clu 0.614
+  v2      acc_k 0.740 rec_u 0.780 H 0.736 clu 0.637
+  v3      acc_k 0.669 rec_u 0.822 H 0.710 clu 0.658
+  OVANet  acc_k 0.427 rec_u 0.023 H 0.038 clu 0.037
+  DCC     acc_k 0.798 rec_u 0.076 H 0.123 clu 0.070
+    v1 - OVANet H                +0.694 [+0.575, +0.805] 优于
+    v1 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v1 - DCC H                +0.609 [+0.511, +0.715] 优于
+    v1 - DCC acc_unknown_clu  +0.545 [+0.463, +0.626] 优于
+    v2 - OVANet H                +0.698 [+0.559, +0.837] 优于
+    v2 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v2 - DCC H                +0.613 [+0.489, +0.745] 优于
+    v2 - DCC acc_unknown_clu  +0.567 [+0.475, +0.653] 优于
+    v3 - OVANet H                +0.672 [+0.538, +0.804] 优于
+    v3 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v3 - DCC H                +0.586 [+0.447, +0.736] 优于
+    v3 - DCC acc_unknown_clu  +0.589 [+0.493, +0.668] 优于
+== 75to100 (seeds 0-2)
+  v1      acc_k 0.893 rec_u 0.845 H 0.850 clu 0.642
+  v2      acc_k 0.883 rec_u 0.911 H 0.889 clu 0.579
+  v3      acc_k 0.850 rec_u 0.944 H 0.887 clu 0.634
+  OVANet  acc_k 0.484 rec_u 0.036 H 0.062 clu 0.032
+  DCC     acc_k 0.768 rec_u 0.083 H 0.070 clu 0.073
+    v1 - OVANet H                +0.788 [+0.706, +0.866] 优于
+    v1 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v1 - DCC H                +0.779 [+0.677, +0.890] 优于
+    v1 - DCC acc_unknown_clu  +0.569 [+0.445, +0.691] 优于
+    v2 - OVANet H                +0.827 [+0.778, +0.875] 优于
+    v2 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v2 - DCC H                +0.819 [+0.741, +0.905] 优于
+    v2 - DCC acc_unknown_clu  +0.506 [+0.419, +0.586] 优于
+    v3 - OVANet H                +0.824 [+0.745, +0.897] 优于
+    v3 - OVANet acc_unknown_clu  +nan [+nan, +nan] 未见差异
+    v3 - DCC H                +0.816 [+0.716, +0.919] 优于
+    v3 - DCC acc_unknown_clu  +0.561 [+0.462, +0.659] 优于
+== 50to75 (seeds 0-2)
+  v1      acc_k 0.756 rec_u 0.748 H 0.734 clu 0.635
+  v2      acc_k 0.808 rec_u 0.767 H 0.774 clu 0.628
+  v3      acc_k 0.797 rec_u 0.790 H 0.779 clu 0.622
+  OVANet  acc_k 0.533 rec_u 0.036 H 0.062 clu 0.033
+  DCC     acc_k 0.776 rec_u 0.102 H 0.147 clu 0.082
+    v1 - OVANet H                +0.672 [+0.587, +0.761] 优于
+    v1 - OVANet acc_unknown_clu  +0.604 [+0.538, +0.660] 优于
+    v1 - DCC H                +0.588 [+0.439, +0.744] 优于
+    v1 - DCC acc_unknown_clu  +0.553 [+0.437, +0.636] 优于
+    v2 - OVANet H                +0.711 [+0.623, +0.786] 优于
+    v2 - OVANet acc_unknown_clu  +0.578 [+0.526, +0.617] 优于
+    v2 - DCC H                +0.627 [+0.478, +0.769] 优于
+    v2 - DCC acc_unknown_clu  +0.545 [+0.468, +0.598] 优于
+    v3 - OVANet H                +0.717 [+0.618, +0.804] 优于
+    v3 - OVANet acc_unknown_clu  +0.590 [+0.534, +0.639] 优于
+    v3 - DCC H                +0.632 [+0.479, +0.776] 优于
+    v3 - DCC acc_unknown_clu  +0.539 [+0.428, +0.624] 优于
+== 75to50 (seeds 0-2)
+  v1      acc_k 0.751 rec_u 0.855 H 0.787 clu 0.610
+  v2      acc_k 0.749 rec_u 0.877 H 0.789 clu 0.608
+  v3      acc_k 0.706 rec_u 0.912 H 0.772 clu 0.608
+  OVANet  acc_k 0.427 rec_u 0.070 H 0.104 clu 0.058
+  DCC     acc_k 0.627 rec_u 0.153 H 0.147 clu 0.110
+    v1 - OVANet H                +0.683 [+0.599, +0.769] 优于
+    v1 - OVANet acc_unknown_clu  +0.571 [+0.480, +0.660] 优于
+    v1 - DCC H                +0.640 [+0.577, +0.721] 优于
+    v1 - DCC acc_unknown_clu  +0.500 [+0.444, +0.553] 优于
+    v2 - OVANet H                +0.685 [+0.603, +0.772] 优于
+    v2 - OVANet acc_unknown_clu  +0.554 [+0.483, +0.619] 优于
+    v2 - DCC H                +0.642 [+0.578, +0.715] 优于
+    v2 - DCC acc_unknown_clu  +0.497 [+0.459, +0.535] 优于
+    v3 - OVANet H                +0.669 [+0.573, +0.772] 优于
+    v3 - OVANet acc_unknown_clu  +0.554 [+0.483, +0.619] 优于
+    v3 - DCC H                +0.625 [+0.566, +0.674] 优于
+    v3 - DCC acc_unknown_clu  +0.497 [+0.459, +0.536] 优于
