@@ -1,0 +1,28 @@
+== 100 -> 50 % (seeds 0-2)
+  v1     acc_k 0.856 rec_u 0.749 H 0.780 clu 0.558
+  v2     acc_k 0.805 rec_u 0.840 H 0.801 clu 0.605
+  CE     acc_k 0.599 rec_u 0.451 H 0.476 clu 0.199
+  PLz    acc_k 0.619 rec_u 0.791 H 0.669 clu 0.653
+  PLcat  acc_k 0.757 rec_u 0.837 H 0.772 clu 0.695
+    CE - v1 H                -0.303 [-0.393, -0.211] 不如
+    CE - v1 acc_unknown_clu  -0.359 [-0.446, -0.266] 不如
+    PLz - v1 H                -0.111 [-0.177, -0.042] 不如
+    PLz - v1 acc_unknown_clu  +0.095 [+0.008, +0.170] 优于
+    PLcat - v1 H                -0.008 [-0.062, +0.039] 未见差异
+    PLcat - v1 acc_unknown_clu  +0.137 [+0.069, +0.197] 优于
+    PLcat - v2 H                -0.029 [-0.133, +0.083] 未见差异
+    PLcat - v2 acc_unknown_clu  +0.090 [+0.041, +0.136] 优于
+== 100 -> 75 % (seeds 0-2)
+  v1     acc_k 0.972 rec_u 0.813 H 0.879 clu 0.635
+  v2     acc_k 0.912 rec_u 0.840 H 0.862 clu 0.607
+  CE     acc_k 0.534 rec_u 0.332 H 0.390 clu 0.138
+  PLz    acc_k 0.594 rec_u 0.817 H 0.664 clu 0.763
+  PLcat  acc_k 0.782 rec_u 0.847 H 0.789 clu 0.792
+    CE - v1 H                -0.489 [-0.623, -0.355] 不如
+    CE - v1 acc_unknown_clu  -0.497 [-0.599, -0.390] 不如
+    PLz - v1 H                -0.214 [-0.292, -0.129] 不如
+    PLz - v1 acc_unknown_clu  +0.128 [+0.006, +0.231] 优于
+    PLcat - v1 H                -0.090 [-0.140, -0.032] 不如
+    PLcat - v1 acc_unknown_clu  +0.157 [+0.078, +0.235] 优于
+    PLcat - v2 H                -0.073 [-0.127, -0.020] 不如
+    PLcat - v2 acc_unknown_clu  +0.185 [+0.123, +0.243] 优于
