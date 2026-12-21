@@ -1,0 +1,29 @@
+== 2000 -> 1000
+  v1    seeds 10: acc_known 0.766  rec_unknown 0.939  H 0.839  acc_unknown_clu 0.858  nmi 0.891  n_unknown_cat 4.150
+  v2    seeds 10: acc_known 0.765  rec_unknown 0.921  H 0.824  acc_unknown_clu 0.835  nmi 0.906  n_unknown_cat 4.333
+  v1    seeds  3: acc_known 0.766  rec_unknown 0.931  H 0.835  acc_unknown_clu 0.850  nmi 0.891  n_unknown_cat 4.111
+  v2    seeds  3: acc_known 0.768  rec_unknown 0.913  H 0.818  acc_unknown_clu 0.825  nmi 0.898  n_unknown_cat 4.444
+  A-cat seeds  3: acc_known 0.768  rec_unknown 0.913  H 0.818  acc_unknown_clu 0.743  nmi 0.870  n_unknown_cat 5.278
+== 2000 -> 3000
+  v1    seeds 10: acc_known 0.719  rec_unknown 0.721  H 0.704  acc_unknown_clu 0.595  nmi 0.842  n_unknown_cat 4.450
+  v2    seeds 10: acc_known 0.510  rec_unknown 0.723  H 0.576  acc_unknown_clu 0.598  nmi 0.849  n_unknown_cat 5.000
+  v1    seeds  3: acc_known 0.727  rec_unknown 0.714  H 0.708  acc_unknown_clu 0.588  nmi 0.840  n_unknown_cat 4.444
+  v2    seeds  3: acc_known 0.510  rec_unknown 0.684  H 0.558  acc_unknown_clu 0.558  nmi 0.846  n_unknown_cat 4.889
+  A-cat seeds  3: acc_known 0.510  rec_unknown 0.684  H 0.558  acc_unknown_clu 0.548  nmi 0.841  n_unknown_cat 5.056
+== 2000 -> all
+  v1    seeds 10: acc_known 0.742  rec_unknown 0.830  H 0.772  acc_unknown_clu 0.727  nmi 0.866  n_unknown_cat 4.300
+  v2    seeds 10: acc_known 0.638  rec_unknown 0.822  H 0.700  acc_unknown_clu 0.716  nmi 0.877  n_unknown_cat 4.667
+  v1    seeds  3: acc_known 0.746  rec_unknown 0.822  H 0.771  acc_unknown_clu 0.719  nmi 0.865  n_unknown_cat 4.278
+  v2    seeds  3: acc_known 0.639  rec_unknown 0.798  H 0.688  acc_unknown_clu 0.692  nmi 0.872  n_unknown_cat 4.667
+  A-cat seeds  3: acc_known 0.639  rec_unknown 0.798  H 0.688  acc_unknown_clu 0.646  nmi 0.856  n_unknown_cat 5.167
+== MAIN (register 5): acc_unknown_clu  A-cat - v2, seeds 0-2, 12 units
+  -0.046 [-0.078, -0.018] 不如  per unit: -0.15 -0.13 -0.11 -0.01 -0.08 -0.01 -0.01 -0.04 +0.00 +0.00 -0.01 +0.00
+== secondary / descriptive
+  nmi A-cat - v2 (seeds 3): -0.016 [-0.028, -0.004] 不如
+  H v2 - v1 (seeds 10): -0.072 [-0.128, -0.017] 不如
+  acc_unknown_clu v2 - v1 (seeds 10): -0.010 [-0.034, +0.009] 未见差异
+  1000: A-cat - v2 acc_unknown_clu -0.082 (6 units, no interval)
+  3000: A-cat - v2 acc_unknown_clu -0.010 (6 units, no interval)
+  per-split H v2 (seeds 0-9): 1000R0 0.925 1000R1 0.937 1000R2 1.000 1000R3 0.651 1000R4 0.731 1000R5 0.698 3000R0 0.864 3000R1 0.524 3000R2 0.625 3000R3 0.818 3000R4 0.372 3000R5 0.252
+  per-split clu v2 / A-cat (seeds 0-2): 1000R0 0.77/0.62 1000R1 0.89/0.76 1000R2 1.00/0.89 1000R3 0.77/0.76 1000R4 0.66/0.59 1000R5 0.86/0.84 3000R0 0.63/0.62 3000R1 0.33/0.29 3000R2 0.55/0.55 3000R3 0.84/0.84 3000R4 0.48/0.47 3000R5 0.51/0.51
+  PLcat own decision H (descriptive, seeds 0-2): 0.486
