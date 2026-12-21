@@ -1,0 +1,74 @@
+[
+ {
+  "split": "R0",
+  "known": [
+   "health",
+   "bearing_inner_H"
+  ],
+  "unknown": [
+   "broken_bar",
+   "bend",
+   "static_eccentricity_H"
+  ]
+ },
+ {
+  "split": "R1",
+  "known": [
+   "health",
+   "bearing_outer_H"
+  ],
+  "unknown": [
+   "bearing_inner_H",
+   "static_eccentricity_H",
+   "winding_H"
+  ]
+ },
+ {
+  "split": "R2",
+  "known": [
+   "health",
+   "bearing_ball_H"
+  ],
+  "unknown": [
+   "bearing_inner_H",
+   "static_eccentricity_H",
+   "winding_H"
+  ]
+ },
+ {
+  "split": "R3",
+  "known": [
+   "health",
+   "broken_bar"
+  ],
+  "unknown": [
+   "bearing_inner_H",
+   "bearing_ball_H",
+   "bend"
+  ]
+ },
+ {
+  "split": "R4",
+  "known": [
+   "health",
+   "bend"
+  ],
+  "unknown": [
+   "bearing_ball_H",
+   "broken_bar",
+   "static_eccentricity_H"
+  ]
+ },
+ {
+  "split": "R5",
+  "known": [
+   "health",
+   "static_eccentricity_H"
+  ],
+  "unknown": [
+   "bearing_outer_H",
+   "bend",
+   "winding_H"
+  ]
+ }
+]
