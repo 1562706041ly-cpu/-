@@ -1,0 +1,23 @@
+== 100to50
+  v2      H 0.801  acc_unknown_clu 0.605  nmi 0.766  n_unknown_cat 5.44
+  A-hand  H 0.801  acc_unknown_clu 0.605  nmi 0.766  n_unknown_cat 5.44
+  A-z     H 0.801  acc_unknown_clu 0.707  nmi 0.763  n_unknown_cat 3.89
+  A-cat   H 0.801  acc_unknown_clu 0.724  nmi 0.786  n_unknown_cat 4.17
+== 100to75
+  v2      H 0.862  acc_unknown_clu 0.607  nmi 0.802  n_unknown_cat 4.83
+  A-hand  H 0.862  acc_unknown_clu 0.607  nmi 0.802  n_unknown_cat 4.83
+  A-z     H 0.862  acc_unknown_clu 0.767  nmi 0.831  n_unknown_cat 3.17
+  A-cat   H 0.862  acc_unknown_clu 0.814  nmi 0.857  n_unknown_cat 2.94
+== all
+  v2      H 0.831  acc_unknown_clu 0.606  nmi 0.784  n_unknown_cat 5.14
+  A-hand  H 0.831  acc_unknown_clu 0.606  nmi 0.784  n_unknown_cat 5.14
+  A-z     H 0.831  acc_unknown_clu 0.737  nmi 0.797  n_unknown_cat 3.53
+  A-cat   H 0.831  acc_unknown_clu 0.769  nmi 0.822  n_unknown_cat 3.56
+== comparisons, acc_unknown_clu, 12 units
+  A-hand - v2: +0.000 [+0.000, +0.000] 未见差异
+  A-z - v2: +0.131 [+0.090, +0.170] 优于
+  A-cat - v2: +0.163 [+0.117, +0.210] 优于
+  A-z - A-hand: +0.131 [+0.090, +0.170] 优于
+  A-cat - A-hand: +0.163 [+0.117, +0.210] 优于
+  A-cat - A-z: +0.032 [+0.003, +0.063] 优于
+== selection (register 2.4): A-cat  (highest mean with lower bound vs v2 > 0); lower bounds vs v2 {'A-hand': np.float64(0.0), 'A-z': np.float64(0.09049562140206857), 'A-cat': np.float64(0.11683713309319511)}; vs A-hand {'A-z': np.float64(0.09049562140206857), 'A-cat': np.float64(0.11683713309319511)}

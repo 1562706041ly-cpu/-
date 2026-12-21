@@ -1,0 +1,37 @@
+open-scenario v1/v2 identical to stored data-cs-mt predictions: 240/240
+== open
+  v1   false_reject 0.077  says_no_unknown 0.000  n_unknown_cat 4.71  H 0.796  rec_u 0.786  acc_k 0.848  clu 0.614
+  v1C  false_reject 0.031  says_no_unknown 0.000  n_unknown_cat 2.98  H 0.658  rec_u 0.564  acc_k 0.892  clu 0.462
+  v2   false_reject 0.095  says_no_unknown 0.000  n_unknown_cat 5.32  H 0.818  rec_u 0.829  acc_k 0.839  clu 0.603
+  v2C  false_reject 0.053  says_no_unknown 0.000  n_unknown_cat 3.64  H 0.688  rec_u 0.622  acc_k 0.865  clu 0.480
+== closed
+  v1   false_reject 0.418  says_no_unknown 0.000  n_unknown_cat 4.02
+  v1C  false_reject 0.279  says_no_unknown 0.050  n_unknown_cat 2.25
+  v2   false_reject 0.477  says_no_unknown 0.000  n_unknown_cat 4.32
+  v2C  false_reject 0.361  says_no_unknown 0.000  n_unknown_cat 2.87
+== single
+  v1   false_reject 0.177  says_no_unknown 0.000  n_unknown_cat 3.72  H 0.809  rec_u 0.892  acc_k 0.782  clu 0.519
+  v1C  false_reject 0.073  says_no_unknown 0.077  n_unknown_cat 2.49  H 0.679  rec_u 0.701  acc_k 0.862  clu 0.421
+  v2   false_reject 0.204  says_no_unknown 0.000  n_unknown_cat 4.02  H 0.783  rec_u 0.894  acc_k 0.741  clu 0.499
+  v2C  false_reject 0.125  says_no_unknown 0.001  n_unknown_cat 3.08  H 0.724  rec_u 0.777  acc_k 0.794  clu 0.467
+== registered rule (3.3)
+  rule 1 closed false_reject v2C - v2: -0.116 [-0.150, -0.084] -> met
+  rule 2 open H v2C - v2: -0.130 [-0.171, -0.089] -> NOT met
+  => C NOT adopted
+== descriptive
+  closed false_reject v1C - v1: -0.139 [-0.171, -0.108]
+  open H v1C - v1: -0.139 [-0.188, -0.092]
+  single H v2C - v2: -0.059 [-0.093, -0.027]
+  single H v1C - v1: -0.130 [-0.188, -0.076]
+  open rec_unknown v2C - v2: -0.207 [-0.256, -0.159]
+  single rec_unknown v2C - v2: -0.117 [-0.157, -0.080]
+  100to50: closed false_reject v2 0.494 v2C 0.409; open H v2 0.824 v2C 0.691
+  100to75: closed false_reject v2 0.506 v2C 0.300; open H v2 0.863 v2C 0.598
+  50to100: closed false_reject v2 0.490 v2C 0.380; open H v2 0.749 v2C 0.663
+  75to100: closed false_reject v2 0.411 v2C 0.365; open H v2 0.887 v2C 0.794
+  50to75: closed false_reject v2 0.520 v2C 0.291; open H v2 0.763 v2C 0.589
+  75to50: closed false_reject v2 0.443 v2C 0.425; open H v2 0.824 v2C 0.796
+  C test absorbed 0.031 of tested unknown clusters (v2C final rounds, all scenarios)
+    open: 0.012 of 1444
+    closed: 0.055 of 1427
+    single: 0.030 of 4173
