@@ -1,0 +1,1770 @@
+{
+ "zip_sha256": "dcf7ba4b2d375c951ea57baf9bf90db4b3196982b324a13d85b187f286116b86",
+ "python": "3.11.15",
+ "numpy": "2.4.6",
+ "scipy": "1.17.1",
+ "platform": "Linux-6.1.192-240.417.amzn2023.x86_64-x86_64-with-glibc2.34",
+ "code_sha256": {
+  "extract_mcc5.py": "b1cad4c62f24373b8c4d8c190d4d3828531ebb5e0f401638aace6397dc5250f7",
+  "extract_mcc5_m.py": "478b2b60ab6efb8ce833d620b860334960d0ae777ff12b2bc928810ef2cd3e48",
+  "run_extract_mcc5_m.ps1": "c3b246209a5caf6f8add16bce11bf7a9088af8ddc663d86090c7c302e408648a"
+ },
+ "outputs": {
+  "feat_m_open3000.npz": "849bade7013793955980e0215f9fcc25541d64c9daeaf3494d8481a46dd29e57",
+  "feat_m_sealed.npz": "b4d3294567a44f41a47e90c07dd8da3ae54aa49c772c0144deb77a33c06cae5e",
+  "win_m_1000_part00.npz": "ac60c84f832ea7014c3a58efbc9b1f6f7ddb2008ed676252992b668ab1b3c86f",
+  "win_m_1000_part01.npz": "b87868ac86da5f2c76788ce295272a71c51fad998a1fbc217dd8a6a53d0ed499",
+  "win_m_2000_part00.npz": "ec195d8d11a95e4c84b566d16ce2042bc082b08c5f760698ea05187fbf8dd1a5",
+  "win_m_2000_part01.npz": "38ca96a5aefdeb950c0b3f438e2a0c10e268d6b18b6df1b6f9cf5eef11b0b065",
+  "win_m_2000_part02.npz": "e9e89757e0442f8e4130f94042265240805091a98221d855176419df0580a583",
+  "win_m_2000_part03.npz": "3e869c2dbdc2d87104684e2db22a7f294bddcdaa058890f2d84ebcdd7fff9a5b",
+  "win_m_3000_part00.npz": "fcff45b46fb6be48d329a2f068139b93a602b91777134b8843965e087c7e5fae",
+  "win_m_3000_part01.npz": "a0e87fff7186f759403daa5dcddbd93edb6d5d785c982b32007d9e47ac04e340",
+  "win_m_3000_part02.npz": "adaf7f34328e5f0e85e92ffb0624392277c57488d12858e962572a13fd9df9c3",
+  "win_m_3000_part03.npz": "6562bfc2771da4e7d9723573f971bb586eae4838269857266bd182b99a90cd3e",
+  "win_m_3000_part04.npz": "d518142be19d7f397c8aa4523eb0a4f4d6ac376bc0552d11571c13d77bcc7384",
+  "win_m_3000_part05.npz": "682e8865475171df0fe9934e99301e1959acb8a19cd2784e12848b241a549e40"
+ },
+ "sizes_mb": {
+  "feat_m_open3000.npz": 8.2,
+  "feat_m_sealed.npz": 7.2,
+  "win_m_1000_part00.npz": 9.4,
+  "win_m_1000_part01.npz": 5.7,
+  "win_m_2000_part00.npz": 9.3,
+  "win_m_2000_part01.npz": 9.3,
+  "win_m_2000_part02.npz": 9.3,
+  "win_m_2000_part03.npz": 0.4,
+  "win_m_3000_part00.npz": 9.2,
+  "win_m_3000_part01.npz": 9.2,
+  "win_m_3000_part02.npz": 9.2,
+  "win_m_3000_part03.npz": 9.1,
+  "win_m_3000_part04.npz": 9.1,
+  "win_m_3000_part05.npz": 2.4
+ },
+ "counts": {
+  "1000": {
+   "health": {
+    "windows": 166,
+    "records": 8
+   },
+   "gear_pitting_M": {
+    "windows": 154,
+    "records": 8
+   },
+   "gear_wear_M": {
+    "windows": 208,
+    "records": 7
+   },
+   "teeth_crack_M": {
+    "windows": 168,
+    "records": 8
+   },
+   "teeth_break_M": {
+    "windows": 208,
+    "records": 7
+   },
+   "teeth_break_and_bearing_inner_M": {
+    "windows": 207,
+    "records": 7
+   },
+   "teeth_break_and_bearing_outer_M": {
+    "windows": 172,
+    "records": 8
+   }
+  },
+  "2000": {
+   "health": {
+    "windows": 359,
+    "records": 8
+   },
+   "gear_pitting_M": {
+    "windows": 272,
+    "records": 7
+   },
+   "gear_wear_M": {
+    "windows": 361,
+    "records": 8
+   },
+   "teeth_crack_M": {
+    "windows": 360,
+    "records": 8
+   },
+   "teeth_break_M": {
+    "windows": 360,
+    "records": 8
+   },
+   "teeth_break_and_bearing_inner_M": {
+    "windows": 362,
+    "records": 8
+   },
+   "teeth_break_and_bearing_outer_M": {
+    "windows": 363,
+    "records": 8
+   }
+  },
+  "3000": {
+   "health": {
+    "windows": 564,
+    "records": 8
+   },
+   "gear_pitting_M": {
+    "windows": 552,
+    "records": 8
+   },
+   "gear_wear_M": {
+    "windows": 548,
+    "records": 8
+   },
+   "teeth_crack_M": {
+    "windows": 562,
+    "records": 8
+   },
+   "teeth_break_M": {
+    "windows": 659,
+    "records": 7
+   },
+   "teeth_break_and_bearing_inner_M": {
+    "windows": 652,
+    "records": 7
+   },
+   "teeth_break_and_bearing_outer_M": {
+    "windows": 676,
+    "records": 7
+   }
+  }
+ },
+ "segments": [
+  {
+   "file": "gear_pitting_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 8.75,
+     "t1": 18.75,
+     "rpm": 980.712,
+     "tq": 1.348,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.75,
+     "rpm": 980.263,
+     "tq": 1.377,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 82,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 1973.265,
+     "tq": 1.557,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 1979.879,
+     "tq": 1.498,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 125,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 19.75,
+     "rpm": 2984.375,
+     "tq": 1.65,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2985.601,
+     "tq": 1.632,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 23,
+   "segments": [
+    {
+     "t0": 8.5,
+     "t1": 12.0,
+     "rpm": 955.013,
+     "tq": 3.245,
+     "nom": 1000
+    },
+    {
+     "t0": 34.75,
+     "t1": 44.75,
+     "rpm": 955.168,
+     "tq": 3.251,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 1944.85,
+     "tq": 3.359,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 1949.356,
+     "tq": 3.317,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 124,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 2953.716,
+     "tq": 3.536,
+     "nom": 3000
+    },
+    {
+     "t0": 38.75,
+     "t1": 49.25,
+     "rpm": 2953.765,
+     "tq": 3.496,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.75,
+     "t1": 22.75,
+     "rpm": 980.156,
+     "tq": 1.396,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 980.121,
+     "tq": 1.384,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 46,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.25,
+     "rpm": 955.41,
+     "tq": 3.262,
+     "nom": 1000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 956.965,
+     "tq": 3.153,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 12,
+   "segments": [
+    {
+     "t0": 5.0,
+     "t1": 8.25,
+     "rpm": 1992.584,
+     "tq": 0.795,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 98,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 22.0,
+     "rpm": 1955.905,
+     "tq": 3.229,
+     "nom": 2000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 1955.724,
+     "tq": 3.247,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 154,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 22.75,
+     "rpm": 2984.397,
+     "tq": 1.597,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 51.25,
+     "rpm": 2986.617,
+     "tq": 1.538,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_pitting_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 149,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.0,
+     "rpm": 2957.399,
+     "tq": 3.386,
+     "nom": 3000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 2958.334,
+     "tq": 3.287,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 8.75,
+     "t1": 18.75,
+     "rpm": 980.069,
+     "tq": 1.344,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.75,
+     "rpm": 979.717,
+     "tq": 1.365,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 1973.37,
+     "tq": 1.548,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 1978.354,
+     "tq": 1.511,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 128,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 20.0,
+     "rpm": 2978.045,
+     "tq": 1.584,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2984.224,
+     "tq": 1.543,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 18.25,
+     "rpm": 953.114,
+     "tq": 3.301,
+     "nom": 1000
+    },
+    {
+     "t0": 38.5,
+     "t1": 48.25,
+     "rpm": 952.289,
+     "tq": 3.351,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.75,
+     "rpm": 1942.596,
+     "tq": 3.437,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.5,
+     "rpm": 1949.298,
+     "tq": 3.398,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 120,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 18.75,
+     "rpm": 2949.682,
+     "tq": 3.519,
+     "nom": 3000
+    },
+    {
+     "t0": 38.75,
+     "t1": 49.25,
+     "rpm": 2952.411,
+     "tq": 3.481,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 87,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 51.25,
+     "rpm": 983.553,
+     "tq": 1.067,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.25,
+     "rpm": 955.514,
+     "tq": 3.17,
+     "nom": 1000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 955.934,
+     "tq": 3.123,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 104,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 22.5,
+     "rpm": 1982.327,
+     "tq": 1.364,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 1982.039,
+     "tq": 1.451,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 97,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 22.0,
+     "rpm": 1955.77,
+     "tq": 3.258,
+     "nom": 2000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.25,
+     "rpm": 1955.889,
+     "tq": 3.22,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 151,
+   "segments": [
+    {
+     "t0": 10.5,
+     "t1": 22.75,
+     "rpm": 2988.384,
+     "tq": 1.504,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 51.5,
+     "rpm": 2988.449,
+     "tq": 1.442,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "gear_wear_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 149,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.25,
+     "rpm": 2955.911,
+     "tq": 3.254,
+     "nom": 3000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.5,
+     "rpm": 2955.577,
+     "tq": 3.219,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 978.291,
+     "tq": 1.463,
+     "nom": 1000
+    },
+    {
+     "t0": 39.5,
+     "t1": 49.5,
+     "rpm": 977.945,
+     "tq": 1.478,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 1971.817,
+     "tq": 1.64,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.0,
+     "rpm": 1975.728,
+     "tq": 1.612,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 126,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 20.0,
+     "rpm": 2978.918,
+     "tq": 1.666,
+     "nom": 3000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.75,
+     "rpm": 2980.998,
+     "tq": 1.597,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 951.714,
+     "tq": 3.499,
+     "nom": 1000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 951.198,
+     "tq": 3.527,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 79,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 1941.397,
+     "tq": 3.597,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 1947.871,
+     "tq": 3.567,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "health_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 126,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 20.0,
+     "rpm": 2943.075,
+     "tq": 3.662,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2943.722,
+     "tq": 3.634,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 46,
+   "segments": [
+    {
+     "t0": 11.0,
+     "t1": 22.5,
+     "rpm": 978.344,
+     "tq": 1.544,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 978.948,
+     "tq": 1.51,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 46,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.25,
+     "rpm": 952.256,
+     "tq": 3.533,
+     "nom": 1000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.75,
+     "rpm": 952.486,
+     "tq": 3.394,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 103,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 22.25,
+     "rpm": 1981.211,
+     "tq": 1.501,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 1981.383,
+     "tq": 1.613,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 97,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.0,
+     "rpm": 1950.189,
+     "tq": 3.606,
+     "nom": 2000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 1952.131,
+     "tq": 3.475,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 163,
+   "segments": [
+    {
+     "t0": 8.0,
+     "t1": 22.25,
+     "rpm": 2981.568,
+     "tq": 1.376,
+     "nom": 3000
+    },
+    {
+     "t0": 38.5,
+     "t1": 51.0,
+     "rpm": 2979.849,
+     "tq": 1.569,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "health_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 149,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.0,
+     "rpm": 2946.141,
+     "tq": 3.642,
+     "nom": 3000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 2947.683,
+     "tq": 3.466,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 980.244,
+     "tq": 1.305,
+     "nom": 1000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 980.207,
+     "tq": 1.32,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 1972.081,
+     "tq": 1.482,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 1978.752,
+     "tq": 1.452,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 123,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 2978.792,
+     "tq": 1.53,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 2980.208,
+     "tq": 1.48,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 8.75,
+     "t1": 18.75,
+     "rpm": 955.206,
+     "tq": 3.171,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.75,
+     "rpm": 954.934,
+     "tq": 3.221,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 78,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 1944.394,
+     "tq": 3.325,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 1950.114,
+     "tq": 3.303,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 116,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 2948.29,
+     "tq": 3.416,
+     "nom": 3000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.0,
+     "rpm": 2949.551,
+     "tq": 3.38,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 87,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 51.25,
+     "rpm": 983.173,
+     "tq": 1.055,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.5,
+     "rpm": 956.126,
+     "tq": 3.169,
+     "nom": 1000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.75,
+     "rpm": 958.162,
+     "tq": 3.018,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 104,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 22.75,
+     "rpm": 1985.546,
+     "tq": 1.313,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 51.25,
+     "rpm": 1984.096,
+     "tq": 1.398,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 98,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.25,
+     "rpm": 1956.831,
+     "tq": 3.217,
+     "nom": 2000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 1957.078,
+     "tq": 3.12,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 268,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 51.5,
+     "rpm": 2983.18,
+     "tq": 1.218,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 152,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.5,
+     "rpm": 2953.341,
+     "tq": 3.193,
+     "nom": 3000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 2962.911,
+     "tq": 3.121,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 980.751,
+     "tq": 1.338,
+     "nom": 1000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 980.495,
+     "tq": 1.363,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.5,
+     "rpm": 1975.584,
+     "tq": 1.477,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 1978.795,
+     "tq": 1.446,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 115,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 18.25,
+     "rpm": 2983.096,
+     "tq": 1.521,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 2983.146,
+     "tq": 1.472,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 19.0,
+     "rpm": 956.065,
+     "tq": 3.232,
+     "nom": 1000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.0,
+     "rpm": 955.479,
+     "tq": 3.256,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 1947.82,
+     "tq": 3.289,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 1950.821,
+     "tq": 3.28,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 124,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.75,
+     "rpm": 2951.774,
+     "tq": 3.389,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2948.157,
+     "tq": 3.43,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 86,
+   "segments": [
+    {
+     "t0": 8.5,
+     "t1": 51.25,
+     "rpm": 983.455,
+     "tq": 1.108,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.5,
+     "rpm": 956.585,
+     "tq": 3.222,
+     "nom": 1000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 958.003,
+     "tq": 3.117,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 104,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 22.5,
+     "rpm": 1984.724,
+     "tq": 1.357,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 1984.625,
+     "tq": 1.442,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 98,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.5,
+     "rpm": 1957.854,
+     "tq": 3.255,
+     "nom": 2000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 1959.182,
+     "tq": 3.151,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 269,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 51.75,
+     "rpm": 2986.306,
+     "tq": 1.259,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 144,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.5,
+     "rpm": 2958.225,
+     "tq": 3.279,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 50.5,
+     "rpm": 2954.227,
+     "tq": 3.322,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 8.75,
+     "t1": 18.75,
+     "rpm": 980.994,
+     "tq": 1.295,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.75,
+     "rpm": 980.964,
+     "tq": 1.32,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 82,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 20.0,
+     "rpm": 1973.722,
+     "tq": 1.434,
+     "nom": 2000
+    },
+    {
+     "t0": 39.5,
+     "t1": 49.75,
+     "rpm": 1979.683,
+     "tq": 1.413,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 128,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.75,
+     "rpm": 2985.421,
+     "tq": 1.482,
+     "nom": 3000
+    },
+    {
+     "t0": 38.75,
+     "t1": 49.25,
+     "rpm": 2986.475,
+     "tq": 1.431,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 8.25,
+     "t1": 18.25,
+     "rpm": 957.521,
+     "tq": 3.113,
+     "nom": 1000
+    },
+    {
+     "t0": 38.25,
+     "t1": 48.25,
+     "rpm": 957.282,
+     "tq": 3.15,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 80,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 19.25,
+     "rpm": 1949.46,
+     "tq": 3.196,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 49.0,
+     "rpm": 1950.917,
+     "tq": 3.204,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 125,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.5,
+     "rpm": 2953.266,
+     "tq": 3.284,
+     "nom": 3000
+    },
+    {
+     "t0": 38.75,
+     "t1": 49.25,
+     "rpm": 2953.535,
+     "tq": 3.255,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 51,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 23.0,
+     "rpm": 983.063,
+     "tq": 1.131,
+     "nom": 1000
+    },
+    {
+     "t0": 39.25,
+     "t1": 51.75,
+     "rpm": 981.943,
+     "tq": 1.294,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.25,
+     "rpm": 959.509,
+     "tq": 3.012,
+     "nom": 1000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.75,
+     "rpm": 959.757,
+     "tq": 2.967,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 103,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 23.0,
+     "rpm": 1985.54,
+     "tq": 1.393,
+     "nom": 2000
+    },
+    {
+     "t0": 39.25,
+     "t1": 51.5,
+     "rpm": 1986.213,
+     "tq": 1.384,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 98,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.5,
+     "rpm": 1957.41,
+     "tq": 3.135,
+     "nom": 2000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 1957.873,
+     "tq": 3.044,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 269,
+   "segments": [
+    {
+     "t0": 7.75,
+     "t1": 51.25,
+     "rpm": 2988.697,
+     "tq": 1.205,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 154,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 23.25,
+     "rpm": 2958.448,
+     "tq": 3.157,
+     "nom": 3000
+    },
+    {
+     "t0": 38.25,
+     "t1": 50.75,
+     "rpm": 2959.305,
+     "tq": 3.063,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_10Nm-1000rpm.csv",
+   "n_windows": 38,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 19.0,
+     "rpm": 979.671,
+     "tq": 1.348,
+     "nom": 1000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.0,
+     "rpm": 979.718,
+     "tq": 1.367,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_10Nm-2000rpm.csv",
+   "n_windows": 81,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 1975.194,
+     "tq": 1.516,
+     "nom": 2000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.25,
+     "rpm": 1977.606,
+     "tq": 1.485,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_10Nm-3000rpm.csv",
+   "n_windows": 126,
+   "segments": [
+    {
+     "t0": 9.5,
+     "t1": 19.75,
+     "rpm": 2981.534,
+     "tq": 1.557,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2986.256,
+     "tq": 1.51,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_20Nm-1000rpm.csv",
+   "n_windows": 36,
+   "segments": [
+    {
+     "t0": 9.25,
+     "t1": 19.25,
+     "rpm": 953.928,
+     "tq": 3.293,
+     "nom": 1000
+    },
+    {
+     "t0": 39.25,
+     "t1": 49.25,
+     "rpm": 954.034,
+     "tq": 3.296,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_20Nm-2000rpm.csv",
+   "n_windows": 78,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 19.0,
+     "rpm": 1945.199,
+     "tq": 3.368,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 48.75,
+     "rpm": 1947.867,
+     "tq": 3.364,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_speed_circulation_20Nm-3000rpm.csv",
+   "n_windows": 123,
+   "segments": [
+    {
+     "t0": 9.75,
+     "t1": 19.75,
+     "rpm": 2953.007,
+     "tq": 3.45,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 49.5,
+     "rpm": 2946.818,
+     "tq": 3.421,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_1000rpm_10Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 11.0,
+     "t1": 22.75,
+     "rpm": 979.719,
+     "tq": 1.394,
+     "nom": 1000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.5,
+     "rpm": 979.994,
+     "tq": 1.37,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_1000rpm_20Nm.csv",
+   "n_windows": 47,
+   "segments": [
+    {
+     "t0": 10.0,
+     "t1": 22.25,
+     "rpm": 956.266,
+     "tq": 3.234,
+     "nom": 1000
+    },
+    {
+     "t0": 37.75,
+     "t1": 50.5,
+     "rpm": 956.748,
+     "tq": 3.142,
+     "nom": 1000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_2000rpm_10Nm.csv",
+   "n_windows": 104,
+   "segments": [
+    {
+     "t0": 9.0,
+     "t1": 22.5,
+     "rpm": 1985.595,
+     "tq": 1.387,
+     "nom": 2000
+    },
+    {
+     "t0": 38.75,
+     "t1": 51.25,
+     "rpm": 1982.607,
+     "tq": 1.453,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_2000rpm_20Nm.csv",
+   "n_windows": 97,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.25,
+     "rpm": 1953.081,
+     "tq": 3.324,
+     "nom": 2000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 1956.228,
+     "tq": 3.189,
+     "nom": 2000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_3000rpm_10Nm.csv",
+   "n_windows": 164,
+   "segments": [
+    {
+     "t0": 8.0,
+     "t1": 22.5,
+     "rpm": 2985.308,
+     "tq": 1.26,
+     "nom": 3000
+    },
+    {
+     "t0": 39.0,
+     "t1": 51.25,
+     "rpm": 2985.784,
+     "tq": 1.445,
+     "nom": 3000
+    }
+   ]
+  },
+  {
+   "file": "teeth_crack_M_torque_circulation_3000rpm_20Nm.csv",
+   "n_windows": 149,
+   "segments": [
+    {
+     "t0": 10.25,
+     "t1": 22.25,
+     "rpm": 2954.474,
+     "tq": 3.38,
+     "nom": 3000
+    },
+    {
+     "t0": 38.0,
+     "t1": 50.75,
+     "rpm": 2954.407,
+     "tq": 3.228,
+     "nom": 3000
+    }
+   ]
+  }
+ ],
+ "seconds": 170.0
+}
