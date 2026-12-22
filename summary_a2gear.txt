@@ -1,0 +1,33 @@
+== 3000 -> 1000
+  v1     seeds 10: acc_known 0.616  rec_unknown 0.364  H 0.425  acc_unknown_clu 0.257  nmi 0.439  n_unknown_cat 2.217
+  v2     seeds 10: acc_known 0.610  rec_unknown 0.417  H 0.468  acc_unknown_clu 0.288  nmi 0.477  n_unknown_cat 2.817
+  v2     seeds  3: acc_known 0.596  rec_unknown 0.468  H 0.498  acc_unknown_clu 0.330  nmi 0.491  n_unknown_cat 3.056
+  A-hand seeds  3: acc_known 0.596  rec_unknown 0.468  H 0.498  acc_unknown_clu 0.330  nmi 0.491  n_unknown_cat 3.056
+  A-cat  seeds  3: acc_known 0.596  rec_unknown 0.468  H 0.498  acc_unknown_clu 0.338  nmi 0.504  n_unknown_cat 3.278
+  A2     seeds  3: acc_known 0.596  rec_unknown 0.468  H 0.498  acc_unknown_clu 0.328  nmi 0.491  n_unknown_cat 3.000
+== 3000 -> 2000
+  v1     seeds 10: acc_known 0.791  rec_unknown 0.429  H 0.552  acc_unknown_clu 0.318  nmi 0.586  n_unknown_cat 2.167
+  v2     seeds 10: acc_known 0.751  rec_unknown 0.510  H 0.595  acc_unknown_clu 0.372  nmi 0.576  n_unknown_cat 2.617
+  v2     seeds  3: acc_known 0.780  rec_unknown 0.526  H 0.618  acc_unknown_clu 0.357  nmi 0.567  n_unknown_cat 2.500
+  A-hand seeds  3: acc_known 0.780  rec_unknown 0.526  H 0.618  acc_unknown_clu 0.357  nmi 0.567  n_unknown_cat 2.444
+  A-cat  seeds  3: acc_known 0.780  rec_unknown 0.526  H 0.618  acc_unknown_clu 0.375  nmi 0.583  n_unknown_cat 2.778
+  A2     seeds  3: acc_known 0.780  rec_unknown 0.526  H 0.618  acc_unknown_clu 0.356  nmi 0.570  n_unknown_cat 2.333
+== 3000 -> all
+  v1     seeds 10: acc_known 0.703  rec_unknown 0.397  H 0.489  acc_unknown_clu 0.287  nmi 0.512  n_unknown_cat 2.192
+  v2     seeds 10: acc_known 0.680  rec_unknown 0.463  H 0.531  acc_unknown_clu 0.330  nmi 0.526  n_unknown_cat 2.717
+  v2     seeds  3: acc_known 0.688  rec_unknown 0.497  H 0.558  acc_unknown_clu 0.343  nmi 0.529  n_unknown_cat 2.778
+  A-hand seeds  3: acc_known 0.688  rec_unknown 0.497  H 0.558  acc_unknown_clu 0.343  nmi 0.529  n_unknown_cat 2.750
+  A-cat  seeds  3: acc_known 0.688  rec_unknown 0.497  H 0.558  acc_unknown_clu 0.356  nmi 0.544  n_unknown_cat 3.028
+  A2     seeds  3: acc_known 0.688  rec_unknown 0.497  H 0.558  acc_unknown_clu 0.342  nmi 0.531  n_unknown_cat 2.667
+== MAIN: acc_unknown_clu A2 - v2 (seeds 0-2, 12 units)
+  -0.002 [-0.004, +0.000] 未见差异  per unit: +0.00 +0.00 +0.00 +0.00 +0.00 -0.01 +0.00 +0.00 +0.00 +0.00 -0.01 +0.00
+== secondary / descriptive
+  acc_unknown_clu A2 - A-cat (seeds 3): -0.015 [-0.037, +0.015] 未见差异
+  acc_unknown_clu A-cat - v2 (seeds 3): +0.013 [-0.016, +0.036] 未见差异
+  acc_unknown_clu A-hand - v2 (seeds 3): +0.000 [+0.000, +0.000] 未见差异
+  nmi A2 - v2 (seeds 3): +0.002 [+0.000, +0.005] 未见差异
+  H v2 - v1 (seeds 10): +0.043 [+0.022, +0.062] 优于
+  acc_unknown_clu v2 - v1 (seeds 10): +0.043 [+0.028, +0.058] 优于
+  A2 chose cat in 0.08 of 36 runs; cat better than hand in 0.28; choice correct (sign) 0.69; ties g_cat == g_hand 0.58
+  A-hand == v2 exactly (clu) in 36 / 36 runs
+  per-split clu v2 / A-cat / A2: 1000G0 0.35/0.37/0.35 1000G1 0.34/0.34/0.34 1000G2 0.30/0.33/0.30 1000G3 0.50/0.50/0.50 1000G4 0.19/0.18/0.19 1000G5 0.30/0.31/0.29 2000G0 0.34/0.39/0.34 2000G1 0.50/0.39/0.50 2000G2 0.22/0.28/0.22 2000G3 0.29/0.34/0.29 2000G4 0.43/0.42/0.42 2000G5 0.37/0.43/0.37
