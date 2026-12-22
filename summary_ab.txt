@@ -1,0 +1,27 @@
+v2 clu: pump 0.606  motor 0.692
+== registered rule: Delta = gated clu - v2 clu
+  base all +0.073 [+0.038, +0.113]  pump +0.143  motor +0.003  rules True True True -> CANDIDATE
+  S    all +0.054 [+0.027, +0.086]  pump +0.106  motor +0.003  rules True True True -> CANDIDATE
+  M    all +0.033 [+0.011, +0.059]  pump +0.063  motor +0.003  rules True True True -> CANDIDATE
+  SM   all +0.037 [+0.013, +0.067]  pump +0.071  motor +0.003  rules True True True -> CANDIDATE
+  => selected: base
+== descriptive: clu at fixed alpha (pump / motor)
+  base a0.0 0.631/0.695  a0.25 0.741/0.656  a0.5 0.769/0.627  a0.75 0.782/0.595  a1.0 0.776/0.575  | gated 0.748/0.695  oracle 0.794/0.695
+  S    a0.0 0.631/0.695  a0.25 0.750/0.653  a0.5 0.757/0.626  a0.75 0.787/0.597  a1.0 0.786/0.571  | gated 0.711/0.695  oracle 0.801/0.695
+  M    a0.0 0.631/0.695  a0.25 0.680/0.651  a0.5 0.688/0.608  a0.75 0.680/0.584  a1.0 0.691/0.559  | gated 0.669/0.695  oracle 0.741/0.700
+  SM   a0.0 0.631/0.695  a0.25 0.700/0.653  a0.5 0.699/0.613  a0.75 0.689/0.581  a1.0 0.686/0.555  | gated 0.677/0.695  oracle 0.749/0.701
+== descriptive: true cross-speed shift at alpha=1 (CNN only) and alpha=0 (pump / motor)
+  base a1 0.311/3.747   a0 0.401/0.892
+  S    a1 0.387/3.008   a0 0.401/0.892
+  M    a1 0.513/5.705   a0 0.401/0.892
+  SM   a1 0.776/5.803   a0 0.401/0.892
+== descriptive: PLcat own H, alpha* = 1 share, n_groups gated (pump / motor)
+  base H 0.802/0.446  alpha*>0 0.81/0.03  groups 3.67/4.47
+  S    H 0.726/0.414  alpha*>0 0.53/0.06  groups 4.11/4.47
+  M    H 0.767/0.412  alpha*>0 0.44/0.08  groups 4.25/4.53
+  SM   H 0.763/0.436  alpha*>0 0.31/0.00  groups 4.47/4.50
+  v2 H 0.831/0.688
+== pairwise (gated clu), 24 units
+  S - base: -0.019 [-0.048, +0.002]
+  M - base: -0.040 [-0.067, -0.017]
+  SM - base: -0.036 [-0.070, -0.008]
