@@ -1,0 +1,17 @@
+MAIN Delta gated - v2 (clu, 12 units): -0.008 [-0.026, +0.007] 未见差异; safety (mean >= -0.01): True
+  per unit: 20_T0 -0.04 20_T1 +0.04 20_T2 -0.01 20_T3 -0.09 20_T4 +0.01 20_T5 -0.00 70_T0 +0.00 70_T1 +0.02 70_T2 +0.00 70_T3 -0.02 70_T4 +0.00 70_T5 +0.00
+  20 Hz -0.016  70 Hz +0.000
+  v2 clu 0.722  gated 0.714  oracle 0.737
+  fixed alpha 0.0: clu 0.724  groups 2.78  shift_true 0.997
+  fixed alpha 0.25: clu 0.726  groups 3.06  shift_true 1.396
+  fixed alpha 0.5: clu 0.700  groups 3.44  shift_true 1.800
+  fixed alpha 0.75: clu 0.681  groups 3.56  shift_true 1.898
+  fixed alpha 1.0: clu 0.661  groups 3.72  shift_true 2.092
+  alpha*>0 share 0.36; groups gated 3.03; nmi gated 0.873 v2 0.880
+  CNN own H 0.525
+  acc_known: v1 0.786  v2 0.777
+  rec_unknown: v1 0.779  v2 0.767
+  H: v1 0.721  v2 0.713
+  acc_unknown_clu: v1 0.726  v2 0.726
+  nmi: v1 0.879  v2 0.880
+  v2 - v1 H (seeds 0-9): -0.008 [-0.026, +0.010] 未见差异
