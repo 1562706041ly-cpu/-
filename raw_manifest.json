@@ -1,0 +1,122 @@
+{
+ "Type1_20.csv": {
+  "gdrive_id": "1V22GapYB-z3igG5FIdL6jGlvVvtaQITa",
+  "bytes": 13819641,
+  "sha256": "c2a196ca7f1d546e77ce44a4101e958e737505b88fd9922d375faea441d75dc1"
+ },
+ "Type1_40.csv": {
+  "gdrive_id": "1z63i_-tEMsJPWdSC18EabZtydyucqYie",
+  "bytes": 13651621,
+  "sha256": "bd6d01b0d270dfbf34b9e5167c358cd4518ec4e492b28b7bb945212f5b702c96"
+ },
+ "Type1_70.csv": {
+  "gdrive_id": "1oPvycSG2B3HYEjEpA5V34pS7QLPZd3WT",
+  "bytes": 13505063,
+  "sha256": "aba33facf218581ac8b5cccad19023bfe0de0822186fc91e32cee759194dbe3c"
+ },
+ "Type2_20.csv": {
+  "gdrive_id": "1lN_IlRLZKmfZ2j9-sMdTgTScYxShKxi_",
+  "bytes": 13788405,
+  "sha256": "4f2b07904ed7b14c00ae658b021e80a428cef36f1b10d21673a69ad7f266c309"
+ },
+ "Type2_40.csv": {
+  "gdrive_id": "1o-nv6TZSLLySBC-_DeOBif6JbfbEeFoa",
+  "bytes": 13681300,
+  "sha256": "7dbf82cc4d5dc3dabec0def9a11eb2814cf96a6b9159957233083b95df71f973"
+ },
+ "Type2_70.csv": {
+  "gdrive_id": "1MNJmAoEh7FGIv_cd6h4zQwWD30HQ6mMM",
+  "bytes": 13526476,
+  "sha256": "995854d6d6c195e6505a2105cab0f36c52e5b537e6e73e7eec3b854d7f910f77"
+ },
+ "Type3_20.csv": {
+  "gdrive_id": "1A40_tcAzp8sPllsDVLQEc_lqigAaxsV-",
+  "bytes": 13777145,
+  "sha256": "c03c0c25956b682103bb81c273569a51a7ac16cf9e1f240731ed3784b41a3bf6"
+ },
+ "Type3_40.csv": {
+  "gdrive_id": "1vgzgNQt9X5_5JC8_5trOtG35QDhVWOYV",
+  "bytes": 13634870,
+  "sha256": "b952401283116ffa29779d601723058bf7d1aff0283f967e49ae2ca55f24f1af"
+ },
+ "Type3_70.csv": {
+  "gdrive_id": "1v4wCKD9qdD-9bmbs-tHM0D8AVnKK6WpA",
+  "bytes": 13410285,
+  "sha256": "1514cc0a173a1ec158214441746ce7666b4969b8c94311dfba1983c36789bf97"
+ },
+ "Type4_20.csv": {
+  "gdrive_id": "1TjoRVMsd6TNEzpMtJS-NDM3WGtTKCb1L",
+  "bytes": 13822294,
+  "sha256": "14f2076db3209ce82cb46a3006fc8a0f87ff74f76f07cac69301b68f6a9e40c0"
+ },
+ "Type4_40.csv": {
+  "gdrive_id": "1k0PS-AqP_79YA6lwoAcHN8A-nmdtLyyu",
+  "bytes": 13701119,
+  "sha256": "6000820c81ca3307c33b2abe2ab56ac33aa51df381c598d2ea1e65783e6d541d"
+ },
+ "Type4_70.csv": {
+  "gdrive_id": "14LPPoeXnMHtWwQC71-lP78gi7-DwdYfh",
+  "bytes": 13513908,
+  "sha256": "c3dc7c5b982f1fe117daa0ae139d1349732e045bde027d33fb54264ffe293282"
+ },
+ "Type5_20.csv": {
+  "gdrive_id": "1s0PTeA-gFDP3B6xkVdbhf14uiRtIUMVn",
+  "bytes": 13796418,
+  "sha256": "9417f3325c898452442d0f851d1a02fc03b14b9037e9577ff498d24b2550ef92"
+ },
+ "Type5_40.csv": {
+  "gdrive_id": "1aPQU9r52CKXZ3-pAevj9B3_urqNRCs3j",
+  "bytes": 13658690,
+  "sha256": "17c18fab24f99a44a752d28307e2774f250309fff38e1a5c3189d6e7177696ea"
+ },
+ "Type5_70.csv": {
+  "gdrive_id": "10FdV6Css9xNNKU_fM8Ll_x47z2SUrtDN",
+  "bytes": 13442341,
+  "sha256": "0f77372ab2134f057c13ab5cd66f73df0bb2a706172ef36bc98db66c6a5bc8f8"
+ },
+ "Type6_20.csv": {
+  "gdrive_id": "1SxtSzBXABgZEHyXTrKTeSSEUVfbhr4mo",
+  "bytes": 13837254,
+  "sha256": "837089df19e8b79dc982eb4c82c53c5345b3df2447420226ef4d2e654cecbf5e"
+ },
+ "Type6_40.csv": {
+  "gdrive_id": "1w7ET_TsEgYUSFJf2QKJqafCYZoM1w-hn",
+  "bytes": 13631927,
+  "sha256": "015a4e2438eced0d2d4396903431f2e65b0c444a5f8572165f31493069857295"
+ },
+ "Type6_70.csv": {
+  "gdrive_id": "1EaBORv_T85-PCoLwJjbNUwNIyRsVnCeJ",
+  "bytes": 13384145,
+  "sha256": "479c4a7ba7b8f77325c4966f848ebdbbc438de3a1f06b73a2abf86d55bf4d4b1"
+ },
+ "Type7_20.csv": {
+  "gdrive_id": "1lhNWZBJzWMDUIaJ0cBgSjCVMIrF3yuMU",
+  "bytes": 13824300,
+  "sha256": "869ce72d5531b6fcd98ffb84eba5b50673e2270cdfefc5cbb22f42ec6d30b823"
+ },
+ "Type7_40.csv": {
+  "gdrive_id": "1ecDrz5ugacz-ivieOL6w6-TDBNsiiDOp",
+  "bytes": 13681191,
+  "sha256": "e8017ec68636b92f1d2eda0a59099926691d5d7d4d99c6f68f50b3f4059b4d5a"
+ },
+ "Type7_70.csv": {
+  "gdrive_id": "18-Nfcedz9b-ABDoxM_5_4hdyhQC3LcUA",
+  "bytes": 13456878,
+  "sha256": "8d5f8d550b41bb1de198c4fee5444cfd151659687589729245fbcb1ef95a8289"
+ },
+ "Type8_20.csv": {
+  "gdrive_id": "1szGHLUJBy5KOf1NRD4iy8OxYj6kUM2bA",
+  "bytes": 13810818,
+  "sha256": "aebc97481770e354c96e829ded71212c2b6bfeead747d517d9dc36790258aa59"
+ },
+ "Type8_40.csv": {
+  "gdrive_id": "10q3VZL3Lho5xAHDRwsFe96QdxkV9wms9",
+  "bytes": 13664051,
+  "sha256": "c3a7480bd22be049f47859188120467904b602c8d5f3ba82927d37b323bf1d55"
+ },
+ "Type8_70.csv": {
+  "gdrive_id": "1az2VZGcU-s43GnAs6obJ6_PtKnunISWk",
+  "bytes": 13531504,
+  "sha256": "4bf3083f250989846a67160e6843a05dbecab06f3a1cfbfcecfe6c15d525c597"
+ }
+}

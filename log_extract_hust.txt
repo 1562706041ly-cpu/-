@@ -1,0 +1,25 @@
+Type1_20.csv: 127 windows
+Type1_40.csv: 127 windows
+Type1_70.csv: 127 windows
+Type2_20.csv: 127 windows
+Type2_40.csv: 127 windows
+Type2_70.csv: 127 windows
+Type3_20.csv: 127 windows
+Type3_40.csv: 127 windows
+Type3_70.csv: 127 windows
+Type4_20.csv: 127 windows
+Type4_40.csv: 127 windows
+Type4_70.csv: 127 windows
+Type5_20.csv: 127 windows
+Type5_40.csv: 127 windows
+Type5_70.csv: 127 windows
+Type6_20.csv: 127 windows
+Type6_40.csv: 127 windows
+Type6_70.csv: 127 windows
+Type7_20.csv: 127 windows
+Type7_40.csv: 127 windows
+Type7_70.csv: 127 windows
+Type8_20.csv: 127 windows
+Type8_40.csv: 127 windows
+Type8_70.csv: 127 windows
+done 10.1 s {'20': {'health': 127, 'motor_mech': 127, 'lbearing_outer': 127, 'shaft_crack': 127, 'rbearing_inner': 127, 'housing_warp': 127, 'pulley_ecc': 127, 'gear_missing': 127}, '40': {'health': 127, 'motor_mech': 127, 'lbearing_outer': 127, 'shaft_crack': 127, 'rbearing_inner': 127, 'housing_warp': 127, 'pulley_ecc': 127, 'gear_missing': 127}, '70': {'health': 127, 'motor_mech': 127, 'lbearing_outer': 127, 'shaft_crack': 127, 'rbearing_inner': 127, 'housing_warp': 127, 'pulley_ecc': 127, 'gear_missing': 127}}

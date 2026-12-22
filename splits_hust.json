@@ -1,0 +1,50 @@
+{
+ "T0": [
+  "motor_mech",
+  [
+   "rbearing_inner",
+   "housing_warp",
+   "gear_missing"
+  ]
+ ],
+ "T1": [
+  "lbearing_outer",
+  [
+   "shaft_crack",
+   "rbearing_inner",
+   "housing_warp"
+  ]
+ ],
+ "T2": [
+  "shaft_crack",
+  [
+   "motor_mech",
+   "housing_warp",
+   "pulley_ecc"
+  ]
+ ],
+ "T3": [
+  "rbearing_inner",
+  [
+   "shaft_crack",
+   "pulley_ecc",
+   "gear_missing"
+  ]
+ ],
+ "T4": [
+  "housing_warp",
+  [
+   "lbearing_outer",
+   "shaft_crack",
+   "pulley_ecc"
+  ]
+ ],
+ "T5": [
+  "pulley_ecc",
+  [
+   "lbearing_outer",
+   "shaft_crack",
+   "gear_missing"
+  ]
+ ]
+}

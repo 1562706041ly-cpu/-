@@ -1,0 +1,44 @@
+{
+ "code_sha256": "b8340922f10a08029188ba27d1550a3b6acef25d46780ed696b2bf2b0facc518",
+ "raw_manifest_sha256": "324dc13f7760920dee391430133b50777d887ee2dfc9ffe78ba32745c35ac762",
+ "outputs": {
+  "feat_hust_open.npz": "bfa1d8af3e02e234e8fa9d186242a0a88ac730291ce7b738e935626f1a9f2d18",
+  "feat_hust_sealed.npz": "5646455d07d4266aad0899fd881c6c4b2c2b35d25149a2c1f9f9864ac168ead9",
+  "win_hust_20.npz": "c0736e691a8e0aade93ed973725752019d500def5c1f34d4dd3da660ae1b59ff",
+  "win_hust_40.npz": "2aad109285e8417d9434fa8a8d4f2b2ac9fd455156ea42245c05e356749da8cf",
+  "win_hust_70.npz": "c70167af0fa244fd6c7c90693fcbf1eebf1d6c883f4826e5c5d9975ac5bdb8b1"
+ },
+ "counts": {
+  "20": {
+   "health": 127,
+   "motor_mech": 127,
+   "lbearing_outer": 127,
+   "shaft_crack": 127,
+   "rbearing_inner": 127,
+   "housing_warp": 127,
+   "pulley_ecc": 127,
+   "gear_missing": 127
+  },
+  "40": {
+   "health": 127,
+   "motor_mech": 127,
+   "lbearing_outer": 127,
+   "shaft_crack": 127,
+   "rbearing_inner": 127,
+   "housing_warp": 127,
+   "pulley_ecc": 127,
+   "gear_missing": 127
+  },
+  "70": {
+   "health": 127,
+   "motor_mech": 127,
+   "lbearing_outer": 127,
+   "shaft_crack": 127,
+   "rbearing_inner": 127,
+   "housing_warp": 127,
+   "pulley_ecc": 127,
+   "gear_missing": 127
+  }
+ },
+ "seconds": 10.1
+}
