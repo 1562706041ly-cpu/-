@@ -1,0 +1,137 @@
+{
+ "0.5X_B_20Hz.xls": {
+  "gdrive_id": "1w90CUOCdlq0C4rHc7ei3k05KseO0ifej",
+  "bytes": 12707301,
+  "sha256": "175a6e7b8e46eff70e2b3a604d7d6c4f167496678eb8b0e2dfac4e5a3c758be0"
+ },
+ "0.5X_B_40Hz.xls": {
+  "gdrive_id": "1K4tXMhc1klIBSrbaEW3SuDTEWXUdz9-7",
+  "bytes": 12602514,
+  "sha256": "4cddd5af43bc40e3c4a42c857472144d9d6015c5474a6daa7ee5fe49ba753fe2"
+ },
+ "0.5X_B_70Hz.xls": {
+  "gdrive_id": "1tHsVc_f9cO69fV-uSCub0KiycX32hYyr",
+  "bytes": 12704219,
+  "sha256": "071ffa48dfdc27504c6a145671c50e65bc1d29ba59bf204f8f844c62ec70733f"
+ },
+ "0.5X_C_20Hz.xls": {
+  "gdrive_id": "1SOFw55NnyvWUJczhx05EsimHr3idEi5n",
+  "bytes": 12552438,
+  "sha256": "043115c61dd87260ff620e3b790d822eb701f06b2b53be21d6c9c47d78e7ab51"
+ },
+ "0.5X_C_40Hz.xls": {
+  "gdrive_id": "1gCMFSf58RYa8aLsZ_uXgBnFd4prS9hJZ",
+  "bytes": 12488287,
+  "sha256": "d8fba33eb0f0b0b6ff41484429129baf03fa442fe6e96b342d3c4cea30c22966"
+ },
+ "0.5X_C_70Hz.xls": {
+  "gdrive_id": "1SMOekC_IrkdMXxrFR0c2fuYKiTC2h3L5",
+  "bytes": 12475198,
+  "sha256": "20e88d01138665bd2301d77c1b79a4da635b31c0d004002b6b7150b5244cbe29"
+ },
+ "0.5X_I_20Hz.xls": {
+  "gdrive_id": "1RoI87xe6wdwb2qHTLcHs4iu3thL2gURz",
+  "bytes": 12657324,
+  "sha256": "68e3f9441261c85bdc573a3294253acbba11da1afdaf3ea27dc269f6cfc81c36"
+ },
+ "0.5X_I_40Hz.xls": {
+  "gdrive_id": "1MjSZa2fFkIIq5VL9D6NEdgJkO02FMyDc",
+  "bytes": 12527878,
+  "sha256": "629426418c1c268071f27a6ac8debb1a4f443bec31b1aafef2dcc3a1b3ca1595"
+ },
+ "0.5X_I_70Hz.xls": {
+  "gdrive_id": "1UYaY3vz_nJdWFhycgpJu7wD9p2qvLlOT",
+  "bytes": 12484524,
+  "sha256": "85709a3f6671d8fc3debede4c12c10644ea2e161bb34288fc686a5e168a716fa"
+ },
+ "0.5X_O_20Hz.xls": {
+  "gdrive_id": "1gWm6fIDmnDJLxjM6bxS29LmPq97afYT6",
+  "bytes": 12649213,
+  "sha256": "7b7bb04ae6d4da2f14d99c07ea660c7b0ee9a2caa8b93144bd5bfea08aa282aa"
+ },
+ "0.5X_O_40Hz.xls": {
+  "gdrive_id": "10A0J9ud3rdKEMq3Fs2oefP2BDuvAbjrq",
+  "bytes": 12495204,
+  "sha256": "446cd624a35467b87b3cce155f4571e72f9c69a68458272a6a6ca40b4f50b125"
+ },
+ "0.5X_O_70Hz.xls": {
+  "gdrive_id": "1te2AOjiFNe1_B8yIIZi-GBSkVUcoknPG",
+  "bytes": 12464858,
+  "sha256": "b56a77960ec2b6c9a69e6aee104053797d186790a27073a6d819ec30a740762d"
+ },
+ "B_20Hz.xls": {
+  "gdrive_id": "11mfmfMmcna3EJ9sg8dAX6L7yJSmhPN6X",
+  "bytes": 12702566,
+  "sha256": "7682c0af30b1ad904126954083aa319ebefd83b17b40560851b436abd583d88c"
+ },
+ "B_40Hz.xls": {
+  "gdrive_id": "1nZ9W8B5WLAmmYHIvywd7AuiqLwaxBdz4",
+  "bytes": 12548832,
+  "sha256": "570f2d4822365175eadf0c0de7aff09b17cf7534a3ec60671b3c125e21c8e31c"
+ },
+ "B_70Hz.xls": {
+  "gdrive_id": "1VGVqNLQMZslC04pEJoCmzKrGuASpZ22B",
+  "bytes": 12474843,
+  "sha256": "8eb5e2af1396b21201c67a880849a44603c10e74e56a8529b3e6fb3bc0ec4900"
+ },
+ "C_20Hz.xls": {
+  "gdrive_id": "1IGkjNbfUl6iN2R6jPSPSwc1mgiWxF9EU",
+  "bytes": 12528653,
+  "sha256": "c47643380d2ed6149f6df7657b1b282c07d00afaed92b81328ecab1fe18c4ff2"
+ },
+ "C_40Hz.xls": {
+  "gdrive_id": "1e2o7dSaT-0QDYoYqtbaBbBFAhopNHPAB",
+  "bytes": 12389397,
+  "sha256": "81ef62537aa4ebbc00329e2a25a2a4798aca014e5d503a9a1b9d3304ab5e238d"
+ },
+ "C_70Hz.xls": {
+  "gdrive_id": "18ej8QcNmw36VewxvfoTl8Qdkk7Wy1qHQ",
+  "bytes": 12458163,
+  "sha256": "9afca13b9fac06df6377a38bd2167e680318bd11c8bd4e70463c5457cd445367"
+ },
+ "H_20Hz.xls": {
+  "gdrive_id": "10RK1bEXF76MlIUXgOiotMXYty6_XOV-L",
+  "bytes": 12738273,
+  "sha256": "8d6088da2cbfa51b10cd9c39f6e1533fb91fa85b86d0ee828c41721181f69ae0"
+ },
+ "H_40Hz.xls": {
+  "gdrive_id": "1pEha7A2C_Vg7FoX4QV5JotjsXAe-LqiR",
+  "bytes": 12535574,
+  "sha256": "ec6e18a2fb78c14c3e854efa666832fa16a5c4610f910243628ebc35a4ff2e15"
+ },
+ "H_70Hz.xls": {
+  "gdrive_id": "16le5vYf9dKOmReSooB43GzhBaxEWk2dW",
+  "bytes": 12470718,
+  "sha256": "c2dcf1ebb773809c0898ee9f2903a94669a51808efd00e2d1b467ff060b31cba"
+ },
+ "I_20Hz.xls": {
+  "gdrive_id": "1TY5VcZcB2zdKjhQXUqSw2NovyXlhiiKw",
+  "bytes": 12614360,
+  "sha256": "966056ea4a92bef4460794a2c245e3730312eb30064d1da4190b2a0676c56f88"
+ },
+ "I_40Hz.xls": {
+  "gdrive_id": "1XYfNhGTD_E4jaZNCITRJCp4jE1lio3Rh",
+  "bytes": 12500200,
+  "sha256": "8b4fd5d34a6b2f96d34ed5441ea202b7ed2a447f918ddc1a99b187719e7b30d6"
+ },
+ "I_70Hz.xls": {
+  "gdrive_id": "1U0_v024Zu7sdwGWspQLpdybc6XzoMJYg",
+  "bytes": 12469566,
+  "sha256": "ad0a3e0c66049453c97a7d96b0c2c7ad9a973e3f53ed0c651c69ccdf319e189c"
+ },
+ "O_20Hz.xls": {
+  "gdrive_id": "1riJb9P85Ry1e049lrotUOoQWtxwBEYnu",
+  "bytes": 12671953,
+  "sha256": "13d800436339dfac29eb6cee6602ba45c829a879fae87d6f23203687bb8d61bd"
+ },
+ "O_40Hz.xls": {
+  "gdrive_id": "1arbXbMTNM7_LPFNiG7l_BDMugpXYqChy",
+  "bytes": 12541193,
+  "sha256": "0a19cd807d34af1b1d4c6e63c04d4e39adea550dde65a67ca0b9aaf63b8c6243"
+ },
+ "O_70Hz.xls": {
+  "gdrive_id": "1hjZu-zs7n4MAQQ8u2ZTJuASS3UptuRpC",
+  "bytes": 12493569,
+  "sha256": "5a6f3f811ea0df8f8ed4d6d6f65f40f6b954458194ae0849f6dfc33f38772ac8"
+ }
+}
