@@ -1,0 +1,16 @@
+X rerun == r1 X (all alpha clu): 144/144
+v2 clu pump 0.606 motor 0.692 gearm 0.343 hust 0.722
+shift_pl (current gate)  Delta +0.0316 [+0.010, +0.056] pump +0.141 motor +0.003 gearm +0.006 hust -0.023 | CNN on 0.44 | enters Q: False
+n_groups fewer           Delta +0.0405 [+0.018, +0.066] pump +0.166 motor +0.003 gearm +0.001 hust -0.008 | CNN on 0.24 | enters Q: False
+stab                     Delta +0.0097 [+0.001, +0.020] pump +0.039 motor -0.000 gearm +0.001 hust -0.002 | CNN on 0.12 | enters Q: False
+sil                      Delta -0.0005 [-0.023, +0.021] pump +0.052 motor -0.081 gearm +0.039 hust -0.012 | CNN on 0.78 | enters Q: False
+sep                      Delta +0.0079 [-0.021, +0.036] pump +0.107 motor -0.097 gearm +0.041 hust -0.019 | CNN on 0.92 | enters Q: False
+within lower             Delta +0.0223 [+0.001, +0.044] pump +0.110 motor -0.047 gearm +0.032 hust -0.006 | CNN on 0.67 | enters Q: False
+n_groups then shift      Delta +0.0372 [+0.015, +0.062] pump +0.156 motor +0.003 gearm +0.001 hust -0.012 | CNN on 0.41 | enters Q: False
+shift then n_groups      Delta +0.0316 [+0.010, +0.056] pump +0.141 motor +0.003 gearm +0.006 hust -0.023 | CNN on 0.44 | enters Q: False
+oracle Delta +0.061 pump +0.173 motor +0.003 gearm +0.053 hust +0.016
+fixed alpha 0.0: pump +0.025 motor +0.003 gearm +0.001 hust +0.002
+fixed alpha 0.25: pump +0.103 motor -0.038 gearm +0.005 hust -0.001
+fixed alpha 0.5: pump +0.144 motor -0.053 gearm +0.031 hust -0.016
+fixed alpha 0.75: pump +0.143 motor -0.080 gearm +0.038 hust -0.024
+fixed alpha 1.0: pump +0.144 motor -0.107 gearm +0.044 hust -0.035
