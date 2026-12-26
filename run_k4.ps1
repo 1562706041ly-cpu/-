@@ -13,11 +13,11 @@ $env:PUMP_DEVICE = "cuda"; $env:PYTHONUNBUFFERED = "1"
 $env:OMP_NUM_THREADS = "2"; $env:MKL_NUM_THREADS = "2"; $env:OPENBLAS_NUM_THREADS = "2"
 (Get-Process -Id $PID).PriorityClass = "BelowNormal"
 $splits = Join-Path $Work "splits"
-$root = Join-Path $Work "runs_bl3"
+$root = Join-Path $Work "runs_k4"
 New-Item -ItemType Directory -Force -Path $Work | Out-Null
 if ((Get-ChildItem $splits -Filter "k4_*_f16.npz" -ErrorAction SilentlyContinue).Count -ne 6) {
-    Write-Host "== building 36 split files (about 2-4 min, 2.2 GB) ==" -ForegroundColor Cyan
-    & $PY make_splits_bl3.py "$Ab" "$splits"
+    Write-Host "== building 6 split files (about 1 min, 0.5 GB) ==" -ForegroundColor Cyan
+    & $PY make_splits_k4.py "$Parts" "$splits"
     if ($LASTEXITCODE -ne 0) { Write-Host "STOP: split build failed" -ForegroundColor Red; exit 1 }
 }
 if ($Step -eq "check") {
