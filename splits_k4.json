@@ -1,0 +1,98 @@
+{
+ "K0_folda": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "pump bearing",
+   "impeller"
+  ],
+  "unknown": [
+   "motor BPFI",
+   "soft foot"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 830,
+  "eval": 800
+ },
+ "K0_foldb": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "pump bearing",
+   "impeller"
+  ],
+  "unknown": [
+   "motor BPFI",
+   "soft foot"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 800,
+  "eval": 830
+ },
+ "K1_folda": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "motor BPFI",
+   "pump bearing"
+  ],
+  "unknown": [
+   "impeller",
+   "soft foot"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 830,
+  "eval": 800
+ },
+ "K1_foldb": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "motor BPFI",
+   "pump bearing"
+  ],
+  "unknown": [
+   "impeller",
+   "soft foot"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 800,
+  "eval": 830
+ },
+ "K2_folda": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "pump bearing",
+   "soft foot"
+  ],
+  "unknown": [
+   "motor BPFI",
+   "impeller"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 830,
+  "eval": 800
+ },
+ "K2_foldb": {
+  "known": [
+   "healthy",
+   "motor BPFO",
+   "pump bearing",
+   "soft foot"
+  ],
+  "unknown": [
+   "motor BPFI",
+   "impeller"
+  ],
+  "n_src": 930,
+  "n_lab": 160,
+  "adapt": 800,
+  "eval": 830
+ }
+}
