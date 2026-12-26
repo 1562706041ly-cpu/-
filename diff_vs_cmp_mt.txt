@@ -1,0 +1,26 @@
+35c35,36
+<         if (str(d['source_domain']), str(d['target_domain'])) not in (('50', '100'), ('75', '100'), ('50', '75'), ('75', '50')):   # mt
+---
+>         if (str(d['source_domain']), str(d['target_domain'])) not in (('3000', '1000'), ('3000', '2000'), ('2000', '1000'),
+>                                                                         ('2000', '3000'), ('40', '20'), ('40', '70')):   # bl3
+50,51c51,53
+<         if self.X_src.ndim != 3 or self.X_src.shape[1:] != (4, 2048) or X_tgt.shape[1:] != (4, 2048):
+<             raise ValueError(f'{path}: windows must be (N, 4, 2048), got {self.X_src.shape}, {X_tgt.shape}')
+---
+>         if self.X_src.ndim != 3 or self.X_src.shape[1] not in (3, 4, 6) or self.X_src.shape[2] != 2048 \
+>                 or X_tgt.shape[1:] != self.X_src.shape[1:]:                       # bl3: 3 / 4 / 6 channels
+>             raise ValueError(f'{path}: windows must be (N, C, 2048), C in 3/4/6, got {self.X_src.shape}, {X_tgt.shape}')
+62a63
+>         self.n_ch = int(cs.X_src.shape[1])                    # bl3: number of channels (was 4)
+128c129
+<         self.enc = SpecEnc(4, D.mu, D.sd)
+---
+>         self.enc = SpecEnc(D.n_ch, D.mu, D.sd)
+189c190
+<         self.enc = SpecEnc(4, D.mu, D.sd)
+---
+>         self.enc = SpecEnc(D.n_ch, D.mu, D.sd)
+270c271
+<         self.enc = SpecEnc(4, D.mu, D.sd)
+---
+>         self.enc = SpecEnc(D.n_ch, D.mu, D.sd)
