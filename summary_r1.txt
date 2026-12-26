@@ -1,0 +1,16 @@
+v2 clu pump 0.606 motor 0.692 gearm 0.343 hust 0.722
+  base Delta +0.035 [+0.014, +0.058] pump +0.143 motor +0.003 gearm +0.001 hust -0.008  cand True
+  P    Delta +0.036 [+0.013, +0.063] pump +0.143 motor +0.003 gearm +0.011 hust -0.012 | vs base +0.002 [-0.011, +0.015]  cand False
+  D    Delta +0.018 [+0.004, +0.035] pump +0.083 motor +0.003 gearm +0.001 hust -0.015 | vs base -0.017 [-0.030, -0.005]  cand False
+  X    Delta +0.032 [+0.010, +0.056] pump +0.141 motor +0.003 gearm +0.006 hust -0.023 | vs base -0.003 [-0.013, +0.007]  cand False
+  => selected: None
+== alpha = 1 (CNN only): clu / true shift, per dataset
+  base pump 0.776/0.31  motor 0.575/3.75  gearm 0.361/1.67  hust 0.661/2.09
+  P    pump 0.773/0.33  motor 0.597/3.13  gearm 0.379/1.48  hust 0.676/1.71
+  D    pump 0.732/0.55  motor 0.567/3.81  gearm 0.385/1.70  hust 0.662/2.15
+  X    pump 0.749/0.26  motor 0.585/1.90  gearm 0.387/1.25  hust 0.687/1.35
+== oracle (best alpha) and alpha*>0 share, CNN own H
+  base pump 0.794/0.81/0.802  motor 0.695/0.03/0.446  gearm 0.377/0.03/0.333  hust 0.737/0.36/0.525
+  P    pump 0.779/0.72/0.779  motor 0.701/0.03/0.542  gearm 0.385/0.17/0.346  hust 0.736/0.50/0.593
+  D    pump 0.770/0.39/0.819  motor 0.695/0.00/0.445  gearm 0.397/0.06/0.414  hust 0.736/0.42/0.562
+  X    pump 0.779/0.97/0.756  motor 0.695/0.00/0.560  gearm 0.397/0.06/0.413  hust 0.738/0.75/0.625
