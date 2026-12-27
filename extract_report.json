@@ -1,0 +1,23 @@
+{
+ "hust_20_features_bit_equal": true,
+ "hust_40_features_bit_equal": true,
+ "hust_70_features_bit_equal": true,
+ "hust_pool_rows_mapped": "3048/3048",
+ "seconds": 519.9,
+ "motor_1000_features_bit_equal": true,
+ "motor_1000_windows_equal": true,
+ "motor_2000_features_bit_equal": true,
+ "motor_2000_windows_equal": true,
+ "motor_3000_features_bit_equal": true,
+ "motor_3000_windows_equal": true,
+ "motor_pool_rows_mapped": "11429/11429",
+ "gearM_1000_features_bit_equal": true,
+ "gearM_2000_features_bit_equal": true,
+ "gearM_3000_features_bit_equal": true,
+ "gearM_pool_rows_mapped": "7933/7933",
+ "gearH_rows": "7668 vs stored 7668",
+ "gearH_meta_equal": true,
+ "gearH_features_bit_equal": false,
+ "gearH_features_max_rel_diff": 2.6829312017842854e-11,
+ "gearH_1000rpm_windows_produced": 0
+}
