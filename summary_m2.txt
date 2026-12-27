@@ -1,0 +1,6 @@
+M1: clu - v1 +0.029 [97.5%: +0.011, +0.050]  pump +0.111 motor +0.010 gearM +0.008 hust +0.014 gearH -0.022 | |K-3| 0.77 vs v1 1.01 | rules [np.True_, False, np.True_] -> not selected
+M2: clu - v1 -0.064 [97.5%: -0.098, -0.028]  pump -0.061 motor -0.072 gearM +0.016 hust -0.157 gearH -0.029 | |K-3| 1.73 vs v1 1.01 | rules [np.False_, False, np.False_] -> not selected
+  v1: clu pump 0.597 motor 0.719 gearM 0.294 hust 0.722 gearH 0.539 | K_hat pump 4.67 motor 4.28 gearM 2.22 hust 2.72 gearH 2.94 | over/under pump 0.78/0.00 motor 0.75/0.00 gearM 0.00/0.47 hust 0.14/0.42 gearH 0.22/0.28 | ARI 0.726 | groups/true 1.16
+  M1: clu pump 0.708 motor 0.728 gearM 0.301 hust 0.736 gearH 0.517 | K_hat pump 3.50 motor 4.11 gearM 2.14 hust 3.14 gearH 2.78 | over/under pump 0.50/0.08 motor 0.61/0.03 gearM 0.00/0.56 hust 0.25/0.22 gearH 0.06/0.28 | ARI 0.770 | groups/true 1.08
+  M2: clu pump 0.536 motor 0.646 gearM 0.310 hust 0.565 gearH 0.510 | K_hat pump 5.19 motor 4.97 gearM 2.75 hust 4.86 gearH 5.33 | over/under pump 1.00/0.00 motor 0.94/0.00 gearM 0.14/0.36 hust 0.86/0.00 gearH 1.00/0.00 | ARI 0.662 | groups/true 1.39
+M2 diag: gamma_s=0 share 0.78, gamma median 0.000; isolated share 0.72; largest component mean 1.24; transitive share 0.00; groups before/after 4.81/4.54; mean degree src/tgt 7.90/6.16
