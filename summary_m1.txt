@@ -1,0 +1,69 @@
+== H (dataset means; pooled 54 units)
+  A_energy  pump 0.829 motor 0.771 gearM 0.494 hust 0.722 gearH 0.586 | all 0.691
+  A_mmd     pump 0.651 motor 0.773 gearM 0.511 hust 0.710 gearH 0.622 | all 0.657
+  A_ccos    pump 0.679 motor 0.685 gearM 0.525 hust 0.687 gearH 0.554 | all 0.634
+  A_sw1     pump 0.684 motor 0.574 gearM 0.553 hust 0.681 gearH 0.469 | all 0.606
+  B_mmd     pump 0.651 motor 0.773 gearM 0.511 hust 0.710 gearH 0.622 | all 0.657
+  B_ccos    pump 0.679 motor 0.685 gearM 0.525 hust 0.687 gearH 0.554 | all 0.634
+  B_sw1     pump 0.684 motor 0.574 gearM 0.553 hust 0.681 gearH 0.469 | all 0.606
+== clu (dataset means; pooled 54 units)
+  A_energy  pump 0.597 motor 0.719 gearM 0.294 hust 0.722 gearH 0.539 | all 0.578
+  A_mmd     pump 0.458 motor 0.712 gearM 0.321 hust 0.717 gearH 0.566 | all 0.554
+  A_ccos    pump 0.644 motor 0.763 gearM 0.426 hust 0.700 gearH 0.509 | all 0.619
+  A_sw1     pump 0.509 motor 0.647 gearM 0.399 hust 0.712 gearH 0.472 | all 0.556
+  B_mmd     pump 0.401 motor 0.674 gearM 0.318 hust 0.714 gearH 0.537 | all 0.528
+  B_ccos    pump 0.728 motor 0.776 gearM 0.411 hust 0.754 gearH 0.525 | all 0.652
+  B_sw1     pump 0.541 motor 0.657 gearM 0.414 hust 0.738 gearH 0.440 | all 0.571
+== acc_k (dataset means; pooled 54 units)
+  A_energy  pump 0.914 motor 0.746 gearM 0.690 hust 0.787 gearH 0.568 | all 0.760
+  A_mmd     pump 0.903 motor 0.781 gearM 0.662 hust 0.809 gearH 0.625 | all 0.771
+  A_ccos    pump 0.631 motor 0.595 gearM 0.534 hust 0.682 gearH 0.454 | all 0.593
+  A_sw1     pump 0.828 motor 0.531 gearM 0.575 hust 0.689 gearH 0.489 | all 0.637
+  B_mmd     pump 0.903 motor 0.781 gearM 0.662 hust 0.809 gearH 0.625 | all 0.771
+  B_ccos    pump 0.631 motor 0.595 gearM 0.534 hust 0.682 gearH 0.454 | all 0.593
+  B_sw1     pump 0.828 motor 0.531 gearM 0.575 hust 0.689 gearH 0.489 | all 0.637
+== rec_u (dataset means; pooled 54 units)
+  A_energy  pump 0.781 motor 0.822 gearM 0.411 hust 0.776 gearH 0.730 | all 0.701
+  A_mmd     pump 0.541 motor 0.809 gearM 0.470 hust 0.735 gearH 0.711 | all 0.647
+  A_ccos    pump 0.812 motor 0.876 gearM 0.620 hust 0.806 gearH 0.772 | all 0.778
+  A_sw1     pump 0.667 motor 0.725 gearM 0.636 hust 0.790 gearH 0.647 | all 0.698
+  B_mmd     pump 0.541 motor 0.809 gearM 0.470 hust 0.735 gearH 0.711 | all 0.647
+  B_ccos    pump 0.812 motor 0.876 gearM 0.620 hust 0.806 gearH 0.772 | all 0.778
+  B_sw1     pump 0.667 motor 0.725 gearM 0.636 hust 0.790 gearH 0.647 | all 0.698
+== K_hat (true 3): mean / mean|K-3|
+  A_energy  pump 4.67/1.67 motor 4.28/1.28 gearM 2.22/0.78 hust 2.72/0.56 gearH 2.94/0.50 | all 3.41/1.01
+  A_mmd     pump 2.97/0.86 motor 4.14/1.19 gearM 2.50/0.67 hust 2.67/0.61 gearH 2.89/0.44 | all 3.05/0.79
+  A_ccos    pump 4.81/1.81 motor 4.89/1.89 gearM 2.39/0.94 hust 2.89/0.94 gearH 3.06/1.06 | all 3.67/1.36
+  A_sw1     pump 3.89/1.78 motor 4.36/1.58 gearM 2.81/0.58 hust 3.00/0.78 gearH 2.67/1.00 | all 3.42/1.16
+  B_mmd     pump 3.56/1.17 motor 4.42/1.47 gearM 2.42/0.92 hust 2.78/0.67 gearH 3.11/0.67 | all 3.27/1.01
+  B_ccos    pump 3.83/1.17 motor 4.72/1.72 gearM 2.81/0.86 hust 3.67/1.28 gearH 3.06/0.39 | all 3.68/1.16
+  B_sw1     pump 3.44/1.50 motor 3.97/1.25 gearM 2.64/0.75 hust 3.25/0.86 gearH 2.83/0.83 | all 3.27/1.06
+== variant - energy (pooled 54 units, bootstrap)
+  A_mmd H: -0.034 [-0.069, -0.001] 不如  pump -0.178 motor +0.001 gearM +0.017 hust -0.012 gearH +0.036
+  A_mmd acc_unknown_clu: -0.024 [-0.057, +0.007] 未见差异  pump -0.138 motor -0.007 gearM +0.028 hust -0.005 gearH +0.027
+  A_mmd |K-3|: -0.22 [-0.51, +0.04]
+  A_ccos H: -0.057 [-0.098, -0.015] 不如  pump -0.150 motor -0.086 gearM +0.031 hust -0.035 gearH -0.031
+  A_ccos acc_unknown_clu: +0.042 [-0.005, +0.089] 未见差异  pump +0.048 motor +0.044 gearM +0.132 hust -0.022 gearH -0.030
+  A_ccos |K-3|: +0.35 [+0.07, +0.63]
+  A_sw1 H: -0.085 [-0.130, -0.040] 不如  pump -0.145 motor -0.197 gearM +0.059 hust -0.041 gearH -0.116
+  A_sw1 acc_unknown_clu: -0.022 [-0.064, +0.022] 未见差异  pump -0.087 motor -0.072 gearM +0.105 hust -0.010 gearH -0.067
+  A_sw1 |K-3|: +0.15 [-0.07, +0.36]
+  B_mmd H: -0.034 [-0.069, -0.001] 不如  pump -0.178 motor +0.001 gearM +0.017 hust -0.012 gearH +0.036
+  B_mmd acc_unknown_clu: -0.050 [-0.088, -0.012] 不如  pump -0.196 motor -0.045 gearM +0.024 hust -0.008 gearH -0.002
+  B_mmd |K-3|: +0.01 [-0.34, +0.32]
+  B_ccos H: -0.057 [-0.098, -0.015] 不如  pump -0.150 motor -0.086 gearM +0.031 hust -0.035 gearH -0.031
+  B_ccos acc_unknown_clu: +0.074 [+0.026, +0.123] 优于  pump +0.131 motor +0.058 gearM +0.118 hust +0.032 gearH -0.014
+  B_ccos |K-3|: +0.15 [-0.17, +0.46]
+  B_sw1 H: -0.085 [-0.130, -0.040] 不如  pump -0.145 motor -0.197 gearM +0.059 hust -0.041 gearH -0.116
+  B_sw1 acc_unknown_clu: -0.007 [-0.053, +0.040] 未见差异  pump -0.055 motor -0.062 gearM +0.120 hust +0.016 gearH -0.099
+  B_sw1 |K-3|: +0.06 [-0.18, +0.28]
+== C: rho_s transfer (per run)
+  R_c all classes: mean 0.83 median 0.90 q10/q90 0.23/1.29  share>1 0.38
+  pump  R_c 1.03  R_known 0.89  R_inter 0.84  K_hat 4.67 over 0.78 under 0.00 exact 0.22  groups/true class 1.50
+  motor R_c 0.80  R_known 0.68  R_inter 1.39  K_hat 4.28 over 0.75 under 0.00 exact 0.25  groups/true class 1.17
+  gearM R_c 1.00  R_known 1.04  R_inter 0.41  K_hat 2.22 over 0.00 under 0.47 exact 0.53  groups/true class 0.92
+  hust  R_c 0.41  R_known 0.31  R_inter 1.48  K_hat 2.72 over 0.14 under 0.42 exact 0.44  groups/true class 0.94
+  gearH R_c 1.03  R_known 1.11  R_inter 0.57  K_hat 2.94 over 0.22 under 0.28 exact 0.50  groups/true class 1.37
+  Spearman(mean R_c, K_hat-3) +0.29  (R_inter, K_hat-3) +0.29  (R_known, R_c) +0.70
+  ideal condition max R_c < 1 < R_inter: 0.21 of runs; K_hat==3 when ideal 0.65, when not 0.30
+  R_inter > 1 share 0.40; under-split runs with R_inter<1: 0.76
