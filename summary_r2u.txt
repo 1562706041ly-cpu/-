@@ -1,0 +1,23 @@
+== registered rule (gated unknown-clustering accuracy)
+  (1) XU - v2   -0.006 [-0.035, +0.021]  -> False
+  (2) per dataset XU - v2: pump +0.082 motor -0.047 gearm +0.003 hust -0.062  -> False
+  (3) XU - X    -0.038 [-0.062, -0.017]  -> False
+  (4) XU - base -0.041 [-0.066, -0.019]  -> False
+  => SELECTED: False
+  per dataset XU - X: pump -0.058 motor -0.050 gearm -0.003 hust -0.039
+== Q1: CNN only (alpha = 1), clu XU vs X
+  XU - X -0.025 [-0.045, -0.005]  pump 0.749->0.690 motor 0.585->0.578 gearm 0.387->0.373 hust 0.687->0.668
+  CNN own H: pump 0.756->0.720 motor 0.560->0.528 gearm 0.413->0.291 hust 0.625->0.584
+== Q2: oracle (best alpha) - v2
+  XU +0.060  X +0.061  diff -0.001 [-0.015, +0.012]  pump +0.173->+0.147 motor +0.003->+0.032 gearm +0.053->+0.045 hust +0.016->+0.017
+== fixed alpha XU - v2 (X - v2 in brackets)
+  a0.0: pump +0.025 (+0.025) motor +0.003 (+0.003) gearm +0.001 (+0.001) hust +0.002 (+0.002)
+  a0.25: pump +0.075 (+0.103) motor -0.063 (-0.038) gearm +0.017 (+0.005) hust +0.001 (-0.001)
+  a0.5: pump +0.112 (+0.144) motor -0.098 (-0.053) gearm +0.025 (+0.031) hust -0.052 (-0.016)
+  a0.75: pump +0.099 (+0.143) motor -0.115 (-0.080) gearm +0.027 (+0.038) hust -0.048 (-0.024)
+  a1.0: pump +0.084 (+0.144) motor -0.114 (-0.107) gearm +0.030 (+0.044) hust -0.054 (-0.035)
+== mechanics
+  CNN shift: pump 0.26->0.21 motor 1.90->2.31 gearm 1.25->1.71 hust 1.35->0.90
+  gate opens CNN: pump 0.92 motor 0.39 gearm 0.11 hust 0.94
+  R_grad mean: pump 0.578 motor 0.542 gearm 0.413 hust 0.565
+  ARI(hand groups, CNN-only groups): pump 0.55 motor 0.63 gearm 0.56 hust 0.85
