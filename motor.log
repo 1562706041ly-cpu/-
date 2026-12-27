@@ -1,0 +1,67 @@
+motor bearing_ball_H_torque_circulation_20Nm_1000rpm_250707135802d 124 2.5s
+motor bearing_ball_H_torque_circulation_20Nm_2000rpm_250707140027d 255 2.6s
+motor bearing_ball_H_torque_circulation_20Nm_3000rpm_250707140229d 161 2.3s
+motor bearing_ball_H_torque_circulation_40Nm_1000rpm_250707140440d 121 2.6s
+motor bearing_ball_H_torque_circulation_40Nm_2000rpm_250707142821d 252 2.6s
+motor bearing_ball_H_torque_circulation_40Nm_3000rpm_250707143025d 178 2.2s
+motor bearing_inner_H_torque_circulation_20Nm_1000rpm_250704084736d 123 2.3s
+motor bearing_inner_H_torque_circulation_20Nm_2000rpm_250704084956d 266 2.5s
+motor bearing_inner_H_torque_circulation_20Nm_3000rpm_250704085209d 397 2.5s
+motor bearing_inner_H_torque_circulation_40Nm_1000rpm_250704085422d 122 2.4s
+motor bearing_inner_H_torque_circulation_40Nm_2000rpm_250704085637d 254 2.5s
+motor bearing_inner_H_torque_circulation_40Nm_3000rpm_250704085907d 385 2.6s
+motor bearing_outer_H_torque_circulation_20Nm_1000rpm_250707103949d 0 1.3s
+motor bearing_outer_H_torque_circulation_20Nm_2000rpm_250707103802d 255 2.6s
+motor bearing_outer_H_torque_circulation_20Nm_3000rpm_250821175544 390 2.8s
+motor bearing_outer_H_torque_circulation_40Nm_1000rpm_250707104154d 123 2.4s
+motor bearing_outer_H_torque_circulation_40Nm_2000rpm_250707104408d 253 2.5s
+motor bearing_outer_H_torque_circulation_40Nm_3000rpm_250707104611d 386 2.9s
+motor bend_torque_circulation_20Nm_1000rpm_250702191500d 110 2.4s
+motor bend_torque_circulation_20Nm_2000rpm_250702191813d 262 2.7s
+motor bend_torque_circulation_20Nm_3000rpm_250702192548d 402 3.1s
+motor bend_torque_circulation_40Nm_1000rpm_250702194020d 120 2.8s
+motor bend_torque_circulation_40Nm_2000rpm_250702193812d 254 2.6s
+motor bend_torque_circulation_40Nm_3000rpm_250821094657 270 2.5s
+motor broken_bar_torque_circulation_20Nm_1000rpm_250703083538d 123 2.5s
+motor broken_bar_torque_circulation_20Nm_2000rpm_250703083743d 258 2.6s
+motor broken_bar_torque_circulation_20Nm_3000rpm_250703084001d 284 2.4s
+motor broken_bar_torque_circulation_40Nm_1000rpm_250703084212d 121 2.5s
+motor broken_bar_torque_circulation_40Nm_2000rpm_250703084446d 252 2.5s
+motor broken_bar_torque_circulation_40Nm_3000rpm_250703084659d 289 2.6s
+motor health_torque_circulation_20Nm_1000rpm_250702154813d 121 2.5s
+motor health_torque_circulation_20Nm_2000rpm_250702155521d 263 2.6s
+motor health_torque_circulation_20Nm_3000rpm_250702155743d 396 2.7s
+motor health_torque_circulation_40Nm_1000rpm_250702161315d 123 2.4s
+motor health_torque_circulation_40Nm_2000rpm_250702161114d 254 2.7s
+motor health_torque_circulation_40Nm_3000rpm_250702160849d 388 2.7s
+motor static_eccentricity_H_torque_circulation_20Nm_1000rpm_250703163850d 125 2.5s
+motor static_eccentricity_H_torque_circulation_20Nm_2000rpm_250703164146d 265 2.9s
+motor static_eccentricity_H_torque_circulation_20Nm_3000rpm_250703164427d 394 3.1s
+motor static_eccentricity_H_torque_circulation_40Nm_1000rpm_250703164651d 123 2.7s
+motor static_eccentricity_H_torque_circulation_40Nm_2000rpm_250703164920d 253 3.4s
+motor static_eccentricity_H_torque_circulation_40Nm_3000rpm_250703165153d 386 3.5s
+motor winding_H_torque_circulation_20Nm_1000rpm_250703105212d 121 2.7s
+motor winding_H_torque_circulation_20Nm_2000rpm_250703105522d 264 3.0s
+motor winding_H_torque_circulation_20Nm_3000rpm_250703105805d 399 3.0s
+motor winding_H_torque_circulation_40Nm_1000rpm_250703110024d 124 2.8s
+motor winding_H_torque_circulation_40Nm_2000rpm_250703110249d 254 2.8s
+motor winding_H_torque_circulation_40Nm_3000rpm_250703110555d 386 3.2s
+{
+ "motor_1000_features_bit_equal": true,
+ "motor_1000_windows_equal": true,
+ "motor_2000_features_bit_equal": true,
+ "motor_2000_windows_equal": true,
+ "motor_3000_features_bit_equal": true,
+ "motor_3000_windows_equal": true,
+ "motor_pool_rows_mapped": "11429/11429"
+}
+{
+ "motor_1000_features_bit_equal": true,
+ "motor_1000_windows_equal": true,
+ "motor_2000_features_bit_equal": true,
+ "motor_2000_windows_equal": true,
+ "motor_3000_features_bit_equal": true,
+ "motor_3000_windows_equal": true,
+ "motor_pool_rows_mapped": "11429/11429",
+ "seconds": 137.5
+}

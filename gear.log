@@ -1,0 +1,164 @@
+gear files needed 140 to do 140
+gear gear_pitting_H_speed_circulation_10Nm-3000rpm.csv 126 17.8s
+gear gear_pitting_H_speed_circulation_20Nm-2000rpm.csv 79 17.7s
+gear gear_pitting_H_torque_circulation_2000rpm_10Nm.csv 104 18.0s
+gear gear_pitting_H_torque_circulation_2000rpm_20Nm.csv 99 18.2s
+gear gear_pitting_H_speed_circulation_20Nm-3000rpm.csv 124 18.3s
+gear gear_pitting_H_speed_circulation_10Nm-2000rpm.csv 81 19.3s
+gear gear_pitting_M_speed_circulation_10Nm-1000rpm.csv 38 16.1s
+gear gear_pitting_M_speed_circulation_20Nm-1000rpm.csv 23 15.9s
+gear gear_pitting_M_speed_circulation_10Nm-2000rpm.csv 82 17.1s
+gear gear_pitting_H_torque_circulation_3000rpm_20Nm.csv 152 18.1s
+gear gear_pitting_M_speed_circulation_10Nm-3000rpm.csv 125 17.6s
+gear gear_pitting_H_torque_circulation_3000rpm_10Nm.csv 271 19.0s
+gear gear_pitting_M_speed_circulation_20Nm-2000rpm.csv 80 17.2s
+gear gear_pitting_M_torque_circulation_1000rpm_10Nm.csv 47 16.6s
+gear gear_pitting_M_speed_circulation_20Nm-3000rpm.csv 124 17.8s
+gear gear_pitting_M_torque_circulation_1000rpm_20Nm.csv 46 17.1s
+gear gear_pitting_M_torque_circulation_2000rpm_10Nm.csv 12 17.3s
+gear gear_pitting_M_torque_circulation_2000rpm_20Nm.csv 98 17.9s
+gear gear_pitting_M_torque_circulation_3000rpm_10Nm.csv 154 17.9s
+gear gear_pitting_M_torque_circulation_3000rpm_20Nm.csv 149 18.1s
+gear gear_wear_H_speed_circulation_10Nm-2000rpm.csv 81 19.1s
+gear gear_wear_H_speed_circulation_10Nm-3000rpm.csv 124 19.8s
+gear gear_wear_H_speed_circulation_20Nm-2000rpm.csv 74 19.6s
+gear gear_wear_H_speed_circulation_20Nm-3000rpm.csv 124 19.9s
+gear gear_wear_H_torque_circulation_2000rpm_10Nm.csv 104 20.3s
+gear gear_wear_H_torque_circulation_2000rpm_20Nm.csv 99 20.3s
+gear gear_wear_M_speed_circulation_10Nm-1000rpm.csv 38 18.7s
+gear gear_wear_M_speed_circulation_10Nm-2000rpm.csv 80 19.4s
+gear gear_wear_H_torque_circulation_3000rpm_10Nm.csv 269 21.9s
+gear gear_wear_H_torque_circulation_3000rpm_20Nm.csv 151 20.8s
+gear gear_wear_M_speed_circulation_20Nm-1000rpm.csv 36 18.7s
+gear gear_wear_M_speed_circulation_10Nm-3000rpm.csv 128 19.9s
+gear gear_wear_M_speed_circulation_20Nm-2000rpm.csv 80 19.9s
+gear gear_wear_M_torque_circulation_1000rpm_20Nm.csv 47 19.3s
+gear gear_wear_M_speed_circulation_20Nm-3000rpm.csv 120 19.9s
+gear gear_wear_M_torque_circulation_1000rpm_10Nm.csv 87 20.8s
+gear gear_wear_M_torque_circulation_2000rpm_10Nm.csv 104 20.2s
+gear gear_wear_M_torque_circulation_2000rpm_20Nm.csv 97 20.2s
+gear gear_wear_M_torque_circulation_3000rpm_10Nm.csv 151 20.4s
+gear health_speed_circulation_10Nm-1000rpm.csv 38 18.6s
+gear health_speed_circulation_10Nm-2000rpm.csv 80 19.3s
+gear gear_wear_M_torque_circulation_3000rpm_20Nm.csv 149 20.9s
+gear health_speed_circulation_20Nm-1000rpm.csv 36 18.4s
+gear health_speed_circulation_10Nm-3000rpm.csv 126 20.0s
+gear health_speed_circulation_20Nm-2000rpm.csv 79 19.7s
+gear health_torque_circulation_1000rpm_10Nm.csv 46 18.5s
+gear health_speed_circulation_20Nm-3000rpm.csv 126 20.2s
+gear health_torque_circulation_1000rpm_20Nm.csv 46 19.2s
+gear health_torque_circulation_2000rpm_10Nm.csv 103 20.0s
+gear health_torque_circulation_2000rpm_20Nm.csv 97 20.1s
+gear health_torque_circulation_3000rpm_10Nm.csv 163 20.3s
+gear miss_teeth_speed_circulation_10Nm-2000rpm.csv 79 20.1s
+gear health_torque_circulation_3000rpm_20Nm.csv 149 20.8s
+gear miss_teeth_speed_circulation_10Nm-3000rpm.csv 125 20.2s
+gear miss_teeth_speed_circulation_20Nm-2000rpm.csv 79 19.8s
+gear miss_teeth_speed_circulation_20Nm-3000rpm.csv 113 19.9s
+gear miss_teeth_torque_circulation_2000rpm_10Nm.csv 103 19.8s
+gear miss_teeth_torque_circulation_2000rpm_20Nm.csv 97 19.8s
+gear miss_teeth_torque_circulation_3000rpm_10Nm.csv 165 20.1s
+gear miss_teeth_torque_circulation_3000rpm_20Nm.csv 151 20.5s
+gear teeth_break_H_speed_circulation_10Nm-2000rpm.csv 80 19.2s
+gear teeth_break_H_speed_circulation_10Nm-3000rpm.csv 122 19.9s
+gear teeth_break_H_speed_circulation_20Nm-2000rpm.csv 80 19.9s
+gear teeth_break_H_speed_circulation_20Nm-3000rpm.csv 123 19.9s
+gear teeth_break_H_torque_circulation_2000rpm_10Nm.csv 104 20.1s
+gear teeth_break_H_torque_circulation_2000rpm_20Nm.csv 98 20.1s
+gear teeth_break_M_speed_circulation_10Nm-1000rpm.csv 38 18.5s
+gear teeth_break_H_torque_circulation_3000rpm_20Nm.csv 149 20.7s
+gear teeth_break_M_speed_circulation_10Nm-2000rpm.csv 80 19.4s
+gear teeth_break_H_torque_circulation_3000rpm_10Nm.csv 269 23.6s
+gear teeth_break_M_speed_circulation_20Nm-1000rpm.csv 36 18.3s
+gear teeth_break_M_speed_circulation_10Nm-3000rpm.csv 123 19.8s
+gear teeth_break_M_speed_circulation_20Nm-2000rpm.csv 78 19.8s
+gear teeth_break_M_speed_circulation_20Nm-3000rpm.csv 116 20.1s
+gear teeth_break_M_torque_circulation_1000rpm_20Nm.csv 47 19.1s
+gear teeth_break_M_torque_circulation_1000rpm_10Nm.csv 87 20.5s
+gear teeth_break_M_torque_circulation_2000rpm_10Nm.csv 104 20.1s
+gear teeth_break_M_torque_circulation_2000rpm_20Nm.csv 98 19.9s
+gear teeth_break_and_bearing_inner_H_speed_circulation_10Nm-2000rpm.csv 81 17.0s
+gear teeth_break_and_bearing_inner_H_speed_circulation_20Nm-2000rpm.csv 79 17.3s
+gear teeth_break_and_bearing_inner_H_speed_circulation_10Nm-3000rpm.csv 126 17.8s
+gear teeth_break_M_torque_circulation_3000rpm_20Nm.csv 152 20.8s
+gear teeth_break_and_bearing_inner_H_speed_circulation_20Nm-3000rpm.csv 124 18.3s
+gear teeth_break_M_torque_circulation_3000rpm_10Nm.csv 268 22.1s
+gear teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_10Nm.csv 103 17.2s
+gear teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_20Nm.csv 98 17.8s
+gear teeth_break_and_bearing_inner_M_speed_circulation_10Nm-1000rpm.csv 38 16.2s
+gear teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_10Nm.csv 71 17.3s
+gear teeth_break_and_bearing_inner_M_speed_circulation_10Nm-2000rpm.csv 80 16.9s
+gear teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_20Nm.csv 148 17.9s
+gear teeth_break_and_bearing_inner_M_speed_circulation_10Nm-3000rpm.csv 115 17.6s
+gear teeth_break_and_bearing_inner_M_speed_circulation_20Nm-1000rpm.csv 36 16.1s
+gear teeth_break_and_bearing_inner_M_speed_circulation_20Nm-2000rpm.csv 80 17.0s
+gear teeth_break_and_bearing_inner_M_speed_circulation_20Nm-3000rpm.csv 124 17.6s
+gear teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_20Nm.csv 47 17.3s
+gear teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_10Nm.csv 86 17.6s
+gear teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_10Nm.csv 104 17.1s
+gear teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_20Nm.csv 98 18.1s
+gear teeth_break_and_bearing_outer_H_speed_circulation_10Nm-2000rpm.csv 80 16.9s
+gear teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_20Nm.csv 144 18.0s
+gear teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_10Nm.csv 269 19.1s
+gear teeth_break_and_bearing_outer_H_speed_circulation_10Nm-3000rpm.csv 125 17.7s
+gear teeth_break_and_bearing_outer_H_speed_circulation_20Nm-2000rpm.csv 80 17.1s
+gear teeth_break_and_bearing_outer_H_speed_circulation_20Nm-3000rpm.csv 125 17.8s
+gear teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_10Nm.csv 105 17.1s
+gear teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_20Nm.csv 97 17.8s
+gear teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_10Nm.csv 167 18.2s
+gear teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_20Nm.csv 149 18.2s
+gear teeth_break_and_bearing_outer_M_speed_circulation_10Nm-1000rpm.csv 38 16.1s
+gear teeth_break_and_bearing_outer_M_speed_circulation_10Nm-2000rpm.csv 82 16.8s
+gear teeth_break_and_bearing_outer_M_speed_circulation_20Nm-1000rpm.csv 36 16.4s
+gear teeth_break_and_bearing_outer_M_speed_circulation_10Nm-3000rpm.csv 128 17.7s
+gear teeth_break_and_bearing_outer_M_speed_circulation_20Nm-2000rpm.csv 80 17.1s
+gear teeth_break_and_bearing_outer_M_speed_circulation_20Nm-3000rpm.csv 125 17.8s
+gear teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_10Nm.csv 51 16.5s
+gear teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_20Nm.csv 47 17.2s
+gear teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_10Nm.csv 103 17.1s
+gear teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_20Nm.csv 98 17.7s
+gear teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_10Nm.csv 269 19.1s
+gear teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_20Nm.csv 154 18.0s
+gear teeth_crack_H_speed_circulation_10Nm-2000rpm.csv 82 19.1s
+gear teeth_crack_H_speed_circulation_10Nm-3000rpm.csv 124 19.9s
+gear teeth_crack_H_speed_circulation_20Nm-2000rpm.csv 79 19.7s
+gear teeth_crack_H_speed_circulation_20Nm-3000rpm.csv 126 20.0s
+gear teeth_crack_H_torque_circulation_2000rpm_20Nm.csv 173 18.5s
+gear teeth_crack_H_torque_circulation_2000rpm_10Nm.csv 105 19.9s
+gear teeth_crack_H_torque_circulation_3000rpm_10Nm.csv 149 19.9s
+gear teeth_crack_M_speed_circulation_10Nm-1000rpm.csv 38 18.3s
+gear teeth_crack_H_torque_circulation_3000rpm_20Nm.csv 150 20.2s
+gear teeth_crack_M_speed_circulation_10Nm-2000rpm.csv 81 18.9s
+gear teeth_crack_M_speed_circulation_20Nm-1000rpm.csv 36 18.5s
+gear teeth_crack_M_speed_circulation_10Nm-3000rpm.csv 126 19.9s
+gear teeth_crack_M_speed_circulation_20Nm-2000rpm.csv 78 19.6s
+gear teeth_crack_M_speed_circulation_20Nm-3000rpm.csv 123 19.9s
+gear teeth_crack_M_torque_circulation_1000rpm_10Nm.csv 47 19.5s
+gear teeth_crack_M_torque_circulation_1000rpm_20Nm.csv 47 19.3s
+gear teeth_crack_M_torque_circulation_2000rpm_20Nm.csv 97 20.1s
+gear teeth_crack_M_torque_circulation_2000rpm_10Nm.csv 104 20.2s
+gear teeth_crack_M_torque_circulation_3000rpm_10Nm.csv 164 20.6s
+gear teeth_crack_M_torque_circulation_3000rpm_20Nm.csv 149 20.1s
+{
+ "gearM_1000_features_bit_equal": true,
+ "gearM_2000_features_bit_equal": true,
+ "gearM_3000_features_bit_equal": true,
+ "gearM_pool_rows_mapped": "7933/7933",
+ "gearH_rows": "7668 vs stored 7668",
+ "gearH_meta_equal": true,
+ "gearH_features_bit_equal": false,
+ "gearH_features_max_rel_diff": 2.6829312017842854e-11,
+ "gearH_1000rpm_windows_produced": 0
+}
+{
+ "gearM_1000_features_bit_equal": true,
+ "gearM_2000_features_bit_equal": true,
+ "gearM_3000_features_bit_equal": true,
+ "gearM_pool_rows_mapped": "7933/7933",
+ "gearH_rows": "7668 vs stored 7668",
+ "gearH_meta_equal": true,
+ "gearH_features_bit_equal": false,
+ "gearH_features_max_rel_diff": 2.6829312017842854e-11,
+ "gearH_1000rpm_windows_produced": 0,
+ "seconds": 519.9
+}
