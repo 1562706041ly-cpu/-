@@ -121,7 +121,10 @@ def grads(loss, params):
     g = torch.autograd.grad(loss, params, retain_graph=True, allow_unused=True)
     return [torch.zeros_like(p) if x is None else x for x, p in zip(g, params)]
 
-def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, log=print, ckpt=False, progress=None):
+CKPT_MIN_LEN = 700          # activation checkpointing only for long spectra (L = 769, 1025); off for L = 513, 586
+MAX_EXTRA_ATTEMPTS = 500    # AMP: skipped (non-finite gradient) updates are retried; at most this many extra attempts
+
+def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, log=print, ckpt=None, progress=None, amp=True):
     t0 = time.time()
     u = NC.unit_rec(Z, unit); f = NC.f0_rec(Z, unit, seed)
     X = SPEC[u['task']]
@@ -130,22 +133,38 @@ def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, l
     sd[sd == 0] = 1
     Xall = ((allx - mu) / sd).to(dev); Xe_n = ((Xe - mu) / sd).to(dev); del allx
     ns = len(u['pos_s']); hand_a = u['hand_a'].astype(np.float64)
+    use_amp = bool(amp) and dev.type == 'cuda'
+    if ckpt is None: ckpt = X.shape[-1] >= CKPT_MIN_LEN
     torch.manual_seed(seed)
-    enc, head = Encoder(X.shape[1]).to(dev), Head().to(dev); enc.ckpt = ckpt
+    enc, head = Encoder(X.shape[1]).to(dev), Head().to(dev); enc.ckpt = bool(ckpt)
     params = [p for p in enc.parameters()]
     opt = torch.optim.Adam(list(enc.parameters()) + list(head.parameters()), LR, weight_decay=WD)
+    try: scaler = torch.amp.GradScaler('cuda', enabled=use_amp)
+    except (AttributeError, TypeError): scaler = torch.cuda.amp.GradScaler(enabled=use_amp)   # older torch
     gen = torch.Generator(device=dev); gen.manual_seed(seed)
 
-    def losses(ix, g_aug):
+    def losses(ix, g_aug, half):
+        """encoder forward in fp16 autocast if half; projection head and both losses always in fp32."""
         ids = ix; grp = smp.grp[ix]
         xb = Xall[torch.as_tensor(ix, device=dev)]
-        h1, h2 = enc(augment(xb, g_aug)), enc(augment(xb, g_aug))
+        x1, x2 = augment(xb, g_aug), augment(xb, g_aug)
+        with torch.autocast('cuda', dtype=torch.float16, enabled=half):
+            h1, h2 = enc(x1), enc(x2)
+        h1, h2 = h1.float(), h2.float()
         lc = l_con(head(h1), head(h2), ids, grp)
         sel, P, M, nv = teacher(ids, grp, hand_a, ns)
         lp = l_phys(h1, sel, P, M, dev)
         return lc, lp, nv, len(np.unique(ids)) / len(ids), (0 if sel is None else len(sel))
 
-    # ---- lambda calibration (independent rng streams, state restored)
+    def ugrads(loss):
+        """unscaled gradients w.r.t. encoder parameters (scaled for fp16 backward, then divided by the scale)."""
+        if not use_amp: return grads(loss, params)
+        sc = scaler.get_scale()
+        return [g / sc for g in grads(loss * sc, params)]
+
+    def finite(gs): return all(torch.isfinite(g).all().item() for g in gs)
+
+    # ---- lambda calibration: full FP32 (no autocast), independent rng streams, state restored
     cal = dict(lam_raw=None, lam=0.0, n_valid=0)
     smp = Sampler(u, f, np.random.default_rng([4042, ui, seed]))
     sd_enc, sd_head = {k: v.clone() for k, v in enc.state_dict().items()}, {k: v.clone() for k, v in head.state_dict().items()}
@@ -153,51 +172,63 @@ def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, l
         gc = torch.Generator(device=dev); gc.manual_seed(10_000 + seed)
         ratios = []
         for _ in range(CAL_BATCHES):
-            lc, lp, *_ = losses(smp.draw(), gc)
+            lc, lp, *_ = losses(smp.draw(), gc, False)
             if lp is None: continue
-            a, b, _ = gnorm_cos(grads(lc, params), grads(lp, params))
-            if b > 0: ratios.append(a / b)
+            a_, b_, _ = gnorm_cos(grads(lc, params), grads(lp, params))
+            if b_ > 0: ratios.append(a_ / b_)
     enc.load_state_dict(sd_enc); head.load_state_dict(sd_head); opt.zero_grad(set_to_none=True)
     if ratios:
         raw = float(np.median(ratios)); cal = dict(lam_raw=raw, lam=float(min(max(raw, LAM_MIN), LAM_MAX)), n_valid=len(ratios))
     lam = cal['lam'] if arm == 'C' else 0.0
 
-    # ---- training
+    # ---- training: `steps` effective parameter updates (AMP-skipped updates are retried and counted)
     smp = Sampler(u, f, np.random.default_rng([4041, ui, seed]))
     curve, diag = [], []
-    nz_phys, uniq = 0, []
-    for step in range(1, steps + 1):
+    nz_phys, uniq, skipped, attempts, step = 0, [], 0, 0, 0
+    while step < steps:
+        attempts += 1
+        if attempts > steps + MAX_EXTRA_ATTEMPTS: raise RuntimeError(f'too many skipped AMP updates ({skipped})')
         enc.train(); head.train()
         ix = smp.draw()
-        lc, lp, nv, ufrac, nsel = losses(ix, gen)
+        lc, lp, nv, ufrac, nsel = losses(ix, gen, use_amp)
+        loss = lc + (lam * lp if (lam > 0 and lp is not None) else 0.0)
+        if not torch.isfinite(loss): raise RuntimeError(f'non-finite loss at update {step + 1}')
+        nxt = step + 1; drec = None
+        if nxt % DIAG_EVERY == 0 or nxt == 1:
+            gl = ugrads(lc)
+            if lp is not None:
+                gp = ugrads(lp)
+                a_, b_, c_ = gnorm_cos(gl, gp) if finite(gl) and finite(gp) else (None, None, None)
+            else:
+                a_, b_, c_ = (gnorm_cos(gl, gl)[0] if finite(gl) else None), None, None
+            drec = dict(step=nxt, attempt=attempts, g_con=a_, g_phys=b_, cos=c_,
+                        R_grad=(lam * b_ / a_ if (b_ is not None and a_) else None),
+                        l_con=float(lc), l_phys=None if lp is None else float(lp), n_anchor_valid=nv, n_rej_unique=nsel,
+                        uniq_frac=ufrac, scale=float(scaler.get_scale()) if use_amp else None)
+        opt.zero_grad(set_to_none=True)
+        sc0 = scaler.get_scale() if use_amp else None
+        scaler.scale(loss).backward(); scaler.step(opt); scaler.update()
+        if use_amp and scaler.get_scale() < sc0:          # optimizer step skipped (inf / nan gradient)
+            skipped += 1; continue
+        step = nxt
         uniq.append(ufrac)
         if lp is not None and lp.item() > 0: nz_phys += 1
-        loss = lc + (lam * lp if (lam > 0 and lp is not None) else 0.0)
-        if step % DIAG_EVERY == 0 or step == 1:
-            gl = grads(lc, params)
-            if lp is not None:
-                gp = grads(lp, params); a, b, c = gnorm_cos(gl, gp)
-            else:
-                a, b, c = gnorm_cos(gl, gl)[0], None, None
-            diag.append(dict(step=step, g_con=a, g_phys=b, cos=c, R_grad=(lam * b / a if (b is not None and a > 0) else None),
-                             l_con=float(lc), l_phys=None if lp is None else float(lp), n_anchor_valid=nv, n_rej_unique=nsel,
-                             uniq_frac=ufrac))
-        opt.zero_grad(set_to_none=True); loss.backward(); opt.step()
+        if drec is not None: diag.append(drec)
         if progress and (step % progress == 0 or step == 1):
             el = time.time() - t0
             mem = f', GPU mem {torch.cuda.max_memory_allocated(dev) / 2 ** 20:.0f} MB' if dev.type == 'cuda' else ''
-            log(f'  {unit} s{seed} {arm}: step {step}/{steps}, {el:.0f} s{mem}', final=False)
+            log(f'  {unit} s{seed} {arm}: step {step}/{steps}, {el:.0f} s{mem}, skipped {skipped}', final=False)
         if step % 100 == 0:
             curve.append(dict(step=step, l_con=float(lc), l_phys=None if lp is None else float(lp)))
-        if not torch.isfinite(loss): raise RuntimeError(f'non-finite loss at step {step}')
-    # ---- embed + evaluate
+    # ---- embed (FP32, no autocast) + evaluate (float64, unchanged)
     enc.eval()
     with torch.no_grad():
         emb = lambda T: torch.cat([enc(T[i:i + 512]) for i in range(0, len(T), 512)]).cpu().numpy().astype(np.float64)
         Hall, He = emb(Xall), emb(Xe_n)
     Hs, Ha = Hall[:ns], Hall[ns:]
     ev, final = NC.full_eval(Hs, Ha, He, u, f, [3031, ui, seed])
-    rec = dict(unit=unit, seed=seed, arm=arm, steps=steps, device=str(dev), lam_cal=cal, lam_used=lam, eval=ev,
+    rec = dict(unit=unit, seed=seed, arm=arm, steps=steps, attempts=attempts, amp_skipped=skipped, amp=use_amp,
+               ckpt=bool(ckpt), device=str(dev), lam_cal=cal, lam_used=lam, eval=ev,
                phys_nonzero_steps=nz_phys, uniq_frac_mean=float(np.mean(uniq)), balanced_batches=bool(smp.balanced),
                n_groups=len(smp.groups), curve=curve, diag=diag, seconds=round(time.time() - t0, 1),
                max_mem_mb=(round(torch.cuda.max_memory_allocated(dev) / 2 ** 20) if dev.type == 'cuda' else None))
@@ -207,7 +238,8 @@ def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, l
                             He=He.astype(np.float16), final=final.astype(np.int16))
         tmp = f'{out_dir}/{unit}_s{seed}_{arm}.json.tmp'
         json.dump(rec, open(tmp, 'w'), default=float); os.replace(tmp, f'{out_dir}/{unit}_s{seed}_{arm}.json')
-    log(f'[done] {unit} s{seed} {arm}: {rec["seconds"]} s, lambda {lam:.3g}, max GPU mem {rec["max_mem_mb"]} MB')
+    log(f'[done] {unit} s{seed} {arm}: {rec["seconds"]} s, lambda {lam:.3g}, max GPU mem {rec["max_mem_mb"]} MB, '
+        f'AMP {use_amp}, ckpt {bool(ckpt)}, skipped updates {skipped}')
     return rec
 
 def main():
@@ -215,7 +247,7 @@ def main():
     ap.add_argument('--root', default=r'D:\ab\n1'); ap.add_argument('--device', default='cuda')
     ap.add_argument('--only', default=None, help='comma list unit:seed:arm (e.g. timing jobs)')
     ap.add_argument('--threads', type=int, default=4)
-    ap.add_argument('--ckpt', type=int, default=1, help='activation checkpointing (1 = on; identical math, less GPU memory)')
+    ap.add_argument('--amp', type=int, default=1, help='1 = mixed precision (register-n1 section 13)')
     ap.add_argument('--bench', type=int, default=0, help='>0: speed test only, this many steps on one unit per dataset; nothing saved')
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
@@ -225,12 +257,25 @@ def main():
     Z, units = NC.load_units(os.path.join(D, 'units_n1.npz'))
     SPEC = {t: np.load(os.path.join(D, f'spec_{t}_f16.npy'), mmap_mode='r') for t in TASKS}
     if a.bench:
-        for u in ('h40to20_T0', '100to50_C1_folda', '100to75_C1_folda', '2000to1000_R0', 'g3000to1000_G0'):
+        # FP32 reference speeds measured on the user's RTX 2060 (bench 2026-12-28, checkpointing on, steady s/step)
+        REF = {'g3000to1000_G0': 0.462, '100to50_C1_folda': 0.241}
+        for u in ('g3000to1000_G0', '100to50_C1_folda'):
             if dev.type == 'cuda': torch.cuda.reset_peak_memory_stats(dev)
-            r = run_job(u, units.index(u), 0, 'C', Z, SPEC, dev, None, None, steps=a.bench, ckpt=bool(a.ckpt), progress=50,
-                        log=lambda m, final=True: print(m, flush=True))
-            print(f'[bench] {u}: {r["seconds"] / a.bench:.3f} s/step incl. calibration -> 3000 steps about {r["seconds"] / a.bench * 3000 / 60:.1f} min, '
-                  f'max GPU mem {r["max_mem_mb"]} MB', flush=True)
+            ts = {}
+            def lg(m, final=True):
+                print(m, flush=True)
+                if 'step 1/' in m: ts[1] = time.time()
+                if f'step {a.bench}/' in m: ts[a.bench] = time.time()
+            r = run_job(u, units.index(u), 0, 'C', Z, SPEC, dev, None, None, steps=a.bench, progress=50, log=lg, amp=bool(a.amp))
+            sps = (ts[a.bench] - ts[1]) / (a.bench - 1)
+            print(f'[bench] {u}: {sps:.3f} s/step steady (FP32 ref {REF[u]}), speed-up x{REF[u] / sps:.2f}, '
+                  f'max GPU mem {r["max_mem_mb"]} MB, AMP {r["amp"]}, ckpt {r["ckpt"]}, skipped {r["amp_skipped"]}, '
+                  f'losses finite {all(np.isfinite(d["l_con"]) for d in r["diag"])}', flush=True)
+        # consistency: checkpointing on vs off, same AMP setting, 50 steps (GPU kernels are not bit-deterministic)
+        u = '100to50_C1_folda'
+        R2 = [run_job(u, units.index(u), 0, 'C', Z, SPEC, dev, None, None, steps=50, ckpt=c, log=lambda m, final=True: None, amp=bool(a.amp)) for c in (True, False)]
+        d = [abs(x['l_con'] - y['l_con']) / abs(x['l_con']) for x, y in zip(R2[0]['diag'], R2[1]['diag'])]
+        print(f'[check] ckpt on vs off, 50 steps: max relative l_con difference {max(d):.2e}, lambda {R2[0]["lam_used"]:.4g} vs {R2[1]["lam_used"]:.4g}', flush=True)
         return
     jobs = [(u, s, arm) for u in units for s in (0, 1, 2) for arm in ('B', 'C')]
     if a.only:
@@ -241,7 +286,7 @@ def main():
     t0 = time.time()
     for k, (u, s, arm) in enumerate(todo, 1):
         if dev.type == 'cuda': torch.cuda.reset_peak_memory_stats(dev)
-        run_job(u, units.index(u), s, arm, Z, SPEC, dev, R, FD, ckpt=bool(a.ckpt), progress=500,
+        run_job(u, units.index(u), s, arm, Z, SPEC, dev, R, FD, progress=500, amp=bool(a.amp),
                 log=lambda m, final=True: print(f'{k}/{len(todo)} {m}  (elapsed {(time.time() - t0) / 60:.1f} min)', flush=True))
     print('all done', flush=True)
 
