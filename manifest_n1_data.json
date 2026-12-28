@@ -1,0 +1,58 @@
+{
+ "spec_100to50_f16.npy": {
+  "sha256": "bfe18c133ce21e92b6a76aa20df025a22b8ff451ec1f857f3fcdc6161552d600",
+  "bytes": 42025088,
+  "parts": [
+   "spec_100to50_f16.npy.part00"
+  ]
+ },
+ "spec_100to75_f16.npy": {
+  "sha256": "1fc8b3cb1e2f0f5436cb16aff1cd55aa4afc51a4fd3c2b49a8f7dacb9d833432",
+  "bytes": 62996608,
+  "parts": [
+   "spec_100to75_f16.npy.part00",
+   "spec_100to75_f16.npy.part01"
+  ]
+ },
+ "spec_gearm_f16.npy": {
+  "sha256": "8deab87e2944c02f25ba120e80d19f1f946bcaeec9fccac80752278489bcca7a",
+  "bytes": 195151928,
+  "parts": [
+   "spec_gearm_f16.npy.part00",
+   "spec_gearm_f16.npy.part01",
+   "spec_gearm_f16.npy.part02",
+   "spec_gearm_f16.npy.part03",
+   "spec_gearm_f16.npy.part04"
+  ]
+ },
+ "spec_h40to20_f16.npy": {
+  "sha256": "9a40c099a77d1940fd26dfd9b4dfb86eea972100833aba201eaf7ed80b59e460",
+  "bytes": 16678784,
+  "parts": [
+   "spec_h40to20_f16.npy.part00"
+  ]
+ },
+ "spec_h40to70_f16.npy": {
+  "sha256": "f18cbfe07b03a11bad27e8c956d100a3486198b7ac4aadca9dc44d53620e65a9",
+  "bytes": 19052160,
+  "parts": [
+   "spec_h40to70_f16.npy.part00"
+  ]
+ },
+ "spec_motor_f16.npy": {
+  "sha256": "60746f4bfd29be8a293ad4400e0e24a325972f0a6ca5672483a8b7d0daa33210",
+  "bytes": 140576828,
+  "parts": [
+   "spec_motor_f16.npy.part00",
+   "spec_motor_f16.npy.part01",
+   "spec_motor_f16.npy.part02"
+  ]
+ },
+ "units_n1.npz": {
+  "sha256": "e4639b925357389cb4eb3532bd8cd4d51f3408ce551fda75ca6cb516dd486d60",
+  "bytes": 27714562,
+  "parts": [
+   "units_n1.npz.part00"
+  ]
+ }
+}
