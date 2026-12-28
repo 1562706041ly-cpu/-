@@ -4,6 +4,7 @@ The F0 decision is read from units_n1.npz (precomputed in the sandbox) and never
 import argparse, json, os, sys, time, math
 import numpy as np
 import torch, torch.nn as nn, torch.nn.functional as F
+from torch.utils.checkpoint import checkpoint
 from scipy.stats import rankdata
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,9 +34,12 @@ class Encoder(nn.Module):
         s.stem = nn.Sequential(nn.Conv1d(cin, 32, 7, padding=3), nn.GroupNorm(8, 32), nn.GELU())
         s.b1, s.b2, s.b3 = MSBlock(32, 64), MSBlock(64, 128), MSBlock(128, 128)
         s.pool, s.drop, s.fc = nn.AdaptiveAvgPool1d(8), nn.Dropout(DROP), nn.Linear(1024, 128)
+        s.ckpt = False          # activation checkpointing: same math, recomputes block activations in backward (saves memory)
+    def _b(s, blk, x):
+        return checkpoint(blk, x, use_reentrant=False) if (s.ckpt and s.training and torch.is_grad_enabled()) else blk(x)
     def forward(s, x):
-        x = F.avg_pool1d(s.b1(s.stem(x)), 2)
-        x = s.b3(F.avg_pool1d(s.b2(x), 2))
+        x = F.avg_pool1d(s._b(s.b1, s._b(s.stem, x)), 2)
+        x = s._b(s.b3, F.avg_pool1d(s._b(s.b2, x), 2))
         return F.normalize(s.fc(s.drop(s.pool(x).flatten(1))), dim=1)
 
 class Head(nn.Module):
@@ -117,7 +121,7 @@ def grads(loss, params):
     g = torch.autograd.grad(loss, params, retain_graph=True, allow_unused=True)
     return [torch.zeros_like(p) if x is None else x for x, p in zip(g, params)]
 
-def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, log=print):
+def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, log=print, ckpt=False, progress=None):
     t0 = time.time()
     u = NC.unit_rec(Z, unit); f = NC.f0_rec(Z, unit, seed)
     X = SPEC[u['task']]
@@ -127,7 +131,7 @@ def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, l
     Xall = ((allx - mu) / sd).to(dev); Xe_n = ((Xe - mu) / sd).to(dev); del allx
     ns = len(u['pos_s']); hand_a = u['hand_a'].astype(np.float64)
     torch.manual_seed(seed)
-    enc, head = Encoder(X.shape[1]).to(dev), Head().to(dev)
+    enc, head = Encoder(X.shape[1]).to(dev), Head().to(dev); enc.ckpt = ckpt
     params = [p for p in enc.parameters()]
     opt = torch.optim.Adam(list(enc.parameters()) + list(head.parameters()), LR, weight_decay=WD)
     gen = torch.Generator(device=dev); gen.manual_seed(seed)
@@ -179,6 +183,10 @@ def run_job(unit, ui, seed, arm, Z, SPEC, dev, out_dir, feat_dir, steps=STEPS, l
                              l_con=float(lc), l_phys=None if lp is None else float(lp), n_anchor_valid=nv, n_rej_unique=nsel,
                              uniq_frac=ufrac))
         opt.zero_grad(set_to_none=True); loss.backward(); opt.step()
+        if progress and (step % progress == 0 or step == 1):
+            el = time.time() - t0
+            mem = f', GPU mem {torch.cuda.max_memory_allocated(dev) / 2 ** 20:.0f} MB' if dev.type == 'cuda' else ''
+            log(f'  {unit} s{seed} {arm}: step {step}/{steps}, {el:.0f} s{mem}', final=False)
         if step % 100 == 0:
             curve.append(dict(step=step, l_con=float(lc), l_phys=None if lp is None else float(lp)))
         if not torch.isfinite(loss): raise RuntimeError(f'non-finite loss at step {step}')
@@ -207,6 +215,8 @@ def main():
     ap.add_argument('--root', default=r'D:\ab\n1'); ap.add_argument('--device', default='cuda')
     ap.add_argument('--only', default=None, help='comma list unit:seed:arm (e.g. timing jobs)')
     ap.add_argument('--threads', type=int, default=4)
+    ap.add_argument('--ckpt', type=int, default=1, help='activation checkpointing (1 = on; identical math, less GPU memory)')
+    ap.add_argument('--bench', type=int, default=0, help='>0: speed test only, this many steps on one unit per dataset; nothing saved')
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
     dev = torch.device(a.device if (a.device != 'cuda' or torch.cuda.is_available()) else 'cpu')
@@ -214,6 +224,14 @@ def main():
     D = os.path.join(a.root, 'data'); R = os.path.join(a.root, 'runs'); FD = os.path.join(a.root, 'features')
     Z, units = NC.load_units(os.path.join(D, 'units_n1.npz'))
     SPEC = {t: np.load(os.path.join(D, f'spec_{t}_f16.npy'), mmap_mode='r') for t in TASKS}
+    if a.bench:
+        for u in ('h40to20_T0', '100to50_C1_folda', '100to75_C1_folda', '2000to1000_R0', 'g3000to1000_G0'):
+            if dev.type == 'cuda': torch.cuda.reset_peak_memory_stats(dev)
+            r = run_job(u, units.index(u), 0, 'C', Z, SPEC, dev, None, None, steps=a.bench, ckpt=bool(a.ckpt), progress=50,
+                        log=lambda m, final=True: print(m, flush=True))
+            print(f'[bench] {u}: {r["seconds"] / a.bench:.3f} s/step incl. calibration -> 3000 steps about {r["seconds"] / a.bench * 3000 / 60:.1f} min, '
+                  f'max GPU mem {r["max_mem_mb"]} MB', flush=True)
+        return
     jobs = [(u, s, arm) for u in units for s in (0, 1, 2) for arm in ('B', 'C')]
     if a.only:
         want = [tuple(x.split(':')) for x in a.only.split(',')]
@@ -222,8 +240,9 @@ def main():
     print(f'device {dev}; jobs {len(jobs)}, to do {len(todo)}', flush=True)
     t0 = time.time()
     for k, (u, s, arm) in enumerate(todo, 1):
-        run_job(u, units.index(u), s, arm, Z, SPEC, dev, R, FD,
-                log=lambda m: print(f'{k}/{len(todo)} {m}  (elapsed {(time.time() - t0) / 60:.1f} min)', flush=True))
+        if dev.type == 'cuda': torch.cuda.reset_peak_memory_stats(dev)
+        run_job(u, units.index(u), s, arm, Z, SPEC, dev, R, FD, ckpt=bool(a.ckpt), progress=500,
+                log=lambda m, final=True: print(f'{k}/{len(todo)} {m}  (elapsed {(time.time() - t0) / 60:.1f} min)', flush=True))
     print('all done', flush=True)
 
 if __name__ == '__main__':
