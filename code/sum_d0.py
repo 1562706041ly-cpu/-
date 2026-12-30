@@ -31,7 +31,7 @@ for g, us in G.items():
     for m in M:
         L.append(f'| {m} | ' + ' | '.join(f'{np.nanmean(um(us, sp, m)):.3f}' for sp in ('hand', 'OE', 'CNN')) + f' | {f(boot(paired(us, "CNN", "hand", m)))} | {len(paired(us, "CNN", "hand", m))} |')
     rs = [r for r in ev if r['unit'] in us]
-    L += ['', f'- 分歧（无标签）：最近已知类不同的簇 {sum(dist[(r["unit"], r["seed"])]["disagree_nearest"] for r in rs)}，未知排序不同的簇 {sum(dist[(r["unit"], r["seed"])]["disagree_rank"] for r in rs)}；'
+    L += ['', f'- 分歧（无标签）：最近已知类不同的簇 {sum(dist[(r["unit"], r["seed"])]["disagree_nearest"] for r in rs)}，未知排序集合差异 {sum(dist[(r["unit"], r["seed"])]["disagree_rank"] for r in rs)}，两者并集（去重）{sum(dist[(r["unit"], r["seed"])]["disagree_union"] for r in rs)}；'
           f'互补（事后）：CNN 对人工错 {sum(r["complement"]["cnn_right_hand_wrong"] for r in rs)}，人工对 CNN 错 {sum(r["complement"]["hand_right_cnn_wrong"] for r in rs)}', '']
 # per known class
 L += ['## 按已知类的身份准确率（人工 / CNN）', '']
@@ -55,7 +55,7 @@ for g in ('pump', 'motor', 'gearM', 'HUST'):
     part = [m for m in d if d[m][0] >= 0.02 and d[m][1] > 0]
     harm = d['identity_acc'][0] <= -0.05
     ceil = [m for m in ('identity_acc', 'match_auroc', 'unk_auroc') if np.nanmean(um(us, 'hand', m)) >= 0.99 and np.nanmean(um(us, 'CNN', m)) >= 0.99]
-    nd = sum(dist[(r['unit'], r['seed'])]['disagree_nearest'] + dist[(r['unit'], r['seed'])]['disagree_rank'] for r in rs)
+    nd = sum(dist[(r['unit'], r['seed'])]['disagree_union'] for r in rs)       # distinct clusters (union), registered
     L.append(f'- {g}: 规则 2 有增量的指标 {part or "无"}；规则 3 破坏身份（Δ ≤ −0.05）{harm}（Δ {d["identity_acc"][0]:+.3f}）；'
              f'规则 4 天花板 {ceil or "无"}；规则 5 分歧簇 {nd}（< 20 → 检验效力不足）{nd < 20}')
 open(sys.argv[3], 'w', encoding='utf-8').write('\n'.join(L) + '\n'); print('summary lines', len(L))

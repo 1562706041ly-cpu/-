@@ -9,6 +9,20 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ab_frozen as AF, n1_common as NC
 
+LABEL_KEYS = ('|ya', '|ye')
+
+def load_units_d0(path, with_target_labels):
+    """Reads only the keys needed. Without target labels the '|ya' / '|ye' arrays are never read from the file."""
+    with np.load(path) as zz:
+        keys = [k for k in zz.files if with_target_labels or not k.endswith(LABEL_KEYS)]
+        z = {k: zz[k] for k in keys}
+    return z, [str(u) for u in z['units']]
+
+def unit_rec_nolab(z, unit):
+    g = lambda k: z[f'{unit}|{k}']
+    return dict(task=str(g('task')), pos_s=g('pos_s'), pos_a=g('pos_a'), pos_e=g('pos_e'), ys=g('ys'), lab=g('lab'),
+                known=[int(c) for c in g('known')], hand_a=g('hand_a'))
+
 TASKS = ('100to50', '100to75', 'motor', 'gearm', 'h40to20', 'h40to70')
 SPACES = ('hand', 'OE', 'CNN')
 
@@ -35,7 +49,8 @@ def spaces_of(a, unit, seed, u, ud, SPEC):
     return out, V
 
 def dist_job(a, unit, seed, Z, UD, SPEC):
-    u = NC.unit_rec(Z, unit); f = NC.f0_rec(Z, unit, seed)
+    assert not any(k.endswith(LABEL_KEYS) for k in Z), 'target labels present in the label-free stage'
+    u = unit_rec_nolab(Z, unit); f = NC.f0_rec(Z, unit, seed)
     lab = u['lab']; ys_lab = UD[f'{unit}|ys_lab']; known = u['known']
     assert np.array_equal(ys_lab, u['ys'][lab])
     S = {'hand': (UD[f'{unit}|hand_slab'].astype(np.float64), u['hand_a'].astype(np.float64))}
@@ -52,8 +67,10 @@ def dist_job(a, unit, seed, Z, UD, SPEC):
         rec['spaces'][sp] = dict(E=E.tolist(), nearest=[int(known[i]) for i in nearest], unk_score=score.tolist(),
                                  unk_top=sorted(int(q) for q in top))
     h, c = rec['spaces']['hand'], rec['spaces']['CNN']
-    rec['disagree_nearest'] = int(sum(x != y for x, y in zip(h['nearest'], c['nearest'])))
-    rec['disagree_rank'] = len(set(h['unk_top']) ^ set(c['unk_top'])) // 2
+    dn = {q for q in range(AF.K) if h['nearest'][q] != c['nearest'][q]}
+    dr = set(h['unk_top']) ^ set(c['unk_top'])
+    rec['disagree_nearest'] = len(dn); rec['disagree_rank'] = len(dr) // 2
+    rec['disagree_clusters'] = sorted(dn | dr); rec['disagree_union'] = len(dn | dr)
     return rec, S
 
 def auroc(s, t):
@@ -98,12 +115,12 @@ def main():
     ap.add_argument('--emb_dir', required=True); ap.add_argument('--emb_name', default='{unit}_s{seed}_C.npz')
     ap.add_argument('--keys', default='Hs,Ha,He'); ap.add_argument('--out', required=True)
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
-    Z, units = NC.load_units(os.path.join(a.data, 'units_n1.npz'))
+    Z, units = load_units_d0(os.path.join(a.data, 'units_n1.npz'), with_target_labels=False)
     jobs = [(u, s) for u in units for s in (0, 1, 2)]
     if a.stage == 'manifest':
         man = {}
         for u, s in jobs:
-            p = emb_path(a, u, s); ur = NC.unit_rec(Z, u); load_cnn(a, u, s, ur)
+            p = emb_path(a, u, s); ur = unit_rec_nolab(Z, u); load_cnn(a, u, s, ur)
             man[os.path.basename(p)] = sha(p)
         json.dump(dict(n=len(man), emb_name=a.emb_name, keys=a.keys, sha256=man), open(os.path.join(a.out, 'manifest_d0_cnn.json'), 'w'), indent=1)
         print('manifest:', len(man), 'embedding files OK ->', os.path.join(a.out, 'manifest_d0_cnn.json')); return
@@ -118,13 +135,22 @@ def main():
             if k % 12 == 0: print(f'dist {k}/{len(jobs)}, {time.time() - t0:.0f} s', flush=True)
         p = os.path.join(a.out, 'd0_dist.json'); json.dump(R, open(p, 'w'))
         print('stage dist done; sha256', sha(p)); return
+    man = json.load(open(os.path.join(a.out, 'manifest_d0_cnn.json')))
     dist = {(r['unit'], r['seed']): r for r in json.load(open(os.path.join(a.out, 'd0_dist.json')))}
-    t0 = time.time(); E_ = []
-    for k, (u, s) in enumerate(jobs, 1):
+    t0 = time.time(); keep = []
+    for k, (u, s) in enumerate(jobs, 1):              # 1) reproduce stage 1 for all three spaces, still label-free
+        assert sha(emb_path(a, u, s)) == man['sha256'][os.path.basename(emb_path(a, u, s))], 'embedding changed after manifest'
         rec, S = dist_job(a, u, s, Z, UD, SPEC)
-        assert rec['spaces']['CNN']['E'] == dist[(u, s)]['spaces']['CNN']['E'], 'stage-1 distances not reproduced'
-        E_.append(eval_job(dist[(u, s)], S, Z, u, s))
-        if k % 12 == 0: print(f'eval {k}/{len(jobs)}, {time.time() - t0:.0f} s', flush=True)
+        for sp in SPACES:
+            assert rec['spaces'][sp] == dist[(u, s)]['spaces'][sp], f'stage-1 {sp} not reproduced ({u} s{s})'
+        assert rec['disagree_clusters'] == dist[(u, s)]['disagree_clusters']
+        keep.append((u, s, S))
+        if k % 12 == 0: print(f'reproduce {k}/{len(jobs)}, {time.time() - t0:.0f} s', flush=True)
+    print('stage-1 reproduced for hand, OE, CNN in all runs; reading target labels now', flush=True)
+    ZL, _ = load_units_d0(os.path.join(a.data, 'units_n1.npz'), with_target_labels=True)   # 2) labels only from here
+    E_ = []
+    for u, s, S in keep:
+        E_.append(eval_job(dist[(u, s)], S, ZL, u, s))
     json.dump(E_, open(os.path.join(a.out, 'd0_eval.json'), 'w')); print('stage eval done')
 
 if __name__ == '__main__':
