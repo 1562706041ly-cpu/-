@@ -19,7 +19,7 @@ class AuditHelperTests(unittest.TestCase):
     def test_msp_guard_accepts_non_degenerate_probabilities(self):
         p = np.array([[.8, .2], [.7, .3], [.6, .4], [.9, .1]])
         result = assert_msp_non_degenerate(p)
-        self.assertGreater(result["msp_std"], 0)
+        self.assertGreater(result["class1_probability_std"], 0)
 
     def test_msp_guard_accepts_balanced_perfect_predictions(self):
         p = np.array([[.9, .1], [.8, .2], [.1, .9], [.2, .8]])

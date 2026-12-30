@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "code/ab_frozen.py": "ee576e0e62539d33841e5d706873adca2981743b5c82c70d1da494d289c1b2a7",
+    "code/audit_helpers.py": "631f647928a23e0d7dfca2ed8cc289f77bec19eee682fdf156dd943cd406090c",
+    "code/v1_data.py": "b19f6be1cb215ea6379d8e21d44efb6fe55ab831ea459dfae810eec5d3aaa15b",
+    "code/v1_audit_predict.py": "7e1140b6d49343ae17eaacfff561bb3a3dc1299a6dfc8cc743c10a5fca37eb5a",
+    "code/run_v1_audit.py": "ed31ce8756f50ddb0b7ccfdace4832e7c8692f9d56756bc0d32652fad84e5d5e",
+    "tests/test_audit_helpers.py": "36656fe6ce3fede1ef0a11d6865dd79da7dac433d146c3b4258deb21d1034188",
+    "tests/test_v1_audit_predict.py": "c5b8ff97f27b2a351c59bf77160dc1b2fd873d32ef497eb2110bc0e05455ca23",
+    "register_v1_baseline_ablation.md": "f675442ac72ff8e08d8951b9398fadd8ec00f8807071c612687100eb3535aa08",
+    "review_addendum_A2_threshold_recovery.md": "bc91007924be817c3aa13b63abf9fda62ced0e55044de6379f9b233d946fd28c",
+    "review_addendum_baselines_A3.md": "064d6eb5d5ebd2158733d3dfdc676f389df6cbd1e2fe9bc82980faaf6c1e6b41",
+    "v1_audit_manifest.json": "7c914b201b03a54d6ff25b197e00d99aced5ef2ae375b036df4841f5d704bb9a",
+    "v1_audit_smoke.log": "3808919ce9c79a38322e949409e9972fb545d2b293ac73027bcf95b7868f866e"
+  }
+}
