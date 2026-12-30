@@ -1,0 +1,45 @@
+== 齿轮箱M级 (12 units)
+  v1     acc_known 0.690  rec_unknown 0.411  H 0.494  acc_unknown_clu 0.294  nmi 0.519
+  v2     acc_known 0.688  rec_unknown 0.497  H 0.558  acc_unknown_clu 0.343  nmi 0.529
+  ovanet acc_known 0.458  rec_unknown 0.009  H 0.013  acc_unknown_clu 0.025  nmi 0.285  clu_NaN_runs 29/36
+  dcc    acc_known 0.322  rec_unknown 0.292  H 0.089  acc_unknown_clu 0.194  nmi 0.419  clu_NaN_runs 0/36
+    v1 - ovanet H: +0.482 [+0.402, +0.558] 优于 (units 12)
+    v1 - ovanet acc_unknown_clu: +0.369 [+0.340, +0.410] 优于 (units 4)
+    v1 - dcc H: +0.405 [+0.306, +0.500] 优于 (units 12)
+    v1 - dcc acc_unknown_clu: +0.100 [+0.023, +0.174] 优于 (units 12)
+    v2 - ovanet H: +0.545 [+0.480, +0.608] 优于 (units 12)
+    v2 - ovanet acc_unknown_clu: +0.384 [+0.346, +0.422] 优于 (units 4)
+    v2 - dcc H: +0.469 [+0.379, +0.554] 优于 (units 12)
+    v2 - dcc acc_unknown_clu: +0.149 [+0.081, +0.217] 优于 (units 12)
+== 电机 (12 units)
+  v1     acc_known 0.746  rec_unknown 0.822  H 0.771  acc_unknown_clu 0.719  nmi 0.865
+  v2     acc_known 0.639  rec_unknown 0.798  H 0.688  acc_unknown_clu 0.692  nmi 0.872
+  ovanet acc_known 0.559  rec_unknown 0.072  H 0.100  acc_unknown_clu 0.082  nmi 0.378  clu_NaN_runs 12/36
+  dcc    acc_known 0.400  rec_unknown 0.176  H 0.122  acc_unknown_clu 0.140  nmi 0.486  clu_NaN_runs 0/36
+    v1 - ovanet H: +0.672 [+0.587, +0.755] 优于 (units 12)
+    v1 - ovanet acc_unknown_clu: +0.634 [+0.530, +0.753] 优于 (units 10)
+    v1 - dcc H: +0.650 [+0.542, +0.756] 优于 (units 12)
+    v1 - dcc acc_unknown_clu: +0.578 [+0.439, +0.715] 优于 (units 12)
+    v2 - ovanet H: +0.588 [+0.463, +0.709] 优于 (units 12)
+    v2 - ovanet acc_unknown_clu: +0.604 [+0.490, +0.725] 优于 (units 10)
+    v2 - dcc H: +0.566 [+0.433, +0.696] 优于 (units 12)
+    v2 - dcc acc_unknown_clu: +0.551 [+0.402, +0.694] 优于 (units 12)
+== HUST传动 (12 units)
+  v1     acc_known 0.787  rec_unknown 0.776  H 0.722  acc_unknown_clu 0.722  nmi 0.878
+  v2     acc_known 0.795  rec_unknown 0.772  H 0.722  acc_unknown_clu 0.722  nmi 0.880
+  ovanet acc_known 0.531  rec_unknown 0.081  H 0.081  acc_unknown_clu 0.078  nmi 0.216  clu_NaN_runs 14/36
+  dcc    acc_known 0.285  rec_unknown 0.240  H 0.107  acc_unknown_clu 0.177  nmi 0.448  clu_NaN_runs 0/36
+    v1 - ovanet H: +0.641 [+0.464, +0.794] 优于 (units 12)
+    v1 - ovanet acc_unknown_clu: +0.644 [+0.490, +0.782] 优于 (units 12)
+    v1 - dcc H: +0.614 [+0.464, +0.744] 优于 (units 12)
+    v1 - dcc acc_unknown_clu: +0.545 [+0.434, +0.631] 优于 (units 12)
+    v2 - ovanet H: +0.641 [+0.466, +0.796] 优于 (units 12)
+    v2 - ovanet acc_unknown_clu: +0.644 [+0.493, +0.780] 优于 (units 12)
+    v2 - dcc H: +0.615 [+0.465, +0.744] 优于 (units 12)
+    v2 - dcc acc_unknown_clu: +0.545 [+0.435, +0.629] 优于 (units 12)
+  齿轮箱M级 ovanet unknown recall mean 0.009 min 0.000 max 0.156
+  齿轮箱M级 dcc unknown recall mean 0.292 min 0.000 max 1.000
+  电机 ovanet unknown recall mean 0.072 min 0.000 max 0.314
+  电机 dcc unknown recall mean 0.176 min 0.000 max 0.753
+  HUST传动 ovanet unknown recall mean 0.081 min 0.000 max 0.672
+  HUST传动 dcc unknown recall mean 0.240 min 0.000 max 0.725
