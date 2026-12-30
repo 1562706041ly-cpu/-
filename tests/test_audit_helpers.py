@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from audit_helpers import energy_singleton_to_class, l2_normalize, assert_unit_sphere, assert_msp_non_degenerate
+from audit_helpers import energy_singleton_to_class, l2_normalize, assert_unit_sphere, assert_msp_non_degenerate, assert_source_classifier_learned
 
 
 class AuditHelperTests(unittest.TestCase):
@@ -28,6 +28,18 @@ class AuditHelperTests(unittest.TestCase):
     def test_singleton_energy_rejects_bad_shapes(self):
         with self.assertRaises(ValueError):
             energy_singleton_to_class(np.array([1., 2.]), np.empty((0, 2)))
+
+    def test_source_classifier_guard_accepts_separated_classes(self):
+        y = np.array([0, 0, 1, 1])
+        p = np.array([[.9, .1], [.8, .2], [.1, .9], [.2, .8]])
+        result = assert_source_classifier_learned(y, p)
+        self.assertGreater(result["source_balanced_accuracy"], .75)
+
+    def test_source_classifier_guard_rejects_uniform_probabilities(self):
+        y = np.array([0, 0, 1, 1])
+        p = np.full((4, 2), .5)
+        with self.assertRaises(AssertionError):
+            assert_source_classifier_learned(y, p)
 
 
 if __name__ == "__main__":
