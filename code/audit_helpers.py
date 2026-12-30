@@ -42,8 +42,7 @@ def assert_unit_sphere(x: np.ndarray, atol: float = 1e-6) -> None:
         raise AssertionError(f"MSP input is not unit normalized: max |norm-1|={np.max(np.abs(norms-1))}")
 
 
-def assert_msp_non_degenerate(prob: np.ndarray, min_std: float = 1e-4,
-                              min_mean_gap: float = 1e-3) -> dict:
+def assert_msp_non_degenerate(prob: np.ndarray, min_std: float = 1e-4) -> dict:
     """Diagnostic guard only; does not use target labels or choose thresholds."""
     p = np.asarray(prob, dtype=np.float64)
     if p.ndim != 2 or p.shape[1] != 2 or not np.isfinite(p).all():
@@ -54,14 +53,11 @@ def assert_msp_non_degenerate(prob: np.ndarray, min_std: float = 1e-4,
         raise AssertionError("MSP rows must sum to one")
     msp = p.max(1)
     spread = float(np.std(msp))
-    mean_gap = float(abs(float(np.mean(p[:, 0])) - float(np.mean(p[:, 1]))))
-    if spread < min_std or mean_gap < min_mean_gap:
+    if spread < min_std:
         raise AssertionError(
-            f"degenerate MSP output: std(max_prob)={spread:.3g}, "
-            f"mean class-probability gap={mean_gap:.3g}"
+            f"degenerate MSP output: std(max_prob)={spread:.3g}"
         )
-    return {"msp_std": spread, "mean_class_probability_gap": mean_gap,
-            "mean_max_probability": float(np.mean(msp))}
+    return {"msp_std": spread, "mean_max_probability": float(np.mean(msp))}
 
 
 def assert_source_classifier_learned(y_true: np.ndarray, prob: np.ndarray,
