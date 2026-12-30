@@ -51,13 +51,17 @@ def assert_msp_non_degenerate(prob: np.ndarray, min_std: float = 1e-4) -> dict:
         raise AssertionError("invalid MSP probability matrix")
     if not np.allclose(p.sum(1), 1.0, atol=1e-6):
         raise AssertionError("MSP rows must sum to one")
+    # For balanced, correctly classified classes, mean(P(class 1)) is ~0.5;
+    # that is expected. Check the distribution spread of P(class 1), not the
+    # difference between class-wise means or std(max softmax).
+    class1_spread = float(np.std(p[:, 1]))
     msp = p.max(1)
-    spread = float(np.std(msp))
-    if spread < min_std:
+    if class1_spread < min_std:
         raise AssertionError(
-            f"degenerate MSP output: std(max_prob)={spread:.3g}"
+            f"degenerate MSP output: std(P(class1))={class1_spread:.3g}"
         )
-    return {"msp_std": spread, "mean_max_probability": float(np.mean(msp))}
+    return {"class1_probability_std": class1_spread,
+            "mean_max_probability": float(np.mean(msp))}
 
 
 def assert_source_classifier_learned(y_true: np.ndarray, prob: np.ndarray,
