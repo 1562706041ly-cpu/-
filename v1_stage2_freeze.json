@@ -1,0 +1,28 @@
+{
+  "text_line_endings": "Canonical LF text. Dataset and prediction hashes use raw bytes.",
+  "base_commit": "ef6166285a9efdeb953e40b047660e7bc8881676",
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2",
+    "torch": "2.5.1+cu121"
+  },
+  "stage1_reference_index_sha256": "654619feb00be7a136f52d36831ede4532981289dbf182df7eb7c7ecc63e1c9d",
+  "sha256": {
+    "code/ab_frozen.py": "521469b01042ee03707f9a4f02e8b52e59308ab3f0d08c06a4f8c89839c97305",
+    "code/audit_helpers.py": "654a4643078856e6d4c6b3e65fa196c7f5388c755da770d178dc0f1bda6ada95",
+    "code/v1_audit_predict.py": "7e1140b6d49343ae17eaacfff561bb3a3dc1299a6dfc8cc743c10a5fca37eb5a",
+    "code/run_v1_audit.py": "dea5566b2cca4ea3da8bd98011ce43bda953b14bc5c760773423c903b986319b",
+    "code/v1_data.py": "b19f6be1cb215ea6379d8e21d44efb6fe55ab831ea459dfae810eec5d3aaa15b",
+    "code/v1_stage2.py": "9abb230059512fdc3881aa0d899f29b940287d34b43c2eb410b3b82274f30fa8",
+    "code/run_v1_stage2.py": "d2df0d35ad88248598600ce00ee239f1ca80f68902e67562d25d182a22c1d244",
+    "tests/test_audit_helpers.py": "36656fe6ce3fede1ef0a11d6865dd79da7dac433d146c3b4258deb21d1034188",
+    "tests/test_v1_audit_predict.py": "c5b8ff97f27b2a351c59bf77160dc1b2fd873d32ef497eb2110bc0e05455ca23",
+    "tests/test_v1_stage2.py": "993aa2da48c8e4231e517a01a653e79803899c394b054e0b48c62d1b70741d5a",
+    "register_v1_stage2.md": "31e44632879f8474ca01d1bacee20ab27e61118668b8116a2363a62a9c4f659b",
+    "v1_stage2_manifest.json": "16125d28277afdc977bf977be7afbac4dc20c20b1985b1bac3282834877a1048",
+    "v1_stage2_smoke.log": "5e80448c4f078864e80369ad3f78ef76e89598c4a01262ee36d258206f0540bd"
+  }
+}

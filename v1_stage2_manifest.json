@@ -1,0 +1,555 @@
+{
+  "inputs": {
+    "ab_motor.npz": "5942cdbc9153ea69811c67d08db7c9ea64ae99d8a3858924214de8cf028f14da",
+    "ab_gearm.npz": "c04782ace474fb63f9e221089d69897b8bdb3356cd224bdfa12307fcfbdbaea7",
+    "ab_hust.npz": "60bd1e4f504aac351838b4ed0886bf0406d6b9ec043c066b7cacbd72c1e63b73"
+  },
+  "runs": [
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to1000_R5",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_motor.npz",
+      "unit": "2000to3000_R5",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to1000_G5",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_gearm.npz",
+      "unit": "g3000to2000_G5",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to20_T5",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T0",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T0",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T0",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T1",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T1",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T1",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T2",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T2",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T2",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T3",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T3",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T3",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T4",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T4",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T4",
+      "seed": 2
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T5",
+      "seed": 0
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T5",
+      "seed": 1
+    },
+    {
+      "dataset": "ab_hust.npz",
+      "unit": "h40to70_T5",
+      "seed": 2
+    }
+  ],
+  "methods": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+  ]
+}

@@ -1,0 +1,27 @@
+test_l2_and_unit_sphere_guard (test_audit_helpers.AuditHelperTests.test_l2_and_unit_sphere_guard) ... ok
+test_msp_guard_accepts_balanced_perfect_predictions (test_audit_helpers.AuditHelperTests.test_msp_guard_accepts_balanced_perfect_predictions) ... ok
+test_msp_guard_accepts_non_degenerate_probabilities (test_audit_helpers.AuditHelperTests.test_msp_guard_accepts_non_degenerate_probabilities) ... ok
+test_msp_guard_rejects_uniform_probabilities (test_audit_helpers.AuditHelperTests.test_msp_guard_rejects_uniform_probabilities) ... ok
+test_singleton_energy_matches_general_v_statistic (test_audit_helpers.AuditHelperTests.test_singleton_energy_matches_general_v_statistic) ... ok
+test_singleton_energy_rejects_bad_shapes (test_audit_helpers.AuditHelperTests.test_singleton_energy_rejects_bad_shapes) ... ok
+test_source_classifier_guard_accepts_separated_classes (test_audit_helpers.AuditHelperTests.test_source_classifier_guard_accepts_separated_classes) ... ok
+test_source_classifier_guard_rejects_uniform_probabilities (test_audit_helpers.AuditHelperTests.test_source_classifier_guard_rejects_uniform_probabilities) ... ok
+test_exact_oracle_cut_even_with_ties (test_v1_audit_predict.PredictionBoundaryTests.test_exact_oracle_cut_even_with_ties) ... ok
+test_frozen_assignment_uses_adapt_mean (test_v1_audit_predict.PredictionBoundaryTests.test_frozen_assignment_uses_adapt_mean) ... ok
+test_rejected_adapt_sizes (test_v1_audit_predict.PredictionBoundaryTests.test_rejected_adapt_sizes) ... ok
+test_singleton_batch_matches_helper (test_v1_audit_predict.PredictionBoundaryTests.test_singleton_batch_matches_helper) ... ok
+test_constant_target_column_uses_unit_denominator (test_v1_stage2.Stage2RuleTests.test_constant_target_column_uses_unit_denominator) ... ok
+test_fallback_before_using_insufficient_classes (test_v1_stage2.Stage2RuleTests.test_fallback_before_using_insufficient_classes) ... ok
+test_floor_positive_scale_and_equal_class_weight (test_v1_stage2.Stage2RuleTests.test_floor_positive_scale_and_equal_class_weight) ... ok
+test_transforms_share_source_and_use_registered_target_centers (test_v1_stage2.Stage2RuleTests.test_transforms_share_source_and_use_registered_target_centers) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.176s
+
+OK
+
+{'platform': 'Windows-10-10.0.19045-SP0', 'python': '3.11.9', 'numpy': '1.26.4', 'scipy': '1.13.1', 'sklearn': '1.5.2', 'torch': '2.5.1+cu121'}
+predict 1/1 100to50_C1_folda seed=0
+prediction stage complete: 4 saved, 0 incomplete
+
+evaluation stage complete: 4 evaluated, 0 incomplete
