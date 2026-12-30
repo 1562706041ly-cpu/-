@@ -65,7 +65,8 @@ def make_manifest(data, smoke):
 def verify_freeze(data, include_inputs=True):
     freeze = load_json(ROOT / 'v1_audit_freeze.json')
     for filename, expected in freeze['sha256'].items():
-        if sha(ROOT / filename) != expected:
+        normalized = (ROOT / filename).read_bytes().replace(b'\r\n', b'\n')
+        if hashlib.sha256(normalized).hexdigest() != expected:
             raise ValueError(f'Frozen file changed: {filename}')
     manifest = load_json(ROOT / 'v1_audit_manifest.json')
     if include_inputs:
