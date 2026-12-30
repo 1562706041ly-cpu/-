@@ -62,3 +62,39 @@ def assert_msp_non_degenerate(prob: np.ndarray, min_std: float = 1e-4,
         )
     return {"msp_std": spread, "mean_class_probability_gap": mean_gap,
             "mean_max_probability": float(np.mean(msp))}
+
+
+def assert_source_classifier_learned(y_true: np.ndarray, prob: np.ndarray,
+                                      min_balanced_accuracy: float = 0.75,
+                                      min_ce_margin: float = 0.10) -> dict:
+    """Verify source-labelled discrimination; diagnostic only, never uses target labels.
+
+    Uses balanced accuracy and cross-entropy against the uniform 2-class baseline.
+    Call on the labelled source training subset after fitting. This is a guard
+    against random/constant outputs, not an independent generalization estimate.
+    """
+    y = np.asarray(y_true, dtype=np.int64).reshape(-1)
+    p = np.asarray(prob, dtype=np.float64)
+    if p.shape != (len(y), 2) or len(y) < 2:
+        raise AssertionError("source labels/probabilities must have shapes (n,) and (n,2)")
+    if not np.isfinite(p).all() or np.any((y < 0) | (y > 1)):
+        raise AssertionError("invalid source classifier audit inputs")
+    if not np.allclose(p.sum(1), 1.0, atol=1e-6):
+        raise AssertionError("source classifier probabilities must sum to one")
+    recalls = []
+    for cls in (0, 1):
+        mask = y == cls
+        if not mask.any():
+            raise AssertionError(f"source audit missing class {cls}")
+        recalls.append(float(np.mean(np.argmax(p[mask], axis=1) == cls)))
+    bal_acc = float(np.mean(recalls))
+    ce = float(-np.log(np.maximum(p[np.arange(len(y)), y], 1e-12)).mean())
+    ce_margin = float(np.log(2.0) - ce)
+    if bal_acc < min_balanced_accuracy or ce_margin < min_ce_margin:
+        raise AssertionError(
+            f"source classifier not sufficiently discriminative: "
+            f"balanced_accuracy={bal_acc:.4f}, log2-CE={ce_margin:.4f}"
+        )
+    return {"source_balanced_accuracy": bal_acc, "source_cross_entropy": ce,
+            "source_log2_ce_margin": ce_margin, "source_recall_class0": recalls[0],
+            "source_recall_class1": recalls[1]}
